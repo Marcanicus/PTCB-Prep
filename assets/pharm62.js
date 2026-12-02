@@ -3,2873 +3,6 @@
 window.PHARM62 = [
  {
   "n": 1,
-  "title": "10.1 Anatomy and Physiology of the Cardiovascular System",
-  "body": [
-   "10.1 Anatomy and Physiology of the Cardiovascular System",
-   "The cardiovascular system circulates blood throughout the body (see Figure 10.1) and is responsible",
-   "for bringing oxygen and nutrients to tissues and carrying away carbon dioxide and toxic by-products.",
-   "Also known as the circulatory system, it is composed of the heart and blood vessels (arteries, veins,",
-   "and capillaries). Without a properly functioning cardiovascular system, human life is not sustainable.",
-   "The heart pumps blood to the body through arteries and veins. An artery carries blood away from the",
-   "heart to the body. A vein carries blood from tissues back to the heart.",
-   "FIGURE 10.1 Overview of the Cardiovascular System",
-   "The cardiovascular system includes the heart, arteries, veins, and",
-   "capillaries.",
-   "Olga Bolbot/Shutterstock.com",
-   "The path that the blood takes through the body ensures that it carries deoxygenated blood to the",
-   "lungs, where gas exchange occurs, and that the freshly oxygenated blood is then delivered to other",
-   "tissues in the body (see Figure 10.2). A capillary is a tiny blood vessel that exchanges critical fluids,",
-   "gases, and nutrients between the blood and body tissues. For additional information on gas exchange,",
-   "see Chapter 11."
-  ],
-  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
- },
- {
-  "n": 2,
-  "title": null,
-  "body": [
-   "FIGURE 10.2 Blood Flow through the Cardiovascular System",
-   "Oxygenated blood is depicted in red; blood returning from the body, in",
-   "need of oxygen, is shown in blue.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "The heart is a hollow organ that has three functional parts: the cardiac muscle (also called the",
-   "myocardium or heart muscle), which contracts to pump blood out of the heart and maintain blood flow",
-   "through the body; the conduction system, which consists of cardiac muscle cells and conducting",
-   "fibers that coordinate contraction; and blood supply, which is pumped in and out of each chamber.",
-   "The heart is divided into four chambers. These chambers, each named for its location within the heart,",
-   "are the right atrium, left atrium, right ventricle, and left ventricle (see Figure 10.3). The atria receive the",
-   "blood that is brought to the heart from the veins, and the ventricles pump the blood out through the",
-   "arteries. The arteries direct blood to the lungs or other body tissues.",
-   "The heart both contracts (effectively pumping blood) and relaxes (fills with blood). Systole refers to",
-   "the period during which the heart is contracting and actively pumping blood. Diastole describes the",
-   "period when the cardiac muscle relaxes, allowing blood to passively flow into the heart and fill its",
-   "chambers. Valves within the heart prevent blood from flowing in the wrong direction."
-  ],
-  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
- },
- {
-  "n": 3,
-  "title": null,
-  "body": [
-   "FIGURE 10.3 Internal Structures of the Heart",
-   "The heart is an organ with four chambers: the upper chambers are the",
-   "right atrium and left atrium, and the lower chambers are the right",
-   "ventricle and left ventricle.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "Cardiac Contractility",
-   "A normal heartbeat happens because the heart has a built‑in electrical system called the cardiac",
-   "conduction system. Each beat starts in the sinoatrial (SA) node, the heart’s natural pacemaker. The",
-   "cells in the SA node are normally polarized, meaning the inside of the cell is more negative than the",
-   "outside.",
-   "A heartbeat begins when ion channels open and let sodium and calcium ions into the cell, making the",
-   "inside more positive (depolarization). Then other channels open to let potassium leave the cell,",
-   "returning the inside to negative (repolarization).",
-   "Name Exchange",
-   "Nexterone and Pacerone are brand names for the generic drug amiodarone, which treats heart",
-   "arrhythmias; it works by blocking potassium channels.",
-   "This change in charge creates an action potential, the electrical signal that causes the heart muscle to",
-   "contract. The signal moves through the conduction system and into the heart muscle cells, called",
-   "myocardial contractile cells. These cells also start out polarized. When the signal reaches them, they",
-   "quickly depolarize as sodium enters, then stay slightly positive for a short time as calcium enters.",
-   "They repolarize when potassium leaves.",
-   "If these ion flows were the only things happening, the cells would collect too much sodium and",
-   "calcium and lose potassium. To keep the balance, pumps in the cell membrane constantly use energy",
-   "to move sodium and calcium out of the cell and potassium back in.",
-   "From the SA node, the electrical signal spreads through the atria and then to the atrioventricular (AV)",
-   "node. After a short delay—allowing the atria to contract first—the signal moves through the bundle of",
-   "His, down the right and left bundle branches, and into the Purkinje fibers. These fibers carry the signal",
-   "up through the ventricles, causing the lower chambers of the heart to contract; see Figure 10.4."
-  ],
-  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
- },
- {
-  "n": 4,
-  "title": null,
-  "body": [
-   "At rest, the SA node sends out 60–100 signals per minute, which determines the heart rate (HR),",
-   "measured in beats per minute (BPM). HR is often checked by taking a pulse at the carotid artery in the",
-   "neck or the radial artery at the wrist.",
-   "FIGURE 10.4 Conduction System of the Heart",
-   "Heartbeat is regulated by the conduction system, which initiates",
-   "impulses and conducts them throughout the heart. The numbers",
-   "represent the order in which the electrical signals travel through the",
-   "heart.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "Blood Pressure",
-   "Blood pressure (BP) describes the force of blood in the circulatory system and is maintained by",
-   "various feedback mechanisms. It is a function of capacitance, cardiac output, peripheral vascular",
-   "resistance, and the renin-angiotensin system:",
-   "• Capacitance: the amount of blood held in the veins and venules (small veins that collect blood",
-   "from capillaries)",
-   "• Cardiac output (CO): the force and volume of blood coming from the heart",
-   "• Peripheral vascular resistance (PVR): the degree to which the blood vessels, particularly small",
-   "vessels (arterioles), are constricted or relaxed",
-   "• Renin-angiotensin aldosterone system: the feedback mechanism that is regulated primarily by",
-   "the kidneys and balances fluid volume and vessel constriction",
-   "Practice Tip"
-  ],
-  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
- },
- {
-  "n": 5,
-  "title": null,
-  "body": [
-   "BP is a commonly used abbreviation for blood pressure.",
-   "The sympathetic nervous system, part of the central nervous system, also plays a role in BP regulation",
-   "by influencing PVR and the renin-angiotensin system. Figure 10.5 illustrates the complex feedback",
-   "mechanisms that work together to balance BP.",
-   "FIGURE 10.5 Maintaining Blood Pressure",
-   "Blood pressure is maintained by a variety of mechanisms.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "If blood vessels are constricted, causing increased PVR, the heart has to work harder to maintain the",
-   "same CO to keep BP stable. Therefore, constriction (narrowing) or dilation (widening) of blood",
-   "vessels raises or lowers BP, respectively. High BP is often caused by elevated PVR. Stress on the heart",
-   "from high BP may cause cardiac disease. High BP also affects vital organs and can result in kidney",
-   "failure and stroke. Sympathetic nerves in the autonomic nervous system regulate that multifaceted",
-   "system. Alterations in any one of the compensatory checks and balances in the feedback",
-   "mechanisms that maintain BP can cause hypertension. Losing large amounts of blood lowers BP to",
-   "dangerous levels. If BP falls low enough, the patient may go into shock, when vital organs are not",
-   "supplied with blood and begin to shut down.",
-   "BP is expressed as the systolic BP reading, which measures the pressure when the heart contracts",
-   "and ejects blood (systole), and the diastolic BP reading, which measures the pressure when the heart",
-   "relaxes and fills (diastole). CO is the major determinant of systolic pressure, which is the product of",
-   "CO and PVR. Diastolic pressure is related to the volume of venous blood return. Both readings are in",
-   "millimeters of mercury (abbreviated mm Hg)—that is, the height of a mercury column whose weight",
-   "offsets the pressure. The reading is stated as systolic over diastolic pressure; measurements of 120",
-   "mm Hg systolic and 80 mm Hg diastolic are written 120/80 and read as 120 over 80. A BP of 120/80 is",
-   "often considered normal.",
-   "Last modified: Wednesday, 17 June 2026, 9:09 AM"
-  ],
-  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
- },
- {
-  "n": 6,
-  "title": "10.2 Hypertension and Drug Treatments",
-  "body": [
-   "10.2 Hypertension and Drug Treatments",
-   "Hypertension, defined as elevated BP, affects nearly half of all US adults (approximately 120 million",
-   "people) according to the CDC. Because it usually causes no noticeable symptoms, damage to vital",
-   "organs, such as the heart, kidneys, eyes, and brain, can occur silently. Hypertension greatly increases",
-   "the risk of heart disease, stroke, heart failure (HF), and kidney disease and remains a major",
-   "contributor to cardiovascular mortality—one reason it continues to be known as the “silent killer.”",
-   "Practice Tip",
-   "Hypertension may be abbreviated on prescriptions and in medical records as HTN.",
-   "The underlying basis of most hypertension cases is unknown, although family history, cigarette",
-   "smoking, and diet and lifestyle choices are definite factors. This type, of unknown cause, is known as",
-   "primary or essential hypertension. Other factors that may contribute to hypertension include kidney",
-   "disease; obesity; adrenal tumors; sleep apnea; and medications, such as oral contraceptives,",
-   "corticosteroids, nonsteroidal anti-inflammatory drugs (NSAIDs), decongestants, and appetite",
-   "suppressants. When the source, or cause, of the hypertension is identified, it is known as secondary",
-   "hypertension.",
-   "Hypertension is diagnosed when systolic, diastolic, or both BP values are elevated. According to the",
-   "2025 joint American College of Cardiology and American Heart Association hypertension guideline,",
-   "the following BP categories exist:",
-   "• Normal: <120/<80 mm Hg",
-   "• Elevated: 120–129/<80 mm Hg",
-   "• Stage 1 hypertension: 130–139/80–89 mm Hg",
-   "• Stage 2 hypertension: ≥140/≥90 mm Hg",
-   "These guidelines emphasize lifestyle changes (including a heart‑healthy diet, physical activity, sodium",
-   "reduction, and complete abstinence from alcohol), early detection, and individualized treatment a",
-   "cardiovascular risk calculator. Medication therapy is recommended for patients who meet certain",
-   "treatment thresholds. Key changes in the 2025 guideline include the following:",
-   "• Patients with a history of cardiovascular events (e.g., myocardial infarction) should receive",
-   "treatment when BP is ≥130/≥80 mm Hg.",
-   "• Patients without cardiovascular disease should receive medication when their 10‑year",
-   "cardiovascular disease risk is ≥7.5% (revised from 10% in 2017) and BP is ≥130/≥80 mm Hg.",
-   "Managing hypertension typically requires more than one medication. Common drug classes include",
-   "angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), calcium",
-   "channel blockers, and thiazide diuretics. Less common therapies include beta-blockers,",
-   "alpha‑blockers, and direct renin inhibitors. See Table 10.1 for a list of agents in each of these classes",
-   "that are used to treat hypertension. Newer therapies—such as GLP‑1 receptor agonists for patients",
-   "who also have overweight or obesity—may be added in select cases (see Chapter 13)."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 7,
-  "title": null,
-  "body": [
-   "TABLE 10.1 Common Agents for Hypertension",
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosage Status",
-   "ACE Inhibitors",
-   "benazepril (Lotensin) ben-AZ-eh-pril tablet 5–40 mg a day Rx",
-   "captopril KAP-toe-pril tablet 25–100 mg a day Rx",
-   "enalapril (Epaned, e-NAL-a-pril oral solution, 5–20 mg a day Rx",
-   "Vasotec) tablet",
-   "enalaprilat e-NAL-a-pril-at injection 1.25 mg every 6 Rx",
-   "hr",
-   "fosinopril foe-SIN-oh-pril tablet 10–40 mg a day Rx",
-   "lisinopril (Prinivil, lyse-IN-oh-pril oral solution, 5–40 mg a day Rx",
-   "Qbrelis, Zestril) tablet",
-   "perindopril (Aceon) per-IN-doe-pril tablet 4–16 mg a day Rx",
-   "quinapril (Accupril) KWIN-a-pril tablet 10–80 mg a day Rx",
-   "ramipril (Altace) RA-mi-pril capsule 2.5–20 mg a day Rx",
-   "trandolapril (Mavik) tran-DOE-la-pril tablet 1–4 mg a day Rx",
-   "Angiotensin Receptor Blockers (ARBs)",
-   "azilsartan (Edarbi) ay-zil-SAR-tan tablet 40–80 mg a day Rx",
-   "candesartan kan-de-SAR-tan tablet 8–32 mg 1–2 Rx",
-   "(Atacand) times a day",
-   "irbesartan (Avapro) ir-be-SAR-tan tablet 75–300 mg a day Rx",
-   "losartan (Cozaar) loe-SAR-tan tablet 25–100 mg a day Rx",
-   "olmesartan (Benicar) ohl-me-SAR-tan tablet 20–40 mg a day Rx",
-   "telmisartan tel-me-SAR-tan tablet 20–80 mg a day Rx",
-   "(Micardis)",
-   "valsartan (Diovan) val-SAR-tan tablet 80–320 mg a day Rx",
-   "Calcium Channel Blockers",
-   "Dihydropyridine Agents"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 8,
-  "title": null,
-  "body": [
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosage Status",
-   "amlodipine (Katerzia, am-LOE-di-peen oral 5–10 mg a day Rx",
-   "Norvasc) suspension,",
-   "tablet",
-   "felodipine (Plendil) fe-LOE-di-peen tablet 2.5–10 mg a day Rx",
-   "isradipine iz-RAD-i-peen capsule 5–20 mg a day Rx",
-   "nicardipine (Cardene) nye-KAR-di- capsule, IV: 0.5–2.2 mg/hr Rx",
-   "peen injection continuous",
-   "infusion",
-   "PO: 20–40 mg 3",
-   "times a day",
-   "nifedipine (Adalat CC, nye-FED-i-peen capsule, 30–120 mg a day Rx",
-   "Afeditab, Afeditab CR, tablet",
-   "Nifediac, Procardia,",
-   "Procardia XL)",
-   "nisoldipine (Sular) nye-SOLE-di- tablet 8.5–34 mg a day Rx",
-   "peen",
-   "Nondihydropyridine Agents",
-   "diltiazem (Cardizem, dil-TYE-a-zem capsule, IV: 20–25 mg Rx",
-   "Cardizem CD, injection, infused over 2",
-   "Cardizem LA, Cartia tablet min or 5–10 mg/",
-   "XT, Dilt-XR, Dilacor hr continuous",
-   "XR, Matzim LA, Tatzia infusion for 24 hr",
-   "XT, Tiadylt ER, Tiazac) PO: 180–240 mg",
-   "a day",
-   "verapamil (Calan, ver-AP-a-mil capsule, IV: 5–10 mg Rx",
-   "Verelan) injection, infused over 2–3",
-   "tablet min",
-   "PO: 240–320 mg",
-   "a day",
-   "Beta-Blockers",
-   "Cardioselective Beta-Blockers",
-   "acebutolol (Sectral) a-se-BYOO-toe- capsule 400–800 mg a Rx",
-   "lawl day",
-   "atenolol (Tenormin) a-TEN-oh-lawl tablet 50–100 mg a day Rx",
-   "betaxolol be-TAX-oh-lawl tablet 10–20 mg a day Rx"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 9,
-  "title": null,
-  "body": [
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosage Status",
-   "bisoprolol (Zebeta) bis-OH-proe- tablet 5–20 mg a day Rx",
-   "lawl",
-   "esmolol (Brevibloc) ES-moe-lawl injection weight based Rx",
-   "metoprolol me-TOE-proe- injection, oral IV: 2.5–15 mg a Rx",
-   "(Kaspargo, Lopressor, lawl solution, day",
-   "Toprol-XL) sprinkle, PO IR (tartrate):",
-   "tablet 100–450 mg a",
-   "day",
-   "PO XR",
-   "(succinate): 50–",
-   "100 mg a day",
-   "nebivolol (Bystolic) neh-BIV-oh-lawl tablet 5–20 mg a day Rx",
-   "Nonselective Beta-Blockers",
-   "carvedilol (Coreg, KAR-ve-dil-ole capsule, 6.25–80 mg a Rx",
-   "Coreg CR) tablet day",
-   "labetalol la-BET-a-lawl injection, IV: 50–200 mg a Rx",
-   "tablet day",
-   "PO: 100–400 mg",
-   "2 times a day",
-   "nadolol (Corgard) naye-DOE-lawl tablet 40–320 mg a day Rx",
-   "propranolol (Inderal proe-PRAN-oh- capsule, dose and Rx",
-   "LA, Inderal XL, lawl injection, oral frequency vary",
-   "InnoPran XL) solution, depending on",
-   "tablet indication and",
-   "use",
-   "sotalol (Betapace, SOE-ta-lawl oral solution, 80–160 mg 2 Rx",
-   "Sorine, Sotylize) tablet times a day",
-   "timolol TYE-moe-lawl tablet 10–40 mg 2 Rx",
-   "times a day",
-   "Direct Renin Inhibitor",
-   "aliskiren (Tekturna) a-lis-KYE-ren tablet 150–300 mg a Rx",
-   "day",
-   "Alpha-Blockers (discussed in Chapter 15)",
-   "Thiazide Diuretics (discussed in Chapter 15)"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 10,
-  "title": null,
-  "body": [
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosage Status",
-   "Vasodilators",
-   "hydralazine high-DRAL-uh- injection, PO: 100–200 mg Rx",
-   "zeen tablet a day divided in",
-   "3–4 doses IM/IV:",
-   "10–20 mg every",
-   "4 to 6 hr PRN",
-   "Angiotensin-Converting Enzyme (ACE) Inhibitors",
-   "An ACE inhibitor is a drug class that regulates BP through the renin-angiotensin system. Renin is an",
-   "enzyme produced in the kidneys that is converted in the bloodstream to angiotensin I, which ACE",
-   "converts to angiotensin II. Angiotensin II is a potent vasoconstrictor (agent that narrows blood",
-   "vessels) in the body. By blocking the conversion to angiotensin II, ACE inhibitors result in blood vessel",
-   "relaxation. This, in turn, lowers vascular resistance and overall BP.",
-   "Safety Alert",
-   "The brand name Accupril (an ACE inhibitor) can be easily confused with AcipHex, a drug used",
-   "for heartburn. Technicians should exercise caution when selecting the correct medication.",
-   "In addition to hypertension, ACE inhibitors are used for angina (sudden attacks of chest pain),",
-   "myocardial infarction (MI; a heart attack), HF, and kidney disease. They are typically used long term.",
-   "Dosage Forms and Administration",
-   "They come in oral tablets and capsules. Enalaprilat is available in an injectable form and administered",
-   "intravenously. It should be infused over five minutes.",
-   "Side Effects",
-   "A persistent cough is one of the most common side effects. It is believed that ACE inhibitors cause it",
-   "by impeding the breakdown of bradykinin (a hormone that acts in the vasodilation of small arterioles).",
-   "The resulting dry and unproductive cough can be extremely annoying. As a result, adherence may be",
-   "poor. The most dangerous side effect is angioedema. It most commonly presents as swelling of the",
-   "face and tongue, which may begin a few hours after beginning therapy or not occur for several years.",
-   "ACE inhibitors may cause dizziness, especially during the first few days. The patient should be told to",
-   "stand up slowly to prevent orthostatic hypotension (lowering of BP upon standing). Potassium levels",
-   "are increased, and patients are usually instructed to avoid salt substitutes, which often contain",
-   "potassium. Protein in the urine, taste changes, and low white blood cell (WBC) count (leukopenia) are",
-   "other adverse effects.",
-   "Put Down Roots"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 11,
-  "title": null,
-  "body": [
-   "ACE inhibitors are identified by the drug stem -pril in the generic name. The mnemonic device",
-   "CAPTOPRIL, also a generic name for an ACE inhibitor, can help you remember adverse effects of",
-   "the drug class.",
-   "C = Cough (side effect)",
-   "A = Angioedema (side effect)",
-   "P = Proteinuria (side effect)",
-   "T = Taste changes (side effect)",
-   "O = Orthostatic hypotension (side effect)",
-   "P = Pregnancy (contraindication)",
-   "R = Renal failure (contraindication)",
-   "I = Increased potassium (side effect)",
-   "L = Leukopenia (side effect)",
-   "Contraindications",
-   "They should not be used in patients who have experienced angioedema with previous use. Other",
-   "contraindications include idiopathic (of unknown origin) or hereditary angioedema and concomitant",
-   "use with aliskiren in patients with diabetes mellitus.",
-   "Pregnant patients should not take ACE inhibitors, because they can cause severe birth defects. ACE",
-   "inhibitors carry a boxed warning for this contraindication. Patients with a kidney condition called",
-   "bilateral renal artery stenosis also should not take ACE inhibitors, because the kidneys could shut",
-   "down.",
-   "Cautions and Considerations",
-   "They carry boxed warnings for injury and death to a developing fetus and should not be used by",
-   "patients who are or trying to become pregnant. In rare instances, hypotension, or low BP, can occur; it",
-   "can happen dramatically, sometimes on the first dose. Careful monitoring is necessary when a patient",
-   "starts taking an ACE inhibitor. In some cases, the first dose may be given in the prescriber’s office, so",
-   "the patient’s BP can be monitored for drastic drops.",
-   "Safety Alert",
-   "ACE inhibitors are contraindicated in pregnancy and carry boxed warnings for the risk injury or",
-   "death to a developing fetus.",
-   "Hyperkalemia, or an elevated potassium level, is another rare but serious side effect. It tends to occur",
-   "when patients are also taking potassium-sparing diuretics, such as spironolactone. Periodic blood",
-   "tests for potassium levels should be conducted."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 12,
-  "title": null,
-  "body": [
-   "Patients who take also diuretics should be warned against taking potassium supplements.",
-   "Patients who have kidney problems (other than bilateral renal artery stenosis) can take ACE inhibitors,",
-   "but doses are adjusted downward.",
-   "Drug Interactions",
-   "Drugs with hypotensive effects should be used cautiously. Other drugs that have hyperkalemic side",
-   "effects (such as spironolactone) may enhance similar side effects from ACE inhibitors. ACE inhibitors",
-   "should not be used with ARBs because of possible increased adverse effects and be given with",
-   "caution to patients taking lithium.",
-   "Angiotensin Receptor Blockers (ARBs)",
-   "An angiotensin receptor blocker (ARB) is a type of agent used to treat hypertension and may be an",
-   "acceptable alternative for patients who cannot tolerate ACE inhibitors.",
-   "Put Down Roots",
-   "ARBs are identified by the drug stem -sartan in the generic name.",
-   "ARBs work by binding to the same receptors to which angiotensin II binds. Instead of stimulating",
-   "vasoconstriction, as angiotensin II does, ARBs block these receptors, thereby preventing constriction",
-   "and causing blood vessels to relax, which lowers BP. ARBs do not cause bradykinin buildup, as ACE",
-   "inhibitors do, so coughing is not a typical side effect.",
-   "ARBs are used for hypertension and other indications. However, not all ARBs have the same",
-   "indications. Table 10.2 identifies indications for common ARBs.",
-   "TABLE 10.2 Common ARBs and Their Indications",
-   "Generic (Brand) Indications",
-   "azilsartan (Edarbi) hypertension",
-   "candesartan (Atacand) hypertension, heart failure",
-   "irbesartan (Avapro) hypertension, diabetic nephropathy",
-   "losartan (Cozaar) hypertension, diabetic nephropathy, stroke risk reduction",
-   "olmesartan (Benicar) hypertension",
-   "telmisartan (Micardis) hypertension, cardiovascular risk reduction",
-   "valsartan (Diovan) hypertension, HF, post-MI"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 13,
-  "title": null,
-  "body": [
-   "Dosage Forms and Administration",
-   "ARBs are available in tablet dosage forms for oral consumption. ARBs with special dosing and",
-   "administration needs are noted here.",
-   "Azilsartan (Edarbi) is sensitive to moisture and light and must be dispensed and stored in the original",
-   "bottle. Candesartan (Atacand) is only available as a tablet. However, an oral suspension using tablets",
-   "can be extemporaneously compounded for children or patients unable to swallow solids. Olmesartan",
-   "(Benicar) is a selective ARB. It is a prodrug that is converted to its active form during absorption in the",
-   "GI tract. Telmisartan (Micardis) has the longest half-life of all the ARBs. It is sensitive to moisture and",
-   "provided by the manufacturer in a foil blister pack. Because of this sensitivity, the tablet cannot be cut",
-   "in half. Pharmacy technicians should be aware that telmisartan will lose potency when the pack is",
-   "opened.",
-   "Side Effects",
-   "Common side effects include headache, dizziness, fatigue, and mild diarrhea. Dizziness occurs most",
-   "frequently in patients who also have HF. Patients may experience hypotension, decreased WBCs, and",
-   "hepatitis.",
-   "Contraindications",
-   "ARBs are contraindicated in patients with diabetes mellitus who are taking aliskiren.",
-   "Pregnant patients should not take ARBs, because they can cause severe birth defects; they have a",
-   "boxed warning for this contraindication.",
-   "Cautions and Considerations",
-   "ARBs should not be used during pregnancy. If pregnancy is detected, ARBs should be discontinued as",
-   "soon as possible. They have a boxed warning for causing injury or death to the developing fetus.",
-   "Patients taking diuretics along with ARBs may experience hypotension. Patients should be careful not",
-   "to get up too quickly from a sitting or lying position until they know how these drugs affect them.",
-   "Dizziness, fainting, and falling down may be signs of hypotension. Patients with kidney or liver",
-   "impairment may need special dosing and monitoring if they are to take these medications.",
-   "Drug Interactions",
-   "Drugs with hypotensive effects may enhance the hypotensive effects of ARBs. ARBs may enhance the",
-   "adverse effects of ACE inhibitors. Potassium supplements and potassium-sparing diuretics",
-   "(spironolactone) may cause hyperkalemia when combined with ARBs. Pimozide concentrations may",
-   "be increased by irbesartan and losartan. Telmisartan may enhance the adverse effects of ramipril."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 14,
-  "title": null,
-  "body": [
-   "Name Exchange",
-   "Boxed warnings are also referred to as black box warnings.",
-   "Calcium Channel Blockers",
-   "The calcium channel blocker drug class treats hypertension alone or in combination with other drugs",
-   "and may also be used for other cardiac conditions, such as HF and arrhythmias (any deviation from",
-   "normal sinus rhythm).",
-   "Safety Alert",
-   "Cardene can look (or sound) like Cardizem (diltiazem) or codeine.",
-   "A calcium channel blocker prevents calcium from entering the cells of the heart and arteries; calcium",
-   "normally causes the heart to contract more strongly, so the result is decreased heart contractility.",
-   "Blocking the entrance of calcium to vasculature cells also results in the relaxation of blood vessels,",
-   "increasing blood flow, which increases oxygen delivery throughout the body. The combination of these",
-   "effects decreases the oxygen demands of heart muscle tissue and increases the supply of oxygen.",
-   "Put Down Roots",
-   "Generic calcium channel blockers in the subclass of dihydropyridine can be identified with the",
-   "drug stem -dipine.",
-   "Calcium channel blockers are categorized as dihydropyridine or nondihydropyridine. Dihydropyridine",
-   "ones are first-line therapy for hypertension. A dihydropyridine calcium channel blocker reduces BP by",
-   "dilating the arterioles, which decreases energy consumption, oxygen requirements, and PVR to blood",
-   "flow.",
-   "Nondihydropyridine calcium channel blockers are commonly used to treat arrhythmias, particularly",
-   "supraventricular tachyarrhythmias (rapid, irregular beats). They slow conduction through the AV node,",
-   "slow SA node action, and relax coronary artery smooth muscle. They are used to control fast",
-   "ventricular rates in patients with atrial flutter or atrial fibrillation, two types of abnormal heart rhythms.",
-   "Dosage Forms and Administration",
-   "Calcium channel blockers are available in oral and injectable dosage forms. Some come in extended-",
-   "release (ER) forms that need to be taken just once a day. These products should be swallowed whole,",
-   "not crushed or chewed, which alters the release mechanism and could result in drastically lowered BP",
-   "because the entire large dose could be released at once.",
-   "Patients should be warned that some of the ER dosage forms (such as some oral forms of verapamil)",
-   "work by releasing the drug from a capsule or tablet called a ghost pill while in the digestive system."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 15,
-  "title": null,
-  "body": [
-   "The ghost pill casing then moves through the GI tract and appears in patients’ stool. Patients should",
-   "be assured that although they may see the casing in their stool, the medication was absorbed by the",
-   "body.",
-   "Side Effects",
-   "Side effects include bradycardia (slowed HR), hypotension, heart block, cardiac failure, nausea,",
-   "constipation, headache, dizziness, and fatigue, all of which lead to poor adherence. Many patients feel",
-   "worse initially, especially with symptoms such as dizziness, fatigue, or constipation, and may",
-   "misinterpret these effects as the medication “not helping.” The most common side effect is",
-   "constipation. Some patients experience drowsiness when they begin therapy. Some of these drugs",
-   "should be taken with food, and caffeine should be limited.",
-   "Contraindications",
-   "Felodipine and nisoldipine should not be used in patients with a hypersensitivity to other calcium",
-   "channel blockers. Nicardipine should not be used in patients with aortic stenosis. Nifedipine is",
-   "contraindicated in patients with cardiogenic shock or acute MI.",
-   "Contraindications to diltiazem include sick sinus syndrome, second- or third-degree atrioventricular",
-   "(AV) block, severe hypotension, acute MI, and pulmonary congestion. Contraindications to verapamil",
-   "include severe left ventricular dysfunction, hypotension, cardiogenic shock, sick sinus syndrome,",
-   "second- or third-degree AV block, Wolff-Parkinson-White syndrome, and Lown-Ganong-Levine",
-   "syndrome. The IV form of verapamil is also contraindicated with concurrent use of beta-blockers and",
-   "in patients with ventricular tachycardia.",
-   "Amlodipine and isradipine do not have contraindications.",
-   "Cautions and Considerations",
-   "Some cause fluid retention (edema) and heart palpitations. To balance the positive and negative",
-   "effects on the heart, healthcare practitioners closely monitor patients.",
-   "Safety Alert",
-   "Cardura (doxazosin, an alpha-blocker) and Cardene (nicardipine, a calcium channel blocker) can",
-   "also be misread for each other.",
-   "Drug Interactions",
-   "Additive or increased adverse effects occur when calcium channel blockers are used concurrently",
-   "with beta-blockers. Calcium channel blockers may increase digoxin levels.",
-   "Azole antifungals may increase concentrations of amlodipine, felodipine, isradipine, and nifedipine.",
-   "Diltiazem and verapamil may result in altered drug levels and increased toxicity in lithium-using",
-   "patients. Diltiazem, when used with amiodarone, may result in cardiotoxicity. Nafcillin decreases the",
-   "effectiveness of nifedipine. Verapamil may increase tolvaptan concentrations."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 16,
-  "title": null,
-  "body": [
-   "Beta-Blockers",
-   "In response to increased anxiety, physical activity, or emotional stress, the sympathetic nervous",
-   "system causes the release of catecholamines (the class of neurotransmitters that includes",
-   "epinephrine and norepinephrine). These stimulate specific receptors (such as alpha receptors and",
-   "beta receptors), which have different effects throughout the body. For example, beta-1 receptors (see",
-   "Chapter 7) increase HR and contractile force. A beta-blocker is a drug that competes with",
-   "catecholamines for beta receptor binding sites. By preventing catecholamines from binding to the",
-   "receptors, beta-blockers inhibit normal sympathetic effects. If a beta-blocker prevented",
-   "catecholamine binding to beta-1 receptors, the outcome would be reduced HR and contractile force.",
-   "Put Down Roots",
-   "Beta-blockers are identified by the drug stem -olol in the generic name.",
-   "Beta-blockers typically exert action on two types of beta receptors: beta-1 and beta-2 (see Chapter 7).",
-   "Beta-1 receptors are found primarily in the heart and kidneys. Activation of beta-1 receptors in the",
-   "heart ultimately lead to increased HR and contractility. Beta-1 receptor activation in the kidneys leads",
-   "to the release of renin, which increases BP. Beta-2 receptors are found primarily in the lungs.",
-   "Activation on beta-2 receptors in the lungs leads to relaxation. In choosing a drug for the heart, a drug",
-   "with more beta-1 than beta-2 receptor blockage may be preferred because beta-1 receptors are",
-   "associated with cardiovascular function. Beta-blockers that are more selective for beta-1 than beta-2",
-   "receptors are referred to as cardioselective beta-blockers. Drugs that block beta-2 receptors can",
-   "adversely affect respiration in patients with asthma, chronic obstructive pulmonary disease (COPD), or",
-   "other respiratory problems.",
-   "Practice Tip",
-   "Metoprolol comes in various oral dosage forms. The tartrate form is an immediate-release (IR)",
-   "tablet that is best taken with food. The succinate form is an ER tablet to be taken with or without",
-   "food. The two forms cannot be interchanged without prescriber approval.",
-   "Beta-blockers may be used to treat hypertension, but they are also used for angina (chest pain or",
-   "discomfort). Angina, atrial fibrillation, HF, tachycardia associated with operations, MI, and arrhythmias",
-   "are cardiac-related indications for specific beta-blockers. Noncardiac indications for beta-blockers",
-   "include migraine prevention, glaucoma, hyperthyroidism, and essential tremors.",
-   "Dosage Forms and Administration",
-   "Most beta-blockers are available in oral formulations. Injectable beta-blockers are typically reserved",
-   "for emergent situations (such as arrhythmias and intraoperative tachycardia). Esmolol (Brevibloc) is a",
-   "beta-1 selective beta-blocker available in an intravenous (IV) dosage form only. Metoprolol (Kaspargo,",
-   "Lopressor, Toprol-XL), propranolol (Inderal LA, Inderal XL, InnoPran XL), and labetalol are available in",
-   "oral and IV forms. Pharmacy technicians should be aware that an IV dose of metoprolol is much",
-   "smaller than an oral dose.",
-   "Doses are typically titrated (meaning they begin low and are slowly increased). This decreases the risk"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 17,
-  "title": null,
-  "body": [
-   "of adverse effects, especially orthostatic hypotension.",
-   "Atenolol (Tenormin), metoprolol, nadolol (Corgard), propranolol, and timolol should not be",
-   "discontinued abruptly. Doses should be decreased gradually to prevent the risk of worsening cardiac",
-   "symptoms.",
-   "Oral metoprolol comes in IR and ER forms. These tablets may be divided in half; however, they should",
-   "not be crushed or chewed. IR tablets should be taken with meals.",
-   "Oral propranolol includes IR and long-acting forms. IR forms should be taken on an empty stomach;",
-   "long-acting forms can be taken without regard to meals but should be taken consistently. Long-acting",
-   "forms should not be crushed or chewed. As with metoprolol, the IV dose is much lower than the oral",
-   "dose.",
-   "Side Effects",
-   "Most adverse events are mild and transient and rarely require withdrawal of therapy. The most",
-   "common is fatigue. The primary side effect is bradycardia.",
-   "Contraindications",
-   "They are contraindicated in bradycardia, cardiogenic shock, and heart block. Specific beta-blockers",
-   "may have additional contraindications. Atenolol should not be used in patients with pulmonary edema",
-   "or who are pregnant. Carvedilol (Coreg), labetalol, pindolol, propranolol, sotalol (Betapace, Sorine,",
-   "Sotylize), and timolol in lung disorders, such as asthma and COPD. Nebivolol should not be used in",
-   "patients with liver impairment. Sotalol should be avoided in patients with long QT syndrome, kidney",
-   "dysfunction, or low potassium levels.",
-   "Cautions and Considerations",
-   "Atenolol, metoprolol, nadolol, propranolol, and timolol have boxed warnings for increased cardiac",
-   "symptoms (including worsening of angina and MI) with abrupt discontinuation. Gradual dose",
-   "reduction is recommended over several weeks, and physical activity should be limited. Sotalol has a",
-   "boxed warning for increased risk of life-threatening arrhythmias.",
-   "Safety Alert",
-   "Beta-blockers carry boxed warnings for increased risk of cardiac symptoms.",
-   "Nonselective beta-blockers should be used with caution in patients with bronchospastic disease,",
-   "because these drugs may inhibit the bronchodilating effects of endogenous catecholamines. Blocking",
-   "beta-2 receptors constricts airways in the lungs in addition to lowering BP. This can be harmful to",
-   "patients with impaired respiratory function, and care must be taken to choose drugs that selectively",
-   "block beta-1 receptors only. Beta-blockers that may be used by patients with asthma or COPD include",
-   "acebutolol (Sectral), atenolol, betaxolol, bisoprolol (Zebeta), esmolol, metoprolol, and nebivolol",
-   "(Bystolic).",
-   "Abrupt withdrawal can cause severe cardiac problems, such as an MI, angina, or arrhythmia. Thus,",
-   "patients should not stop taking a beta-blocker suddenly. If a change in medication is made, the dose"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 18,
-  "title": null,
-  "body": [
-   "must be decreased slowly until it is discontinued.",
-   "Patients with diabetes should use beta-blockers with caution. They can mask the usual signs and",
-   "symptoms of low blood glucose, such as increased HR, shakiness, anxiety, and confusion. The",
-   "pharmacist should counsel patients with diabetes who are taking beta-blockers.",
-   "Safety Alert",
-   "Beta-blockers should not be withdrawn abruptly. Dosage should be reduced gradually over 1–2",
-   "weeks.",
-   "Drug Interactions",
-   "Interactions most often involve drugs that slow the heart or alter their metabolism. Certain",
-   "antidepressants—especially SSRIs and SNRIs—can raise beta‑blocker levels, increasing the risk of",
-   "bradycardia and excessive blood‑pressure lowering. Beta-blockers can also interact with other",
-   "heart‑affecting medications, such as digoxin, amiodarone, or calcium channel blockers, which may",
-   "further slow HR. Stimulants and vasoconstrictors, such as pseudoephedrine, NSAIDs, caffeine, and",
-   "Adderall, may counteract beta‑blockers by raising BP or HR.",
-   "Sotalol should not be combined with other drugs that cause QT prolongation.",
-   "Direct Renin Inhibitors",
-   "Several drug classes used for hypertension involve the renin-angiotensin aldosterone system. This",
-   "chapter discussed two such drug classes, ACE inhibitors and ARBs. A newer class is the direct renin",
-   "inhibitors.",
-   "Renin is an enzyme made by the kidneys that starts the process of forming angiotensin II, a powerful",
-   "substance that tightens blood vessels. Direct renin inhibitors block renin, which lowers the production",
-   "of both angiotensin I and II. With less angiotensin II, blood vessels relax, lowering vascular resistance",
-   "and BP. Aliskiren (Tekturna) is the only direct renin inhibitor available in the United States.",
-   "Dosage Forms and Administration",
-   "Aliskiren is available in oral dosage forms. It may be taken with or without meals; however, consistent",
-   "administration is recommended. High-fat meals increase absorption.",
-   "Side Effects",
-   "Common side effects include diarrhea, skin rash, increased serum creatinine, and cough.",
-   "Contraindications",
-   "Contraindications include hypersensitivity to it or any component of the formulation and concomitant",
-   "use with an ACE inhibitor or ARB in patients with diabetes. It is contraindicated in children younger",
-   "than two years of age."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 19,
-  "title": null,
-  "body": [
-   "Cautions and Considerations",
-   "Aliskiren has a boxed warning related to pregnancy. Injury and death to a developing fetus may occur.",
-   "Safety Alert",
-   "Aliskiren (Tekturna), a direct renin inhibitor, has a boxed warning for the risk of injury or death to",
-   "a developing fetus. The other drugs related to the renin-angiotensin aldosterone system",
-   "discussed in this chapters (ACE inhibitors and ARBs) share this boxed warning.",
-   "Drug Interactions",
-   "Aliskiren may increase the risk of hyperkalemia. The risk is higher in patients with kidney impairment",
-   "or diabetes and those using other medications that increase potassium (such as NSAIDs and",
-   "potassium-sparing diuretics). Angioedema and anaphylaxis have occurred. Use with caution in",
-   "patients with a history of angioedema. Kidney function may worsen. This risk is higher in patients with",
-   "diabetes. It should be used with caution in patients with renal impairment.",
-   "It may enhance the hypotensive effects of drugs that lower BP and the potassium-raising effects of",
-   "other drugs (such as ACE inhibitors, ARBs, NSAIDs, and potassium supplements).",
-   "Its levels may be increased by atorvastatin, cyclosporine, and itraconazole.",
-   "Alpha-Blockers",
-   "Catecholamines naturally produced in the body can stimulate alpha receptors, which leads to",
-   "constriction of blood vessels and increased BP. Alpha-blockers are a class of drugs used to treat",
-   "patients with hypertension by preventing this stimulation. This relaxes the blood vessels and",
-   "decreases BP. It also delays bladder emptying, which is why this class may be used to treat benign",
-   "prostatic hyperplasia, a condition in which the prostate enlarges with age. More information can be",
-   "found in Chapter 15.",
-   "Thiazide Diuretics",
-   "Thiazide diuretics are common to treat hypertension. They work by eliminating sodium and water",
-   "from the body, which contributes to lowering BP. Chapter 15 addresses this drug class in detail.",
-   "Vasodilators",
-   "Hydralazine decreases BP by directly causing vasodilation. It primarily acts as an arteriolar vasodilator",
-   "with little effect on the venous circulation. It is FDA indicated to treat hypertensive emergency.",
-   "Dosage Forms and Administration",
-   "Oral tablets may be administered with or without food, but consistent administration is recommended."
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 20,
-  "title": null,
-  "body": [
-   "Injected hydralazine may be undiluted.",
-   "Side Effects",
-   "Side effects include headache, loss of appetite, dizziness, and anxiety.",
-   "Contraindications",
-   "Coronary artery disease and mitral valve rheumatic heart disease contraindicate use.",
-   "Cautions and Considerations",
-   "Hydralazine should be used with caution in patients with stroke and suspected heart disease due to",
-   "the risk of angina and other cardiac abnormalities. It may cause a lupus-like syndrome (patients",
-   "exhibit symptoms of lupus) and reduce red blood cells and WBCs. Some dosage forms contain",
-   "propylene glycol or tartrazine.",
-   "Drug Interactions",
-   "Hydralazine may enhance the BP-lowering effects of other antihypertensives.",
-   "Last modified: Wednesday, 17 June 2026, 9:10 AM"
-  ],
-  "section": "10.2 Hypertension and Drug Treatments"
- },
- {
-  "n": 21,
-  "title": "10.3 Cardiac Arrhythmias and Drug Treatments",
-  "body": [
-   "10.3 Cardiac Arrhythmias and Drug Treatments",
-   "Normal heart rhythm is called sinus rhythm because it originates in the SA node in the right atrium. In",
-   "adults at rest, it typically generates impulses at 60–100 BPM, which is considered the normal range.",
-   "Any deviation from normal sinus rhythm is an arrhythmia. Abnormalities of HR, rhythm, or both occur",
-   "when the HR is too slow or fast or the contractions of the ventricles and atria are not properly",
-   "coordinated.",
-   "An electrocardiogram (ECG or EKG) records and documents (in a graphical representation) the signals",
-   "sent through the conduction system of the heart, as shown in Figure 10.6. The spikes and dips on an",
-   "ECG are referred to as waves. Different waves and segments correspond to electrical activity in",
-   "various portions of the heart.",
-   "• P wave: activity in the atria (depolarization)",
-   "• PR interval: when electrical activity moves from the atria, through the bundle of His, and to the",
-   "ventricles",
-   "• QRS complex: ventricular activity (depolarization)",
-   "• ST segment: corresponds to ventricular contraction",
-   "• T wave: when the lower portion of the heart is repolarizing and preparing to contract again",
-   "▸ View long description"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 22,
-  "title": null,
-  "body": [
-   "▸ View long description",
-   "FIGURE 10.6 ECG Recording of Normal Electrical Heart Activity",
-   "ECG's show spikes and dips called waves. The color-coded waves",
-   "correspond to electrical activity in various parts of the heart.",
-   "© Paradigm Education Solutions",
-   "Tachycardia refers to an increased HR, and bradycardia is a decreased HR. Other terms, such as flutter",
-   "and fibrillation, refer to the ways certain parts of the heart beat out of sync with each other. Flutter",
-   "occurs when select portions of the heart (the atria, for example) are slightly out of sync. It is not",
-   "necessarily life threatening. Fibrillation occurs when large portions of the heart beat out of sequence.",
-   "Atrial fibrillation is not necessarily life threatening. Ventricular fibrillation, however, is an emergency",
-   "situation; no blood flows through the heart, so an electronic defibrillator is necessary to shock the",
-   "heart components back into sequence.",
-   "Table 10.3 shows abnormal heart rhythms and rates and their ECG tracings. They may be caused by",
-   "ischemia (deficient supply of blood to part of the body), MI, or alteration of pacemaking cells. Their",
-   "symptoms include palpitations, syncope (loss of consciousness), lightheadedness, visual",
-   "disturbances, pallor (paleness), cyanosis (bluish skin discoloration), weakness, sweating, chest pain,",
-   "and hypotension.",
-   "TABLE 10.3 Abnormal Heart Rhythms",
-   "Arrhythmia Beats per Minute Electrocardiogram",
-   "Tachycardia >100",
-   "© Paradigm Education Solutions",
-   "Bradycardia <60",
-   "© Paradigm Education Solutions"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 23,
-  "title": null,
-  "body": [
-   "Arrhythmia Beats per Minute Electrocardiogram",
-   "atrial flutter 200–350",
-   "© Paradigm Education Solutions",
-   "atrial fibrillation 100–175",
-   "© Paradigm Education Solutions",
-   "premature atrial contraction variable",
-   "© Paradigm Education Solutions",
-   "premature ventricular contraction variable",
-   "© Paradigm Education Solutions",
-   "ventricular fibrillation variable",
-   "© Paradigm Education Solutions",
-   "Medication therapy for arrhythmias aims to restore and maintain normal sinus rhythm or control HR.",
-   "Antiarrhythmic drugs act by modifying the electrophysiologic properties of cardiac cells, often by",
-   "affecting ion channels in cell membranes:",
-   "• Sodium (Na+) and calcium (Ca2+) channels influence SA node automaticity and atrial/ventricular",
-   "depolarization.",
-   "• Potassium (K+) channels influence repolarization and action potential duration.",
-   "Ion channels are protein structures that function like gates, opening or closing in response to",
-   "electrical or chemical conditions. Drugs may open or block these channels to adjust electrical",
-   "conduction and stabilize rhythm (see Figure 10.7)."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 24,
-  "title": null,
-  "body": [
-   "FIGURE 10.7 Gatekeeper Role of Cardiovascular Drugs",
-   "Drugs may act to close ion channels, allowing fewer ions to penetrate",
-   "cell membranes, or open ion channels, allowing more ions to",
-   "penetrate.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "Table 10.4 lists common antiarrhythmic agents, which are organized into classes based on their",
-   "mechanism of action. These classes include membrane-stabilizing agents or sodium channel",
-   "blockers (class I antiarrhythmics) and potassium channel blockers (class III antiarrhythmics). Beta-",
-   "blockers (class II antiarrhythmics) and calcium channel blockers (class IV antiarrhythmics) were",
-   "discussed earlier in the Hypertension and Drug Treatments section.",
-   "TABLE 10.4 Common Antiarrhythmic Agents",
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosages Status",
-   "Membrane-Stabilizing Agents/Sodium Channel Blockers (Class I)",
-   "disopyramide dye-soe-PEER-a- capsule varies Rx",
-   "(Norpace) mide",
-   "flecainide FLEK-a-nide tablet 50–200 mg 2 Rx",
-   "(Tambocor) times a day",
-   "lidocaine LYE-doe-kane injection 50–100 mg for 1 Rx",
-   "(Xylocaine) or 2 doses",
-   "mexiletine (Mexitil) mex-IL-a-teen capsule 150–300 mg every Rx",
-   "8–12 hr",
-   "procainamide proe-KANE-a- injection 2–6 mg/min Rx",
-   "mide",
-   "propafenone proe-PAF-e-none capsule, 150–300 mg 3 Rx",
-   "(Rythmol) tablet times a day",
-   "quinidine KWIN-i-deen injection, varies Rx",
-   "tablet",
-   "Beta-Blockers (Class II), see Table 10.1",
-   "Potassium Channel Blockers (Class III)",
-   "amiodarone am-ee-OH-da- injection, varies Rx",
-   "(Cordarone, rone tablet",
-   "Nexterone,",
-   "Pacerone)"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 25,
-  "title": null,
-  "body": [
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosages Status",
-   "dofetilide (Tikosyn) doe-FET-il-ide capsule 500 mcg 2 times a Rx",
-   "day",
-   "dronedarone droe-NE-da-rone tablet 400 mg 2 times a Rx",
-   "(Multaq) day",
-   "Calcium Channel Blockers (Class IV), see Table 10.1",
-   "Miscellaneous Antiarrhythmic Agents",
-   "adenosine ah-DEN-oh-seen injection 6 mg rapid once; Rx",
-   "may repeat with",
-   "12 mg × 1–2",
-   "doses",
-   "atropine AT-roe-peen injection, varies Rx",
-   "tablet",
-   "digoxin (Digitek, di-JOX-in injection, varies Rx",
-   "Digox, Lanoxin) oral solution,",
-   "tablet",
-   "isoproterenol eye-soe-proe- injection 2–10 mcg/min Rx",
-   "TER-e-nawl",
-   "ivabradine eye-VAB-ra-deen tablet 2.5–7.5 mg twice Rx",
-   "(Corlanor) daily",
-   "Antidote for Digoxin Toxicity",
-   "digoxin immune di-JOX-in i-MYUN injection varies Rx",
-   "Fab (DigiFab) fab",
-   "Membrane-Stabilizing Agents/Sodium Channel Blockers (Class I",
-   "Antiarrhythmics)",
-   "A membrane-stabilizing agent slows the movement of sodium ions into myocardial cells, which is",
-   "why this class of antiarrhythmics is also known as sodium channel blockers. As a result, the cells",
-   "require a stronger signal to trigger an action potential, which dampens potential abnormal rhythms",
-   "and HRs. Common agents used to treat life-threatening ventricular arrhythmias include disopyramide",
-   "(Norpace), flecainide (Tambocor), lidocaine, mexiletine, and propafenone (Rythmol). Procainamide is",
-   "used for life-threatening atrial arrhythmias. See Tables 10.5 and 10.6 for additional information."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 26,
-  "title": null,
-  "body": [
-   "Safety Alert",
-   "Norpace (disopyramide, a membrane-stabilizing agent) and Norvasc (amlodipine, a calcium",
-   "channel blocker) could be confused.",
-   "Dosage Forms and Administration",
-   "See Table 10.4.",
-   "Side Effects",
-   "See Table 10.5.",
-   "TABLE 10.5 Membrane-Stabilizing Agents (Class I",
-   "Antiarrhythmics) Side Effects, Cautions and Considerations, and",
-   "Drug Interactions",
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "disopyramide hypotension, avoid use in HF due to HR clarithromycin,",
-   "(Norpace) anticholinergic reduction erythromycin,",
-   "effects, headache, fluoroquinolones",
-   "gas, muscle aches",
-   "and pains",
-   "flecainide dizziness, shortness avoid use in HF due to HR cisapride, ritonavir",
-   "(Tambocor) of breath, headache, reduction",
-   "nausea, fatigue,",
-   "palpitations, tremor,",
-   "angina",
-   "lidocaine bradycardia, often used to treat acute MI anticonvulsants",
-   "hypotension,",
-   "dizziness, drowsiness,",
-   "blurred vision,",
-   "confusion",
-   "mexiletine palpitations, chest can cause leukopenia (low caffeine, cimetidine,",
-   "pain, dizziness, number of WBCs) and rifampin, theophylline",
-   "tremor, nervousness, agranulocytosis (a severe",
-   "insomnia, nausea, blood condition)",
-   "vomiting, blurred",
-   "vision, headache,",
-   "shortness of breath"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 27,
-  "title": null,
-  "body": [
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "procainamide anorexia, nausea, can cause HF in patients amiodarone,",
-   "vomiting, diarrhea, with ventricular dysfunction antiarrhythmics,",
-   "lupus-like syndrome can cause leukopenia (low cimetidine,",
-   "number of WBCs) and fluoroquinolones,",
-   "agranulocytosis (a severe ranitidine,",
-   "blood condition) thioridazine,",
-   "ziprasidone",
-   "propafenone new arrhythmias, may worsen HF and cimetidine, digoxin,",
-   "(Rythmol) dizziness, nausea, interfere with pacemakers; ritonavir, selective",
-   "vomiting patients should be serotonin reuptake",
-   "connected to a cardiac inhibitors,",
-   "monitor at the beginning of theophylline",
-   "therapy or with any increase",
-   "in dosage",
-   "quinidine cinchonism, gluconate, polygluconate, amiodarone, antacids,",
-   "hypotension, and sulfate salts of cimetidine",
-   "anticholinergic quinidine contain varying",
-   "effects, headache, amounts of active drug and",
-   "tinnitus, confusion, are not interchangeable;",
-   "nausea can cause",
-   "thrombocytopenia (low",
-   "platelets)",
-   "Contraindications",
-   "Disopyramide is contraindicated in patients with cardiogenic shock, preexisting second- or third-",
-   "degree AV block, long QT syndrome, or sick sinus syndrome.",
-   "Contraindications to flecainide include preexisting second- or third-degree AV block, cardiogenic",
-   "shock, coronary artery disease, or concurrent use of ritonavir or amprenavir.",
-   "Systemic lidocaine should be avoided in patients with Stokes-Adams syndrome; Wolff-Parkinson-",
-   "White syndrome; or severe degrees of SA, AV, or intraventricular heart block. Some commercially",
-   "available premixed lidocaine for injection may include corn-derived products and should be avoided in",
-   "patients with corn hypersensitivity. Mexiletine is contraindicated in patients with cardiogenic shock or",
-   "second- or third-degree AV block. Procainamide should not be used in patients with complete heart",
-   "block, second-degree AV block, or an abnormal heart rhythm called torsades de pointes.",
-   "Contraindications to propafenone include SA, AV, and intraventricular disorders; Brugada syndrome;",
-   "sinus bradycardia; cardiogenic shock; uncompensated cardiac failure; marked hypotension;",
-   "bronchospastic disorders; severe pulmonary disease; and uncorrected electrolyte abnormalities.",
-   "Quinidine should not be used in patients with thrombocytopenia (low platelet count),",
-   "thrombocytopenic purpura, myasthenia gravis, heart block greater than first degree, or idiopathic",
-   "conduction delays or with concurrent use of quinolone antibiotics, cisapride, amprenavir, or ritonavir.",
-   "Cautions and Considerations"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 28,
-  "title": null,
-  "body": [
-   "Disopyramide, flecainide, mexiletine, procainamide, propafenone, and quinidine carry boxed warnings",
-   "stating they should be reserved for patients with life-threatening ventricular arrhythmias.",
-   "Procainamide carries additional boxed warnings for the risk of drug-induced lupus-like syndrome and",
-   "hematologic disorders. Table 10.5 presents other cautions and considerations unique to specific",
-   "membrane-stabilizing agents. These agents should be used cautiously in patients with HF due to",
-   "potential overreduction of HR.",
-   "Drug Interactions",
-   "See Table 10.6.",
-   "TABLE 10.6 Potassium Channel Blockers (Class III",
-   "Antiarrhythmics) Side Effects, Cautions and Considerations, and",
-   "Drug Interactions",
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "amiodarone blue skin discoloration, takes days to months azole antifungals,",
-   "(Nexterone, thyroid toxicity, lung for full effects cimetidine, fentanyl,",
-   "Pacerone) issues, liver toxicity, must use glass bottle fluoroquinolones,",
-   "fatigue, tremor, for IV solution loratadine, macrolide",
-   "photosensitivity, anorexia, can cause fatal antibiotics, other",
-   "constipation, nausea, toxicities to lungs, antiarrhythmics, statins,",
-   "vomiting, blurred vision liver, and heart—use warfarin",
-   "with caution contains",
-   "iodine",
-   "dofetilide new arrhythmias, used in cardioversion cimetidine, ketoconazole,",
-   "(Tikosyn) headache, chest pain, procedures to restore trimethoprim, verapamil",
-   "dizziness, shortness of normal rhythm",
-   "breath, nausea",
-   "dronedarone dermatitis, fatigue, similar to azole antifungals,",
-   "(Multaq) hypokalemia, kidney amiodarone, but cimetidine, fentanyl,",
-   "dysfunction, liver without the iodine. fluoroquinolones,",
-   "dysfunction, skin rash may increase risk of loratadine, macrolide",
-   "death in patients with antibiotics, other",
-   "symptomatic HF antiarrhythmics, statins,",
-   "may increase risk of warfarin",
-   "death and stroke in",
-   "patients with",
-   "permanent atrial",
-   "fibrillation",
-   "Beta-Blockers (Class II Antiarrhythmics)",
-   "Beta-blockers are commonly used to treat cardiac arrhythmias. Information on beta-blockers can be",
-   "found in the Hypertension and Drug Treatments section of this chapter and Table 10.1."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 29,
-  "title": null,
-  "body": [
-   "Potassium Channel Blockers (Class III Antiarrhythmics)",
-   "As their name suggests, potassium channel blockers (class III antiarrhythmics) block potassium",
-   "channels in cardiac muscle cells. Similar to class I antiarrhythmic drugs, they slow the influx of a",
-   "positively charged ion. This makes the cell membrane more stable and lowers its ability to depolarize,",
-   "so the electrical charge must be stronger to make the heart beat. This effect regulates heart rhythm",
-   "because it decreases the incidence of abnormal beats. See Table 10.6 for details on side effects,",
-   "cautions and considerations, and drug interactions.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "Dosage Forms and Administration",
-   "Amiodarone (Nexterone, Pacerone) has an unusually long half-life. This means establishing control",
-   "over the arrythmia may take several days to several weeks with the IV form and 1–4 weeks with the",
-   "oral dose. Dofetilide (Tikosyn) must be initiated or reinitiated in a hospital setting. The patient",
-   "requires a facility that can provide monitoring and resuscitation for three days. Dronedarone (Multaq)",
-   "should be taken with the morning and evening meals. Grapefruit should be avoided.",
-   "Side Effects",
-   "Potassium channel blockers are known to cause a variety of unique and sometimes serious and fatal",
-   "side effects; see Table 10.6.",
-   "Contraindications",
-   "Amiodarone is contraindicated in patients with hypersensitivity to iodine, severe sinus node",
-   "dysfunction, second- or third-degree AV block, bradycardia, or cardiogenic shock.",
-   "Dofetilide is contraindicated in patients with a long QT interval or severe kidney impairment.",
-   "Concurrent use of cimetidine, dolutegravir, hydrochlorothiazide, itraconazole, ketoconazole, megestrol,",
-   "prochlorperazine, trimethoprim, or verapamil contraindicates the administration of dofetilide.",
-   "Dronedarone should not be used in patients with permanent atrial fibrillation, symptomatic HF, liver or",
-   "lung toxicity from amiodarone use, second- or third-degree AV block, bradycardia (heart rates below",
-   "60 BPM), or severe liver impairment or patients who are pregnant or breast-feeding. Agents that"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 30,
-  "title": null,
-  "body": [
-   "prolong the QT interval should not be used with dronedarone.",
-   "Safety Alert",
-   "The potassium channel blockers amiodarone, dofetilide, and dronedarone all carry boxed",
-   "warnings.",
-   "Cautions and Considerations",
-   "Amiodarone has several boxed warnings. One states that it should be used only in patients who have",
-   "life-threatening arrhythmias. Three others warn of the risks of severe liver toxicity, exacerbation of",
-   "arrhythmias, and pulmonary toxicity.",
-   "Dofetilide has a boxed warning stating that it must be initiated in a setting with clinical monitoring due",
-   "to a risk of arrhythmias. It should be used cautiously in patients with renal impairment.",
-   "Dronedarone also has boxed warnings: It may increase the risk of death (and should not be used for)",
-   "in patients with symptomatic HF or permanent atrial fibrillation.",
-   "Amiodarone, dofetilide, and dronedarone must all be dispensed with FDA Medication Guides.",
-   "Other cautions and considerations for potassium channel blockers can be found in Table 10.6.",
-   "Drug Interactions",
-   "See Table 10.6.",
-   "Calcium Channel Blockers (Class IV Antiarrhythmics)",
-   "The calcium channel blockers diltiazem and verapamil (nondihydropyridines) may be used to treat",
-   "cardiac arrhythmias. Information on these drugs can be found in the Hypertension and Drug",
-   "Treatments section of this chapter and Table 10.1.",
-   "Other Agents Used to Treat Arrhythmias",
-   "In addition to the class I–IV antiarrhythmics, other agents are used to treat cardiac arrhythmias,",
-   "including adenosine, atropine, digoxin, isoproterenol, and ivabradine. Each has a different mechanism",
-   "of action.",
-   "Adenosine is a fast‑acting IV medication used to quickly stop episodes of paroxysmal",
-   "supraventricular tachycardia. It briefly blocks conduction through the AV node to interrupt the",
-   "abnormal rhythm and restore normal sinus rhythm. Because it has a very short half‑life—only a few",
-   "seconds—its effects start and end almost immediately, making it especially useful in emergency",
-   "situations.",
-   "Atropine is an anticholinergic agent that increases HR and CO. It is used to treat bradycardia. Low",
-   "doses may worsen bradycardia; high doses may cause the HR to increase too much, which increases",
-   "oxygen demand, which can result in ischemia and lead to arrhythmias. Atropine is also used as a"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 31,
-  "title": null,
-  "body": [
-   "preoperative medication to inhibit salivation and secretions during surgery.",
-   "Digoxin (Digitek, Digox, Lanoxin) may be used to manage atrial flutter and fibrillation. It is also often",
-   "used to treat symptoms of HF. It works by inhibiting sodium-potassium adenosine triphosphatase, an",
-   "enzyme that regulates the influx of ions into cardiac muscle cells. It also alters SA node conductivity,",
-   "conduction velocity through the heart, and rest time between beats. Digoxin increases the force of",
-   "velocity of muscle contraction, making the heart pump more efficiently.",
-   "Safety Alert",
-   "Digoxin (Digitek, Digox, Lanoxin) is considered a narrow therapeutic index drug. This means the",
-   "difference between its therapeutic dose and toxic dose is small.",
-   "Isoproterenol (Isuprel) dilates coronary vessels. It is used parenterally to treat ventricular arrhythmias",
-   "due to AV block and in bradyarrhythmias (slow, irregular heartbeats). It may be temporarily treat third-",
-   "degree AV block until pacemaker insertion is performed. It increases HR and contractility.",
-   "Ivabradine (Corlanor) is a heart rate–lowering medication that works by inhibiting specific sodium",
-   "channels (called funny channels) in the SA node. This slows the pacemaker current and reduces heart",
-   "rate without affecting contractility or BP. It is used for stable chronic heart failure and inappropriate",
-   "sinus tachycardia when beta‑blockers are ineffective or not tolerated.",
-   "Dosage Forms and Administration",
-   "Table 10.4 lists dosage form information for atropine, digoxin, and isoproterenol.",
-   "Side Effects",
-   "Table 10.7 lists side effect information for adenosine, atropine, digoxin, and isoproterenol.",
-   "Contraindications",
-   "Adenosine is contraindicated in second- or third-degree AV block (unless the patient has a functioning",
-   "pacemaker), sick sinus syndrome without a pacemaker, symptomatic bradycardia, and active",
-   "bronchospastic disease (e.g., severe asthma) when alternatives exist.",
-   "Atropine has no contraindications.",
-   "Patients who have hypersensitivity to digitalis or digoxin or a diagnosis of ventricular fibrillation",
-   "should not use digoxin.",
-   "Isoproterenol is contraindicated in patients with angina, preexisting ventricular arrhythmias,",
-   "tachyarrhythmias, or cardiac glycoside intoxication.",
-   "Ivabradine is contraindicated in patients with acute decompensated HF; BP below 90/50 mmHg; sick",
-   "sinus syndrome or AV block unless paced; a resting HR under 60 bpm before treatment; severe",
-   "hepatic impairment; pacemaker dependence; concurrent use of strong CYP3A4 inhibitors, such as",
-   "ketoconazole or clarithromycin and in pregnancy due to the risk of fetal toxicity."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 32,
-  "title": null,
-  "body": [
-   "Cautions and Considerations",
-   "Table 10.7 lists general cautions and considerations for adenosine, atropine, digoxin, and",
-   "isoproterenol.",
-   "Digoxin should be used with caution because of the possibility of systemic accumulation. Patients",
-   "who take it commonly experience digitalis toxicity, commonly referred to as dig (pronounced didge)",
-   "toxicity. This effect is especially common among older adults. The three primary signs are nausea,",
-   "vomiting, and arrhythmias. Patients may also experience vertigo or general weakness or see yellow-",
-   "green halos around objects. If any of these signs or symptoms occur, the drug should be withdrawn",
-   "immediately. Digoxin immune Fab (DigiFab) is an antidote for digitalis toxicity. It is an antibody",
-   "fragment that binds to digoxin, inactivating the drug, which is then excreted by the kidneys.",
-   "Pharm Fact",
-   "Digoxin was originally derived from the foxglove plant.",
-   "Drug Interactions",
-   "See Table 10.7.",
-   "TABLE 10.7 Miscellaneous Antiarrhythmic Agents Side Effects,",
-   "Cautions and Considerations, and Drug Interactions",
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "adenosine flushing, chest Reactive airway disease methylxanthines",
-   "pressure or chest pain, (adenosine can trigger (caffeine, theophylline)",
-   "dyspnea (shortness of bronchospasm); may decrease effectiveness,",
-   "breath), sense of cause transient asystole dipyridamole increases",
-   "impending doom, (flat line on an ECG); effect and requires",
-   "lightheadedness, doses must be adjusted lower doses,",
-   "hypotension, transient in patients taking carbamazepine",
-   "arrhythmias (PVCs, dipyridamole or after enhances AV block, AV",
-   "brief asystole, sinus heart transplant due to nodal blocking drugs",
-   "pause), nausea, increased sensitivity; (beta‑blockers, non‑DHP",
-   "headache, metallic caffeine and theophylline calcium channel",
-   "taste antagonize effects, so blockers) increase risk",
-   "higher doses may be of bradycardia or",
-   "needed. asystole"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 33,
-  "title": null,
-  "body": [
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "atropine dry mouth, dry skin, Anaphylaxis other agents that",
-   "blurred vision, urinary Risk of hyperthermia in increase HR,",
-   "retention, tachycardia, high environmental ipratropium, potassium",
-   "constipation temperature citrate, tiotropium,",
-   "Psychosis in sensitive umeclidinium",
-   "individuals",
-   "Use with caution in",
-   "patients with HF,",
-   "tachyarrhythmia, or",
-   "hypertension",
-   "Avoid use in patients at",
-   "risk of GI obstruction,",
-   "obstructive uropathy, or",
-   "other conditions resulting",
-   "in urinary retention",
-   "Renal and hepatic",
-   "impairment may prolong",
-   "the effects",
-   "digoxin dizziness, confusion, Avoid switching between amiodarone,",
-   "(Digitek, nausea, gynecomastia brand and generic atorvastatin,",
-   "Digox, (breast enlargement), versions dronedarone,",
-   "Lanoxin) anorexia, mental Narrow therapeutic index; itraconazole,",
-   "disturbances, heart blood levels should be metronidazole,",
-   "block monitored; patients ombitasvir / paritaprevir",
-   "should be monitored for / ritonavir, quinidine,",
-   "signs and symptoms of ritonavir, siponimod,",
-   "toxicity; use with caution sucralfate, thyroid",
-   "in patients with renal hormones",
-   "impairment (dosage",
-   "adjustment needed) and",
-   "patients with",
-   "hypothyroidism",
-   "isoproterenol headache, Use with caution in inhaled anesthetics,",
-   "(Isuprel) nervousness, patients with diabetes linezolid, theophylline",
-   "restlessness, (may increase glucose",
-   "hypokalemia, tremor, levels) and",
-   "blurred vision, hyperthyroidism;",
-   "pulmonary edema contains sulfites and may",
-   "cause allergic reaction in",
-   "susceptible patients",
-   "May cause ischemia"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 34,
-  "title": null,
-  "body": [
-   "Generic Cautions and Significant Drug",
-   "Side Effects",
-   "(Brand) Considerations Interactions",
-   "ivabradine bradycardia, brief Avoid in patients with strong CYP3A4",
-   "(Corlanor) episodes of enhanced very low resting HRs, inhibitors (e.g.,",
-   "brightness in the visual disturbances may ketoconazole,",
-   "visual field, affect driving at night, clarithromycin, ritonavir)",
-   "hypertension, atrial titrate dose based on should not be used;",
-   "fibrillation, resting HR after 2 weeks CYP3A4 inducers, such",
-   "palpitations, fatigue, as rifampin,",
-   "headache, visual carbamazepine, and St.",
-   "disturbances in John’s wort, reduce",
-   "low‑light settings. effectiveness; drugs that",
-   "slow HR, including",
-   "beta‑blockers, digoxin,",
-   "and amiodarone, can",
-   "have additive",
-   "bradycardic effects",
-   "Last modified: Wednesday, 17 June 2026, 9:11 AM"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 35,
-  "title": null,
-  "body": [
-   "10.4 Angina, MI, and Corresponding Drug Treatments",
-   "Ischemia, inadequate blood supply to an organ, usually occurs as a result of blockage in the coronary",
-   "arteries that supply the heart with blood. Angina pectoris (often referred to simply as angina) is chest",
-   "pain caused by myocardial ischemia. Tissue damage is not extensive enough to be considered a MI",
-   "but does cause recurring chest pain episodes.",
-   "Common types of angina include the following:",
-   "Stable angina is characterized by effort-induced pain from physical activity or emotional stress. It is",
-   "relieved by rest and usually predictable and reproducible. It is the most common form of angina.",
-   "Unstable angina is characterized by pain that occurs with increasing frequency, diminishes the ability",
-   "to work, and has a decreasing response to treatment. It may be a warning sign of an impending MI.",
-   "Variant angina is characterized by pain due to a coronary artery spasm. It may occur at certain times",
-   "of day and is often induced by cold weather, stress, medications that constrict blood vessels, or",
-   "smoking.",
-   "The characteristic symptom of angina is severe chest discomfort, which may be described as",
-   "heaviness, pressure, tightness, choking, a squeezing sensation, or a combination of these. Other",
-   "symptoms may include sweating, dizziness, or dyspnea (shortness of breath). Diagnosis is made from",
-   "physical examination, EKGs, a coronary angiogram, and a radioisotope study. Risk factors include the",
-   "following:",
-   "• advanced age",
-   "• coronary artery disease",
-   "• hypertension",
-   "• increased serum glucose levels (diabetes)",
-   "• increased serum lipoprotein levels",
-   "• obesity",
-   "• smoking",
-   "• stress",
-   "Angina is typically treated with beta-blockers, calcium channel blockers, and nitrates. Ranolazine may",
-   "also be used."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 36,
-  "title": null,
-  "body": [
-   "A MI may cause pain in the chest that radiates down the left arm.",
-   "pics five/Shutterstock.com",
-   "When one or more coronary arteries become significantly blocked (usually 70+%), the heart muscle is",
-   "reduced, leading to ischemia and tissue damage. When it is deprived of oxygen long enough, cells die",
-   "(infarct), and the result is an MI, signaled by the following symptoms:",
-   "• tightness, heaviness, or a squeezing sensation in the chest",
-   "• chest, neck, or jaw pain",
-   "• chest pain that radiates down the left arm",
-   "• indigestion or nausea",
-   "• a sense of impending doom",
-   "• weakness or fatigue",
-   "• sweating",
-   "Factors that increase the risk of an MI include a history of angina, cigarette smoking, atherosclerosis,",
-   "hypertension, diabetes, hyperlipidemia, obesity, physical inactivity, older age, and family history of",
-   "early heart disease. Additional contributors may include excessive alcohol use and reduced",
-   "pulmonary function. Approximately one million US people experience an MI each year, and early",
-   "medical intervention is essential to reduce mortality.",
-   "Lifestyle modifications may be recommended to reduce the risk of an MI, such as the following:",
-   "• smoking cessation",
-   "• controlling BP",
-   "• regular physical activity",
-   "• healthy eating patterns",
-   "• maintaining a healthy weight",
-   "• using preventive medications when appropriate (such as aspirin and statins for high-risk",
-   "individuals)",
-   "• managing diabetes",
-   "Acute MI is considered a medical emergency. Initial treatment focuses on restoring blood",
-   "flow, controlling BP, reducing myocardial workload, and preventing lethal arrhythmias. Early",
-   "management may include oxygen, nitroglycerin, aspirin, and reperfusion therapy. Long‑term treatment",
-   "may involve beta‑blockers, ACE inhibitors or ARBs, statins, antiplatelets, and anticoagulants when",
-   "indicated. Calcium channel blockers or nitrates may also be used in patients with ongoing ischemia.",
-   "See Table 10.8 for common treatments for angina and MI.",
-   "TABLE 10.8 Common Agents for Angina and Myocardial Infarction",
-   "Common Dispensing",
-   "Generic (Brand) Pronunciation Dosage Form",
-   "Dosage Status",
-   "ACE Inhibitors, see Table 10.1",
-   "Anticoagulants, see Table 10.11",
-   "Antihyperlipidemics, see Table 10.10"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 37,
-  "title": null,
-  "body": [
-   "Common Dispensing",
-   "Generic (Brand) Pronunciation Dosage Form",
-   "Dosage Status",
-   "Beta-Blockers, see Table 10.1",
-   "Calcium Channel Blockers, see Table 10.1",
-   "Nitrates",
-   "Short-Acting Nitrates",
-   "nitroglycerin nye-troe-GLISS- capsule, injection, varies Rx",
-   "(GoNitro, Minitran, er-in rectal ointment,",
-   "Nitro-Bid, Nitro-Dur, sublingual tablet,",
-   "Nitro-Time, transdermal",
-   "Nitrolingual, ointment,",
-   "NitroMist, transdermal patch,",
-   "Nitrostat, Rectiv) translingual solution,",
-   "translingual spray",
-   "Long-Acting Nitrates",
-   "isosorbide dinitrate eye-soe-SOR-bide capsule, sublingual ER: 40– Rx",
-   "(Dilatrate-SR, dye-NYE-trate tablet, tablet 160 mg a",
-   "Isordil) day",
-   "IR: 10–",
-   "40 mg 2 or",
-   "3 times a",
-   "day",
-   "isosorbide eye-soe-SOR-bide sublingual tablet, ER: 60– Rx",
-   "mononitrate mon-oh-NYE- tablet 120 mg 1",
-   "trate time a day",
-   "IR: 20 mg 2",
-   "times a day",
-   "Metabolic Modifier",
-   "ranolazine ra-NOE-la-zeen tablet 500– Rx",
-   "(Ranexa) 1,000 mg 2",
-   "times a day",
-   "Nitrates",
-   "Vasodilators are drugs that relax smooth muscle and dilate blood vessels. The most frequently used",
-   "vasodilators belong to a drug class called nitrates. A nitrate dilates coronary vessels, allowing more",
-   "oxygen and nutrients to reach cardiac muscle cells. These actions relieve chest pain and ischemia.",
-   "Put Down Roots"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 38,
-  "title": null,
-  "body": [
-   "The drug stem nitr- in the generic name identifies a nitrate.",
-   "Nitrates can be categorized as short acting (typically used for angina attacks and acute MI) or long",
-   "acting (used to prevent frequent angina attacks). See Table 10.9 for more details on nitrates.",
-   "Dosage Forms and Administration",
-   "Nitroglycerin (GoNitro, Minitran, Nitro-Bid, Nitro-Dur, Nitro-Time, Nitrolingual, NitroMist, Nitrostat) is",
-   "used for angina and acute MI. The IV form is also indicated for HF and hypertensive emergency.",
-   "Nitroglycerin (Rectiv) is an ointment applied rectally and also used for chronic anal fissures. Dosing",
-   "instructions depend on the form and indication.",
-   "Only the sublingual and translingual (absorption through the tongue into systemic circulation) routes",
-   "of nitroglycerin should be used for acute angina attacks. These include the sublingual tablet",
-   "(Nitrostat), sublingual packet (GoNitro), translingual solution (Nitrolingual), and sublingual/",
-   "translingual spray (Nitromist). The sublingual and translingual dosage forms are applied under the",
-   "tongue. For an acute angina attack, a patient should place one tablet or apply 1–2 sprays every 3–5",
-   "minutes, with a maximum of three doses in a 15-minute period. If pain does not subside within 5",
-   "minutes after taking one dose, the patient should call 911. When nitroglycerin is used for angina",
-   "prophylaxis, it should be taken a few minutes before the activity or stress that might cause an anginal",
-   "attack.",
-   "Nitroglycerin patches (Nitro-Dur) should not be allowed to remain on the skin for 24 hours. A drug-free",
-   "time is necessary, usually when sleeping, or tolerance will develop. The label should instruct the",
-   "patient in this procedure. Nitroglycerin topical ointment (Nitro-Bid) also requires a drug-free interval.",
-   "In capsule and sublingual tablet dosage forms, nitroglycerin is dispensed in its original amber glass",
-   "container. Pharmacy staff must not repackage it, because it adheres to soft plastic, causing it to lose",
-   "its effectiveness. The patient should replenish the sublingual tablets every six months, even if unused,",
-   "and dispose of the remaining tablets.",
-   "The rectal ointment should be dispensed in the original box because it includes dosing markings.",
-   "Isosorbide dinitrate (Dilatrate-SR, Isordil) is used for the same purposes as nitroglycerin: to prevent",
-   "angina and HF.",
-   "Safety Alert",
-   "Dilatrate-SR (a nitrate) and Dilacor XR (a calcium channel blocker) are often confused.",
-   "Isosorbide mononitrate is a nitrate used to treat angina. It is available as IR and ER tablets. The IR",
-   "form is dosed twice a day, seven hours apart. ER tablets are dosed once a day and scored for splitting.",
-   "Side Effects",
-   "Nitroglycerin can cause severe headaches when a patient first takes it; aspirin or acetaminophen may",
-   "provide relief. To prevent headaches, the dose can be reduced; for a patch or ointment, it can be",
-   "placed lower on the body and gradually moved to the chest as the patient acclimates to the",
-   "medication. Nitroglycerin can also cause orthostatic hypotension when first used, so patients should"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 39,
-  "title": null,
-  "body": [
-   "be advised to move slowly, especially when changing from a sitting or lying position. It can also cause",
-   "flushing. When it must be discontinued, the drug should be tapered and not stopped abruptly.",
-   "Both nitroglycerin tablets and the spray may produce a stinging sensation under the tongue.",
-   "Contraindications",
-   "Patients should not take erectile dysfunction (ED) drugs, such as avanafil (Stendra), sildenafil (Viagra),",
-   "vardenafil (Levitra, Staxyn), and tadalafil (Adcirca, Alyq, Cialis). These also cause vasodilation, and",
-   "additive effects between these drug classes could lower BP to dangerous levels, with a potentially",
-   "lethal outcome. Nitrates are contraindicated in patients with a hypersensitivity to organic nitrates.",
-   "Nitroglycerin is contraindicated in patients with increased intracranial pressure or severe anemia.",
-   "Safety Alert",
-   "Nitrates should never be used with the ED medications avanafil (Stendra), sildenafil (Viagra),",
-   "vardenafil (Levitra, Staxyn), and tadalafil (Adcirca, Alyq, Cialis) due to the risk of life-threatening",
-   "hypotension.",
-   "Cautions and Considerations",
-   "Because short-acting dosage forms are designed for immediate absorption, sublingual and buccal",
-   "(through the cheek) tablets should not be swallowed. Instead, they should be placed in the mouth and",
-   "allowed to dissolve. Long-acting oral forms are swallowed and should be taken on an empty stomach",
-   "with a full glass of water.",
-   "If a patient does not get relief from chest pain within 5 minutes of taking a dose of short-acting",
-   "nitroglycerin, emergency medical care (such as 911) should be called, and the patient should repeat",
-   "the dose. If this second dose is needed, the patient could be experiencing an MI and should be",
-   "medically evaluated immediately. Three doses can be used within a 15-minute period.",
-   "Sublingual tablets must be kept in their original, amber-colored container and protected from light,",
-   "heat, and moisture. They lose their effectiveness easily in warm and moist conditions. Once the bottle",
-   "is opened, the tablets expire in six months, and the date on which it was opened should be written on",
-   "the container. After six months have passed, the patient should properly dispose of any remaining",
-   "tablets.",
-   "Tolerance is an additional concern. This occurs after constant exposure, resulting in reduced",
-   "effectiveness. Therefore, a drug-free period of at least eight hours a day (usually overnight) is",
-   "necessary. For example, the transdermal nitrate patch should be removed before bedtime and left off",
-   "overnight. A new patch should be applied in the morning. The label should instruct the patient in this",
-   "procedure.",
-   "Drug Interactions",
-   "Nitrates may increase the vasodilatory effects of other vasodilators and heighten the hypotensive",
-   "effect of other drugs may be heightened. Phosphodiesterase-5 (PDE-5) inhibitors should never be",
-   "used with nitrates."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 40,
-  "title": null,
-  "body": [
-   "Ergot derivatives may decrease the effects of nitrates. Nitrates should not be combined with nitric",
-   "oxide due to increased risk of methemoglobinemia. Nitrates may enhance the adverse effects of",
-   "riociguat.",
-   "Metabolic Modifiers",
-   "Ranolazine (Ranexa) is indicated to treat chronic angina. It inhibits sodium currents in cardiac cells,",
-   "improving myocardial relaxation and reducing oxygen demand, and is used as an adjunct therapy for",
-   "patients for whom other antianginal drugs do not work. It must be used in combination with other",
-   "antianginal medications and not for acute angina attacks.",
-   "Dosage Forms and Administration",
-   "Ranolazine is produced as an ER tablet that cannot be cut or broken in half and must be swallowed",
-   "whole. It may be taken without regard to meals.",
-   "Side Effects",
-   "Cardiovascular side effects, such as hypotension, bradycardia, palpitations, QT prolongation, and",
-   "edema, may occur. Dizziness, headache, confusion, and syncope have also been reported. Excessive",
-   "sweating, constipation, tinnitus, and shortness of breath are also side effects.",
-   "Contraindications",
-   "Patients who have liver cirrhosis should not use ranolazine. Other contraindications are related to drug",
-   "interactions. Concurrent use of drugs that are strong inhibitors of the enzyme cytochrome P450 3A4",
-   "CYP3A4 (such as ketoconazole and clarithromycin) or strong inducers of CYP3A4 (such as rifampin,",
-   "phenobarbital, and St. John’s wort) is contraindicated.",
-   "Cautions and Considerations",
-   "Ranolazine may prolong the QT interval, increasing the risk of developing arrhythmia. Acute kidney",
-   "failure has occurred in patients who have kidney dysfunction. It should be used with caution in older",
-   "adults due to increased risk of adverse events.",
-   "Drug Interactions",
-   "Because it has many interactions, ranolazine is not used as a first-line therapy. It is contraindicated in",
-   "patients who currently use a strong inhibitor or inducer of CYP3A4. It should not be given with",
-   "simvastatin or digoxin, because it can drastically increase the concentrations of both drugs. It may",
-   "enhance the QT prolongation of other agents that prolong the QT interval.",
-   "ACE Inhibitors",
-   "ACE inhibitors are commonly used for patients with a history of MI or angina. They are addressed in",
-   "the Hypertension and Drug Treatments section of this chapter."
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 41,
-  "title": null,
-  "body": [
-   "Anticoagulants",
-   "Anticoagulants may be used for patients with a history of MI or angina. They are addressed in the",
-   "Clotting Disorders section of this chapter.",
-   "Beta-Blockers",
-   "Beta-blockers are commonly used for patients with MI or angina. They are addressed in the",
-   "Hypertension and Drug Treatments section of this chapter.",
-   "Calcium Channel Blockers",
-   "Calcium channel blockers may be used for patients with a history of MI or angina. They are addressed",
-   "in the Hypertension and Drug Treatments section of this chapter.",
-   "Last modified: Wednesday, 17 June 2026, 9:16 AM"
-  ],
-  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
- },
- {
-  "n": 42,
-  "title": "10.5 Heart Failure and Drug Treatments",
-  "body": [
-   "10.5 Heart Failure and Drug Treatments",
-   "HF is a chronic, progressive condition in which the heart is no longer able to pump enough blood to",
-   "meet the body’s needs. This may occur because the heart cannot contract effectively (HF with",
-   "reduced ejection fraction) or cannot relax and fill properly (HF with preserved ejection fraction).",
-   "Common symptoms include shortness of breath, fatigue, lower‑extremity edema, exercise intolerance,",
-   "and fluid retention.",
-   "The primary goals of therapy are to prolong survival, reduce hospitalizations, relieve symptoms,",
-   "improve quality of life, and slow disease progression. Most patients require combination therapy,",
-   "which typically includes the following:",
-   "• A medication that targets the renin‑angiotensin aldosterone system, such as",
-   "◦ an ACE inhibitor,",
-   "◦ an ARB, or",
-   "◦ an angiotensin receptor–neprilysin inhibitor (ARNI)",
-   "• A beta‑blocker proven to reduce mortality in hear failure (carvedilol, metoprolol succinate, or",
-   "bisoprolol)",
-   "• One or more diuretics (see Chapter 15)",
-   "• An SGLT2 inhibitor, such dapagliflozin or empagliflozin (discussed in Chapter 13)",
-   "• Hydralazine plus isosorbide dinitrate",
-   "• Digoxin may be added in patients with persistent symptoms despite optimal therapy or in those",
-   "with atrial fibrillation requiring rate control",
-   "Table 10.9 lists common agents used to treat heart failure.",
-   "TABLE 10.9 Common Agents for Heart Failure",
-   "Generic Dosage Dispensing",
-   "Pronunciation Common Dosage",
-   "(Brand) Form Status",
-   "ACE Inhibitors, see Table 10.1",
-   "Aldosterone Antagonists, see Table 15.5",
-   "ARBs, see Table 10.1",
-   "Angiotensin Receptor—Neprilysin Inhibitor",
-   "sacubitril / sak-UE-bi-tril val- tablet sacubitril 97 mg / Rx",
-   "valsartan SAR-tan valsartan 103 mg 2",
-   "(Entresto) times daily",
-   "Beta-Blockers, see Table 10.1",
-   "Digoxin, see Table 10.5",
-   "Loop Diuretics, see Table 15.5"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 43,
-  "title": null,
-  "body": [
-   "Generic Dosage Dispensing",
-   "Pronunciation Common Dosage",
-   "(Brand) Form Status",
-   "Nitrates, see Table 10.9",
-   "Combination Vasodilators",
-   "isosorbide eye-soe-SOR-bide tablet 20–40 mg isosorbide Rx",
-   "dinitrate / high-dral-uh-zeen dinitrate / 37.5–75 mg",
-   "hydralazine hydralazine 3 times a",
-   "(BiDil) day",
-   "ACE Inhibitors",
-   "ACE inhibitors are commonly used for patients with HF. They are addressed in the Hypertension and",
-   "Drug Treatments section of this chapter.",
-   "Angiotensin Receptor Blockers",
-   "ARBs may be used for patients with HF. They are addressed in the Hypertension and Drug Treatments",
-   "section of this chapter.",
-   "Angiotensin Receptor–Neprilysin Inhibitors",
-   "ARNIs are commonly used in HF. Sacubitril is sold as a combination product with the ARB valsartan.",
-   "Sacubitril is a prodrug that is converted to an active metabolite that inhibits the enzyme neprilysin,",
-   "which increases diuresis and causes blood vessel dilation. Sacubitril / valsartan (Entresto) is the only",
-   "combination ARNI / ARB available in the United States.",
-   "Pharm Fact",
-   "Sacubitril / valsartan is pronounced sak-UE-bi-tril val-SAR-tan.",
-   "Dosage Forms and Administration",
-   "Available as a prescription only, it is a tablet with several different dose combinations. Technicians",
-   "should be aware of the dose (sacubitril 24 mg and valsartan 26 mg, sacubitril 49 mg and valsartan",
-   "51 mg, and sacubitril 97 mg and valsartan 103 mg).",
-   "Patients who are using an ACE inhibitor and starting this therapy have special administration",
-   "instructions: Discontinue the ACE inhibitor and wait 36 hours or more before starting sacubitril /",
-   "valsartan.",
-   "Safety Alert"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 44,
-  "title": null,
-  "body": [
-   "Sacubitril / valsartan is a combination drug that comes in different strengths. Technicians",
-   "should exercise diligence in selecting the correct strength when working with this medication.",
-   "Side Effects",
-   "Hypotension and orthostatic hypotension are side effects. Other side effects include increased",
-   "potassium levels, increased serum creatinine, dizziness, falling, decreased hematocrit and",
-   "hemoglobin, angioedema, renal failure, and cough.",
-   "Contraindications",
-   "Sacubitril / valsartan has several contraindications, including hypersensitivity to either drug or any",
-   "component of the formulation. Patients with a history of angioedema should not use it. It should not",
-   "be used with (or taken within 36 hours of) an ACE inhibitor. Patients with diabetes should not use it in",
-   "combination with aliskiren.",
-   "Cautions and Considerations",
-   "Sacubitril / valsartan has a boxed warning for pregnancy. Use can cause injury and death to the",
-   "developing fetus. When pregnancy is detected, use should be discontinued as soon as possible.",
-   "Drug Interactions",
-   "Sacubitril / valsartan may increase the hyperkalemic effects of other medications that increase",
-   "potassium (such as potassium-sparing diuretics and potassium supplements). It may also increase",
-   "the hypotensive effects of other drugs that lower blood pressure.",
-   "ACE inhibitors should be avoided in patients using it due to increased risk of angioedema.",
-   "Lithium concentrations may be increased.",
-   "Safety Alert",
-   "Sacubitril / valsartan has a boxed warning for risk of injury and death to the developing fetus.",
-   "Beta-Blockers",
-   "Beta-blockers are commonly used to treat HF. They are addressed in the Hypertension and Drug",
-   "Treatments section of this chapter.",
-   "Loop Diuretics",
-   "Loop diuretics are commonly used to treat HF. This drug class works by inhibiting reabsorption of",
-   "sodium, chloride, and water in the kidneys, which ultimately results in fast and profound diuresis (urine",
-   "production). Loop diuretics are addressed in Chapter 15."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 45,
-  "title": null,
-  "body": [
-   "Aldosterone Antagonists",
-   "Aldosterone antagonists are commonly used to treat HF. These agents work by inhibiting the hormone",
-   "aldosterone, which promotes sodium and water reabsorption in the kidneys. This inhibition ultimately",
-   "leads to diuresis. Aldosterone antagonists are addressed in Chapter 15.",
-   "Digoxin",
-   "Digoxin is used for HF and as an antiarrhythmic drug. Digoxin is addressed in the Cardiac Arrhythmias",
-   "and Drug Treatments section of this chapter.",
-   "Combination Vasodilators",
-   "The combination of hydralazine with a nitrate may be used in patients with HF. Both drugs cause",
-   "vasodilation. Isosorbide dinitrate / hydralazine (BiDil), has been shown to improve HF outcomes.",
-   "Dosage Forms and Administration",
-   "Isosorbide dinitrate / hydralazine is available as an oral tablet.",
-   "Side Effects",
-   "Side effects include headache, dizziness, chest pain, hypotension, and weakness.",
-   "Contraindications",
-   "Hypersensitivity to organic nitrates contraindicates use. Concomitant use with PDE-5 inhibitors and",
-   "riociguat is also contraindicated due to risk of life-threatening hypotension.",
-   "Cautions and Considerations",
-   "Severe hypotension may occur. Patients with coronary artery disease should be cautious due to the",
-   "risk of angina and other cardiac abnormalities. The hydralazine component may cause a lupus-like",
-   "syndrome.",
-   "Drug Interactions",
-   "It may enhance the BP-lowering effects of other antihypertensives. PDE-5 inhibitors should not be",
-   "used concurrently. Ergot derivatives may decrease the effects. The isosorbide dinitrate component",
-   "should not be combined with nitric oxide due to increased risk of methemoglobinemia; it may also",
-   "enhance the adverse effects of riociguat.",
-   "Last modified: Wednesday, 17 June 2026, 9:12 AM"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 46,
-  "title": null,
-  "body": [
-   "10.6 Dyslipidemia, Hypercholesterolemia, Hyperlipidemia,",
-   "and Drug Treatments",
-   "Cholesterol is an odorless, white, waxlike lipid found in all animal‑derived foods but not plant‑based",
-   "foods. Although often discussed in the context of disease, cholesterol is essential for normal",
-   "physiology. It circulates in the bloodstream and is used by cells throughout the body. For example,",
-   "lymphocytes, adrenal cortical cells, muscle cells, and renal cells use it to make cell membranes and",
-   "steroid hormones, and the liver uses it to make bile acids.",
-   "Elevated blood cholesterol is an important risk factor for MI or a cerebrovascular accident (CVA),",
-   "otherwise known as a stroke. Consequently, drugs that can lower blood cholesterol levels have come",
-   "to play a key role in reducing cardiovascular risk. Dyslipidemia is a condition in which levels of",
-   "atherogenic lipoproteins (protein-lipid complexes that can form abnormal fatty deposits in the",
-   "arteries) are out of balance, having either increased or decreased. A related disease is hyperlipidemia,",
-   "in which the levels of one or more lipoprotein levels are elevated. Excessive cholesterol in the blood is",
-   "hypercholesterolemia.",
-   "The liver synthesizes cholesterol and processes cholesterol from food. It packages lipids—",
-   "primarily triglycerides, cholesterol, and proteins—into structures called lipoproteins, which transport",
-   "fats through the bloodstream. Lipoproteins contain a lipid core surrounded by phospholipids and",
-   "special proteins called apolipoproteins. Lipoproteins are categorized by density and function.",
-   "High-density lipoprotein (HDL) helps remove excess cholesterol from tissues and blood vessels and",
-   "carries it back to the liver for excretion. HDL is often referred to as good cholesterol because elevated",
-   "levels are associated with lower risk for heart disease and stroke.",
-   "Low-density lipoprotein (LDL) is the primary carrier of cholesterol in the body and often called “bad",
-   "cholesterol.” Elevated LDL contributes to the formation of atherosclerotic plaque, which narrows",
-   "arteries and increases the risk of coronary artery disease, MI, and stroke.",
-   "Triglycerides are the main form of stored fat in the body and a major component of lipoproteins. They",
-   "are synthesized from carbohydrates and stored in adipose tissue for energy use. As lipoproteins",
-   "circulate, tissues draw on triglycerides for fuel. Elevated triglyceride levels can contribute to",
-   "dyslipidemia and increase cardiovascular risk, particularly when associated with metabolic syndrome",
-   "or insulin resistance.",
-   "Total cholesterol reflects the combined contribution of LDL, HDL, and triglyceride‑rich lipoproteins.",
-   "Total blood cholesterol tends to rise with age and can amplify other cardiovascular risk factors.",
-   "When excess LDL circulates, it may deposit cholesterol along arterial walls. Over time, these deposits",
-   "form atherosclerotic plaques, a process known as atherosclerosis. Progressive plaque buildup",
-   "narrows the arteries, restricts blood flow, and increases the risk of heart attack or stroke (see Figure",
-   "10.8). Premature atherosclerosis is a common and serious complication of uncontrolled dyslipidemia."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 47,
-  "title": null,
-  "body": [
-   "FIGURE 10.8 Cross Section of Arteries",
-   "© Custom Medical Stock",
-   "Lifestyle modifications are an important part of preventing and treating dyslipidemia. Most patients",
-   "can achieve an average cholesterol reduction of 10–15% through dietary interventions. The major",
-   "dietary recommendations are to reduce the amount of saturated fats in the diet and increase dietary",
-   "fiber intake. Physical activity is a lifestyle modification that can also be beneficial.",
-   "Cholesterol-lowering drugs are always used as an adjunct to lifestyle modifications. Table 10.10",
-   "presents common lipid-lowering agents. Some work better for decreasing LDLs, some for decreasing",
-   "triglycerides, and others for increasing HDLs.",
-   "TABLE 10.10 Common Antihyperlipidemic Drugs",
-   "Dosage Common Dispensing",
-   "Generic (Brand) Pronunciation",
-   "Form Dosage Status",
-   "HMG-CoA Reductase Inhibitors (Statins)",
-   "atorvastatin (Lipitor) a-tor-va-STAT-in tablet 10–80 mg a day Rx",
-   "fluvastatin (Lescol) floo-va-STAT-in capsule, tablet 20–80 mg a day Rx",
-   "lovastatin (Altoprev, loe-va-STAT-in tablet 20–80 mg a day Rx",
-   "Mevacor)",
-   "pitavastatin (Livalo, pi-TA-va-sta-tin tablet 1–4 mg a day Rx",
-   "Zypitamag)",
-   "pravastatin prav-a-STAT-in tablet 40–80 mg a day Rx",
-   "(Pravachol)",
-   "rosuvastatin roe-soo-va-STAT- capsule 5–40 mg a day Rx",
-   "(Crestor, Ezallor) in sprinkle, tablet",
-   "simvastatin sim-va-STAT-in oral 10–40 mg a day Rx",
-   "(Flolipid, Zocor) suspension,",
-   "tablet",
-   "Fibric Acid Derivatives",
-   "fenofibrate (Antara, fen-oh-FYE-brate capsule, tablet 130–200 mg a Rx",
-   "Lipofen, TriCor) day",
-   "fenofibric acid fen-oh-FYE-brik capsule 30–160 mg a Rx",
-   "(Fibricor, Trilipix) AS-id day",
-   "gemfibrozil (Lopid) jem-FYE-broe-zil tablet 600 mg 2 times Rx",
-   "a day"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 48,
-  "title": null,
-  "body": [
-   "Common Dispensing",
-   "Generic (Brand) Pronunciation Dosage Form",
-   "Dosage Status",
-   "Bile Acid Sequestrants",
-   "cholestyramine koe-les-TEER-a- packet, 4 g 1–2 times a Rx",
-   "(Prevalite, Questran, meen powder day",
-   "Questran Light)",
-   "colesevelam koe-le-SEV-a-lam packet, tablet 3.75 g a day Rx",
-   "(WelChol)",
-   "colestipol (Colestid) koe-LES-ti-pawl packet, 2–30 g a day Rx",
-   "powder, tablet",
-   "ACL Inhibitor",
-   "bempedoic acid BEM-pe-DOE-ik tablet 180 mg Rx",
-   "(Nexletol) AS-id",
-   "PCSK9 Inhibitors",
-   "alirocumab al-ee-ROK-ue-mab injection 75 mg SubQ Rx",
-   "(Praluent) (prefilled pen every 2 weeks",
-   "or syringe) or 300 mg",
-   "monthly",
-   "evolocumab ee-voe-LOK-ue- injection 40 mg SubQ Rx",
-   "(Repatha) mab (prefilled pen every 2 weeks",
-   "or syringe) or 420 mg",
-   "monthly",
-   "inclisiran (Leqvio) in-KLISS-ih-ran injection 284 mg SubQ Rx",
-   "on Day 1, Day",
-   "90, then every 6",
-   "months",
-   "Other Cholesterol-Lowering Agents",
-   "ezetimibe (Zetia) ee-ZET-e-mib tablet 10 mg a day Rx",
-   "omega-3 fatty acids oh-MEG-a-three capsule 1–4 g a day OTC, Rx",
-   "(Lovaza, Vascepa) FAT-tee AS-ids",
-   "Drugs from different classifications are often prescribed together because they may be synergistic.",
-   "Combination antihyperlipidemic drugs include the following:",
-   "• amlodipine / atorvastatin (Caduet)",
-   "• bempedoic acid / ezetimibe (Nexlizet)",
-   "• ezetimibe / simvastatin (Vytorin)",
-   "• pravastatin / buffered aspirin (Pravigard PAC)",
-   "Some drugs negatively affect cholesterol levels, such as by increasing total cholesterol, LDL, or"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 49,
-  "title": null,
-  "body": [
-   "triglycerides or decreasing HDL. Patients who have hyperlipidemia should avoid these, but, as in other",
-   "situations, the advantages must be weighed against the disadvantages. Certain drugs may adversely",
-   "affect lipoproteins:",
-   "• amiodarone",
-   "• anabolic steroids",
-   "• beta-blockers",
-   "• corticosteroids",
-   "• cyclosporine",
-   "• estrogens",
-   "• loop diuretics",
-   "• progestins",
-   "• protease inhibitors",
-   "• thiazide diuretics",
-   "HMG-CoA Reductase Inhibitors (Statins)",
-   "Statins decrease LDL cholesterol and have beneficial effects on other lipids.",
-   "MedstockPhotos/Shutterstock.com",
-   "An HMG-CoA reductase inhibitor, also known as a statin, inhibits the enzyme that catalyzes the rate-",
-   "limiting step in cholesterol formation. (HMG-CoA reductase is an abbreviated name for the enzyme.)",
-   "Statins decrease LDL cholesterol and have beneficial effects on other lipids. Statins are typically first-",
-   "line therapy for hyperlipidemia. They may also be used to prevent cardiovascular disease in patients",
-   "with a history of heart disease and in those at risk for heart disease.",
-   "Dosage Forms and Administration",
-   "Statins are available in oral dosage forms. Simvastatin is the only statin also available in an oral",
-   "suspension.",
-   "Studies have shown that fluvastatin, lovastatin, and simvastatin may have a greater cholesterol-",
-   "lowering effect when taken at night, because most cholesterol is produced when dietary intake is at",
-   "its lowest (typically overnight). Atorvastatin and rosuvastatin have longer half-lives and can be taken",
-   "any time of day.",
-   "Safety Alert"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 50,
-  "title": null,
-  "body": [
-   "High-dose (80 mg) simvastatin may increase patient risk of myopathy and rhabdomyolysis.",
-   "Therefore, the 80 mg dose should only be used in patients who have been taking it long term",
-   "without evidence of toxicity.",
-   "Side Effects",
-   "Side effects include GI upset and headache, which may dissipate with time. Patients who have any",
-   "unexplained muscle pain or weakness, especially with fever, should report it to their healthcare",
-   "practitioners immediately. The most serious side effect of all statins is rhabdomyolysis (destruction",
-   "of muscle accompanied by muscle pain that can lead to acute kidney failure). Liver enzymes should",
-   "be monitored regularly.",
-   "Contraindications",
-   "Statins are contraindicated in patients with active liver disease or unexplained persistent elevations of",
-   "liver enzymes or who are pregnant or breast-feeding.",
-   "Pitavastatin and simvastatin should not be taken with cyclosporine.",
-   "Lovastatin and simvastatin should not be used with boceprevir, clarithromycin, cobicistat,",
-   "cyclosporine, erythromycin, gemfibrozil, human immunodeficiency virus (HIV) protease inhibitors,",
-   "itraconazole, ketoconazole, nefazodone, posaconazole, telaprevir, telithromycin, or voriconazole.",
-   "Simvastatin should not be used with danazol.",
-   "Cautions and Considerations",
-   "Rhabdomyolysis and myopathy (a muscular disease marked by muscle pain, tenderness, or",
-   "weakness) are risks. Older adults appear to be at increased risk of myopathy.",
-   "Liver function abnormalities are associated with use. Elevations in liver enzymes may occur and",
-   "generally appear within the first year. Caution should be exercised in patients who consume",
-   "substantial quantities of alcohol, have a history of liver disease, or show signs or symptoms of liver",
-   "disease. Increases in blood glucose levels may occur. Dose adjustment may be necessary in patients",
-   "with kidney dysfunction.",
-   "Drug Interactions",
-   "Statins have multiple drug interactions. Bile acid sequestrants may decrease the bioavailability of",
-   "statins. Fibric acid derivatives may increase the risk of statin side effects. In patients using warfarin,",
-   "statins may increase the international normalized ratio (INR), a laboratory test that measures the time",
-   "it takes blood to clot.",
-   "Amiodarone, dronedarone, macrolide antibiotics, nefazodone, protease inhibitors, and ranolazine may",
-   "increase the levels and risk of myopathy of atorvastatin, lovastatin, and simvastatin. Azole antifungals",
-   "and calcium channel blockers may increase the levels and risk of myopathy of atorvastatin,",
-   "fluvastatin, lovastatin, and simvastatin. Colchicine may increase the risk of myopathy of atorvastatin,",
-   "fluvastatin, lovastatin, pravastatin, and simvastatin. Grapefruit juice slows metabolism of atorvastatin,",
-   "lovastatin, and simvastatin and should be avoided with these drugs; it increases the risk of",
-   "rhabdomyolysis and myopathy."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 51,
-  "title": null,
-  "body": [
-   "Cimetidine may decrease the triglyceride-lowering effect of atorvastatin. Atorvastatin and simvastatin",
-   "may decrease levels of digoxin.",
-   "Fibric Acid Derivatives (Fibrates)",
-   "Another class of drugs used to lower high cholesterol, especially high triglycerides, is fibric acid",
-   "derivatives. A fibric acid derivative (or fibrate) lowers LDL cholesterol but more markedly decreases",
-   "triglycerides. Fibrates may also be used as an alternative to statins when statins cannot be tolerated.",
-   "The mechanism of action is not fully understood. More information on fibrates can be found in Table",
-   "10.10.",
-   "Put Down Roots",
-   "Generic names for fibrates contain the drug stem -fibr-.",
-   "Fenofibrate and fenofibric acid are indicated for hypertriglyceridemia, primary hypercholesterolemia,",
-   "and mixed dyslipidemia. Gemfibrozil is indicated for hypertriglyceridemia and preventing",
-   "cardiovascular disease.",
-   "Dosage Forms and Administration",
-   "They can be taken with or without food. Tablets should be swallowed whole. Capsules should not be",
-   "opened.",
-   "Side Effects",
-   "Common side effects include upset stomach, diarrhea, indigestion, and abdominal cramps. The",
-   "effects may improve over time and can be diminished by taking the medication with food. Fenofibrate",
-   "may cause fatigue and muscle aches.",
-   "Contraindications",
-   "Fenofibrate, fenofibric acid, and gemfibrozil are contraindicated in patients with active liver disease,",
-   "severe kidney dysfunction, and gallbladder disease. Fenofibrate and fenofibric acid are",
-   "contraindicated while breast-feeding. Gemfibrozil is contraindicated in patients using repaglinide.",
-   "Cautions and Considerations",
-   "Most patients with gallbladder problems should not use these drugs, and caution should be exercised",
-   "when combined with statins because rhabdomyolysis can occur.",
-   "Drug Interactions",
-   "Gemfibrozil may increase the risk of myopathy in patients using statins. It may also increase the",
-   "adverse effects of ezetimibe."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 52,
-  "title": null,
-  "body": [
-   "Bile Acid Sequestrants",
-   "Cholesterol is a major precursor to bile acid. A bile acid sequestrant forms a nonabsorbable complex",
-   "with bile acids in the intestines, which is eliminated in the feces. The increased excretion of bile acids",
-   "results in increased conversion of cholesterol to bile acid. This effectively lowers serum cholesterol",
-   "levels.",
-   "Bile acid sequestrants are indicated for patients with hypercholesterolemia. Colesevelam has",
-   "additional indications of heterozygous familial hypertriglyceridemia and Type 2 diabetes.",
-   "Cholestyramine has an indication for itchy skin associated with partial biliary obstruction.",
-   "Dosage Forms and Administration",
-   "Other medications should be administered at least one hour before or four hours after a bile acid",
-   "sequestrant.",
-   "Cholestyramine is available in oral powder in a large container or individual packets. Both should be",
-   "prepared in a suspension and not taken in dry form. The suspension should not be sipped or held in",
-   "the mouth for long periods due to the risk of tooth discoloration or enamel decay.",
-   "Colesevelam is available as a packet that contains granules for oral suspension and tablets. The",
-   "granules should not be taken in the dry form. Regardless of the dosage form, it should be taken with",
-   "food.",
-   "Colestipol tablets should be taken one at a time and swallowed whole with plenty of liquid. Powder",
-   "forms should not be administered in dry form.",
-   "Side Effects",
-   "GI side effects are common. Constipation or diarrhea and weakness and flu-like symptoms may",
-   "occur.",
-   "Contraindications",
-   "Cholestyramine and colestipol are contraindicated in complete biliary obstruction. Colesevelam",
-   "should not be used in patients with bowel obstruction, triglyceride levels greater than 500 mg/dL, or",
-   "history of triglyceride-induced pancreatitis.",
-   "Cautions and Considerations",
-   "They should be used cautiously in patients with a triglyceride level greater than 300 mg/dL because",
-   "they may further elevate triglyceride levels.",
-   "Absorption of fat-soluble vitamins may be decreased. They should be used with caution in patients",
-   "with fat-soluble vitamin deficiencies.",
-   "They may produce or exacerbate constipation and cause fecal impaction."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 53,
-  "title": null,
-  "body": [
-   "Drug Interactions",
-   "They may decrease absorption of other drugs taken concurrently. Other drugs should be taken one",
-   "hour before or six hours after bile acid sequestrants.",
-   "ATP Citrate Lyase (ACL) Inhibitors",
-   "An adenosine triphosphate–citrate lyase (ACL) inhibitor lowers LDL by blocking ACL, an enzyme that",
-   "functions upstream of HMG-CoA reductase in the cholesterol synthesis pathway. It decreases",
-   "cholesterol production in the liver and upregulates LDL receptors, increasing LDL clearance from the",
-   "bloodstream.",
-   "Bempedoic acid (Nexletol) is the only ACL inhibitor available in the United States. It is indicated for",
-   "patients who cannot tolerate statins, with heterozygous familial hypercholesterolemia, and with",
-   "established cardiovascular disease who require additional LDL lowering.",
-   "Dosage Forms and Administration",
-   "Bempedoic acid is available in oral tablets that are taken once a day with or without food.",
-   "Side Effects",
-   "Side effects include upper respiratory tract infection, muscle spasms, hyperuricemia, back pain,",
-   "abdominal pain or discomfort, bronchitis, pain in extremity, anemia, and elevated liver enzymes.",
-   "Although it affects cholesterol synthesis, it has a lower risk of muscle‑related adverse",
-   "effects compared with statins because it is activated primarily in the liver and not in skeletal muscle.",
-   "Contraindications",
-   "Bempedoic acid has no contraindications.",
-   "Cautions and Considerations",
-   "Bempedoic acid should be avoided during pregnancy and breastfeeding due to lack of safety data and",
-   "similar precautions taken with other cholesterol‑lowering therapies.",
-   "It may increase uric acid; levels should be monitored, and it should be used cautiously in patients with",
-   "gout.",
-   "Tendon rupture has occurred. Discontinue the drug at the first sign of tendon rupture, and avoid it in",
-   "patients who have a history of tendon disorders or tendon rupture.",
-   "Drug Interactions",
-   "The levels of the statins pravastatin and simvastatin increase with use. Avoid doses greater than",
-   "40 mg of pravastatin and 20 mg of simvastatin."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 54,
-  "title": null,
-  "body": [
-   "PCSK9 Inhibitors",
-   "Proprotein convertase subtilisin / kexin type 9 (PCSK9) inhibitors are lipid‑lowering medications that",
-   "dramatically reduce LDL cholesterol levels. PCSK9 is a protein that binds to LDL receptors on the liver",
-   "and marks them for degradation. By inhibiting PCSK9, these drugs increase the number of LDL",
-   "receptors available to remove LDL cholesterol from the bloodstream, resulting in significant LDL",
-   "lowering.",
-   "Two monoclonal antibody PCSK9 inhibitors—alirocumab (Praluent) and evolocumab (Repatha)—and",
-   "one small‑interfering RNA (siRNA) therapy—inclisiran (Leqvio)—are available in the United States",
-   "(2026). They are indicated for patients who require substantial LDL lowering despite maximally",
-   "tolerated statin therapy, including those with heterozygous or homozygous familial",
-   "hypercholesterolemia and those with established ASCVD.",
-   "Dosage Forms and Administration",
-   "PCSK9 inhibitors are administered by SubQ injection. Doses may vary based on LDL levels, patient",
-   "characteristics, and prescribing guidance.",
-   "Side Effects",
-   "PCSK9 inhibitors are generally well tolerated. Common side effects include injection‑site",
-   "reactions (redness, soreness, swelling), nasopharyngitis, upper respiratory tract infection, flu‑like",
-   "symptoms, back pain, arthralgia or myalgia, and diarrhea.",
-   "Because they do not affect hepatic cholesterol synthesis, they have minimal muscle‑related adverse",
-   "effects, especially compared with statins.",
-   "Contraindications",
-   "PCSK9 inhibitors have no absolute contraindications listed in FDA labeling.",
-   "Cautions and Considerations",
-   "PCSK9 inhibitors should be avoided in patients who are pregnant or breastfeeding unless the potential",
-   "benefit outweighs risk (limited data).",
-   "Use with caution in patients with significant liver impairment.",
-   "Drug Interactions",
-   "PCSK9 inhibitors have no significant drug–drug interactions, which is a major advantage.",
-   "Other Cholesterol-Lowering Agents",
-   "Ezetimibe (Zetia), a cholesterol absorption inhibitor, lowers cholesterol by inhibiting the absorption of"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 55,
-  "title": null,
-  "body": [
-   "cholesterol at the “brush border” of the small intestine (its lining, covered by numerous folds called",
-   "microvilli). This leads to decreased delivery of cholesterol to the liver. Ezetimibe has the additional",
-   "benefit of increasing HDL.",
-   "Omega-3 fatty acids (Lovaza, Vascepa) are used primarily for hypertriglyceridemia. Although they are",
-   "widely available as OTC dietary supplement products, prescription forms exist. Vascepa has an",
-   "additional indication for cardiovascular risk reduction in patients with mild hypertriglyceridemia. The",
-   "mechanism of action is not fully understood. It is thought that they decrease liver production of very",
-   "low-density lipoproteins, which are highly atherogenic.",
-   "Dosage Forms and Administration",
-   "Ezetimibe tablets may be taken without regard to meals. However, administration should be at least",
-   "two hours before or four hours after bile acid sequestrants.",
-   "Omega-3 fatty acids capsules should be administered whole. Lovaza may be taken with or without",
-   "food. It is recommended patients take Vascepa with food.",
-   "Side Effects",
-   "Side effects of ezetimibe include upper respiratory tract infections, sinusitis, diarrhea, and pain in",
-   "joints and extremities.",
-   "Omega-3 fatty acid use may result in diarrhea, eructation (burping), halitosis (bad breath), or GI upset.",
-   "Contraindications",
-   "Hypersensitivity to omega-3 fatty acids contraindicates use. Ezetimibe is contraindicated when used",
-   "with a statin in patients with active liver disease.",
-   "Cautions and Considerations",
-   "Use ezetimibe with caution in patients with liver or kidney disease.",
-   "Gemfibrozil may enhance the adverse effects of ezetimibe.",
-   "Omega-3 fatty acids should be used with caution or avoided in patients with fish or shellfish allergies.",
-   "Bleeding has been reported.",
-   "Drug Interactions",
-   "Ezetimibe should not be used with gemfibrozil due to the risk of myopathy. Bile acid sequestrants may",
-   "decrease the absorption of ezetimibe, and dosing should be separated by several hours. Omega-3",
-   "fatty acids may increase the effect of anticoagulants.",
-   "Last modified: Wednesday, 17 June 2026, 9:13 AM"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 56,
-  "title": null,
-  "body": [
-   "10.7 Clotting Disorders, Stroke, and Drug Treatments",
-   "Thrombin is an enzyme in blood plasma that causes blood clotting. Thrombin reacts with fibrinogen,",
-   "a protein produced in the liver, to create fibrin. Fibrin, a protein, arranges into threads that trap",
-   "circulating platelets, which eventually forms a blood clot. Blood clots present a serious and potentially",
-   "life-threatening problem. Thrombi (singular: thrombus) are clots that stay attached to their points of",
-   "origin; emboli (singular: embolus) are abnormal particles, including clots and air bubbles, that circulate",
-   "in the blood. Thrombi and emboli develop from abnormalities, such as the following:",
-   "• blood coagulation, resulting in hypercoagulability (excessive coagulation)",
-   "• blood flow, leading to stasis (a slowing of the flow of circulating blood)",
-   "• platelet adhesiveness, resulting in hypercoagulability",
-   "• vessel walls (from damage or surgery)",
-   "Venous thrombi usually form in areas of low-velocity blood flow, areas of surgical or other vein injury,",
-   "or large venous sinuses (pockets formed by valves in deep veins). Symptoms include swelling,",
-   "discoloration, and pain. A piece of a clot may break off and travel to the lung or cause a sudden",
-   "blocking of the pulmonary artery; this is a pulmonary embolism (PE). Some patients have a deep vein",
-   "thrombosis (DVT), a blood clot in one or more deep veins. DVT typically occurs in the legs; a DVT that",
-   "is proximal (at or superior to [higher than] the knee) is the most serious and may be fatal. DVT has",
-   "several risk factors:",
-   "• age over 40 years",
-   "• bed rest for more than four days",
-   "• estrogen combined with nicotine",
-   "• high-dose estrogen therapy",
-   "• major illness",
-   "• obesity",
-   "• pregnancy",
-   "• previous DVT",
-   "• surgery",
-   "• trauma",
-   "• varicose veins",
-   "Two classes of drugs—anticoagulants and antiplatelets—are used to reduce the risk of blood clots. An",
-   "anticoagulant prevents clot formation by inhibiting clotting factors; an antiplatelet reduces the risk of",
-   "clot formation by inhibiting platelet aggregation (the sticking or clumping together of platelets). Drugs",
-   "in a third class, thrombolytics, dissolve clots that have already formed.",
-   "Cell damage activates a pathway of coagulation, or clotting cascade (also referred to as coagulation",
-   "cascade), as shown in Figure 10.9. Each step involves the activation of a factor, which then triggers",
-   "the next step, until a fibrin clot is formed. However, vessel blockage can occur as the result of fat, air,",
-   "and debris entering blood circulation. If any factor along the path is missing, blood may not clot, as",
-   "occurs in people with hemophilia."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 57,
-  "title": null,
-  "body": [
-   "FIGURE 10.9 Clotting Cascade",
-   "Each step of the cascade is necessary for the appropriate formation",
-   "of clots in the body.",
-   "© Paradigm Education Solutions",
-   "▸ View long description",
-   "The brain is an oxygen-rich organ and requires a constant supply of oxygenated blood to keep brain",
-   "tissue alive and functional. A CVA is the result of an event that interrupts the oxygen supply to a",
-   "localized area of the brain. Consequently, it is considered a medical emergency. It can be a finite",
-   "event, an ongoing event, or a series of prolonged occurrences. A stroke may develop over several",
-   "hours, days, or months. If the block in blood flow is brief, an individual may experience a transient",
-   "ischemic attack (TIA), or temporary neurologic changes. A TIA may be an important warning sign and",
-   "predictor of imminent stroke.",
-   "Symptoms of a stroke come on suddenly and include the following:",
-   "• numbness or weakness of the face, arm, or leg (especially on one side of the body)",
-   "• confusion and difficulty speaking or understanding speech",
-   "• trouble seeing in one or both eyes",
-   "• dizziness and loss of balance or coordination",
-   "• severe headache with no known cause",
-   "Two major types of strokes exist: ischemic and hemorrhagic. An ischemic stroke occurs when a",
-   "blood clot obstructs a blood vessel supplying the brain. It can cause cerebral infarction (formation of",
-   "necrotic tissue in the brain). A hemorrhagic stroke occurs when a blood vessel ruptures, causing",
-   "cerebral hemorrhage (bleeding in or around the brain).",
-   "Ischemic stroke is the most common type. It may occur after a newly formed thrombus becomes",
-   "lodged at its site of origin in a cerebral blood vessel or a blood clot outside the brain disrupts blood",
-   "flow to the brain. As the lumen (cavity) of the blood vessel narrows and becomes obstructed, blood",
-   "flow through the vessel slows, diminishes, and may even cease. The reduced blood supply to the brain",
-   "is called cerebral ischemia, and tissue necrosis, called infarction, may follow (see Figure 10.10)."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 58,
-  "title": null,
-  "body": [
-   "FIGURE 10.10 Ischemic and Hemorrhagic Strokes",
-   "An ischemic stroke occurs when a thrombus becomes lodged in a",
-   "cerebral blood vessel (left). A hemorrhagic stroke occurs when a",
-   "vessel ruptures (right).",
-   "Elen Bushe/Shutterstock.com",
-   "▸ View long description",
-   "A hemorrhagic stroke is a rupture in a blood vessel that supplies an area of the brain. It may be",
-   "marked by the sudden onset of severe headache, stiff neck, stupor, or a combination of these",
-   "symptoms. Its effects are likely to be long lasting. Risk factors include high BP, cigarette smoking, and",
-   "excessive alcohol intake. In these conditions, tiny vessels in the brain become weakened and may",
-   "form an aneurysm, a thin-walled protrusion in an artery wall that can easily burst.",
-   "Risk factors for both types of stroke include advanced age, male sex, hypertension, smoking, alcohol",
-   "abuse, diabetes, and high cholesterol levels. Stroke treatment encompasses preventive and",
-   "management measures. Antiplatelet therapy, anticoagulant therapy, thrombolytic intervention,",
-   "cerebrovascular surgery, nonpharmacological therapy, and poststroke management are the most",
-   "common. Pharmacologic treatment options for TIAs and prevention of initial strokes include",
-   "antiplatelet and anticoagulant agents.",
-   "In the aftermath of a stroke, determining the cause is critical for establishing optimal therapy.",
-   "Antiplatelets, anticoagulants, and thrombolytic agents play important but very different roles. For",
-   "example, treating a hemorrhage with anticoagulant or thrombolytic agents would be detrimental.",
-   "Antiplatelet agents prevent platelet activation and formation of the platelet plug and are often used to",
-   "prevent recurrent thrombotic stroke and initial episodes in high-risk patients.",
-   "Practice Tip",
-   "Treatment goals for stroke should include confirming the diagnosis of its cause, evaluating the",
-   "cause, stabilizing the event, and then establishing a plan to prevent further damage to the brain.",
-   "Thrombotic stroke is an ischemic stroke caused by a blood clot that develops in rather than outside of",
-   "the brain. Treatment options include anticoagulant and thrombolytic agents (see Table 10.11)."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 59,
-  "title": null,
-  "body": [
-   "Anticoagulant agents interfere with the synthesis or activation of the coagulation factors in the blood.",
-   "Formed clots can continue to expand and cause greater neurologic damage; anticoagulant agents",
-   "may prevent this. They are routinely used to treat acute cardioembolic stroke (resulting from the heart",
-   "circulating an emboli) and used for DVT and PE as well.",
-   "Thrombolytic agents, also known as thrombolytics or fibrinolytics, differ in one important aspect.",
-   "Whereas anticoagulant agents can help prevent existing emboli and thrombi from expanding,",
-   "thrombolytic agents actually dissolve them. Primary indications for thrombolytic therapy include the",
-   "following:",
-   "• acute ischemic stroke",
-   "• pulmonary embolism",
-   "• acute MI (for the lysis of thrombi in coronary arteries)",
-   "Work Wise",
-   "Thrombolytics may be referred to as “clot busters” because they can dissolve blood clots.",
-   "Additional information can be found in the Thrombolytics section of this chapter.",
-   "TABLE 10.11 Common Anticoagulants, Antiplatelets,",
-   "Thrombolytics and Their Antidotes",
-   "Generic Dispensing",
-   "Pronunciation Dosage Form Common Dosage",
-   "(Brand) Status",
-   "Anticoagulant Agents",
-   "Direct Thrombin Inhibitors",
-   "bivalirudin bye-VAL-i-roo- injection varies; 1.75 mg/kg/ Rx",
-   "(Angiomax) din hr is common",
-   "dabigatran da-BIG-a-tran capsule 150 mg 2 times a Rx",
-   "(Pradaxa) day",
-   "Heparin and Low-Molecular-Weight Heparins",
-   "dalteparin dal-TEP-a-rin injection 200 units/kg/day Rx",
-   "(Fragmin) divided into 2",
-   "doses",
-   "enoxaparin ee-nox-a-PAIR-in injection 1–1.5 mg/kg/day Rx",
-   "(Lovenox) given 1–2 times a",
-   "day"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 60,
-  "title": null,
-  "body": [
-   "Generic Dispensing",
-   "Pronunciation Dosage Form Common Dosage",
-   "(Brand) Status",
-   "heparin or HEP-a-rin injection IV: doses Rx",
-   "unfractionated individualized but",
-   "heparin often in thousands",
-   "of units per",
-   "infusion",
-   "SubQ: 3,000–5,000",
-   "units 2–3 times a",
-   "day",
-   "Factor Xa Inhibitors",
-   "apixaban a-PIX-a-ban tablet 2.5–10 mg 2 times Rx",
-   "(Eliquis) a day",
-   "edoxaban e-DOX-a-ban tablet 60 mg 1 time a day Rx",
-   "(Savaysa)",
-   "fondaparinux fon-da-PAIR-i- injection 2.5–10 mg 1 time a Rx",
-   "(Arixtra) nux day",
-   "rivaroxaban ri-va-ROX-a-ban tablet 2.5–20 mg 1 time a Rx",
-   "(Xarelto) day",
-   "Vitamin K Antagonist",
-   "warfarin WAR-far-in tablet 2.5–10 mg a day Rx",
-   "Antidotes",
-   "Antidote for Dabigatran",
-   "idarucizumab EYE-da-roo-KIZ- injection 5g Rx",
-   "(Praxbind) ue-mab",
-   "Antidote for Heparin",
-   "protamine PROE-ta-meen injection based on degree of Rx",
-   "sulfate SUL-fate heparin reversal",
-   "desired",
-   "Antidote for Oral Factor Xa Inhibitors",
-   "andexanet alfa an-DEX-a-net AL- injection varies Rx",
-   "(Andexxa) fa",
-   "Antidote for Warfarin"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 61,
-  "title": null,
-  "body": [
-   "Generic Dispensing",
-   "Pronunciation Dosage Form Common Dosage",
-   "(Brand) Status",
-   "phytonadione, fye-toe-na-DYE- injection 1–10 mg a dose OTC, Rx",
-   "vitamin K own",
-   "(Mephyton)",
-   "Antiplatelets",
-   "General Antiplatelet Agents",
-   "aspirin (various) AS-pir-in capsule, 81–325 mg OTC, Rx",
-   "chewable tablet, daily for antiplatelet",
-   "packet, use (higher doses",
-   "suppository for pain/fever)",
-   "tablet",
-   "clopidogrel kloh-PID-oh-grel tablet 75 mg a day Rx",
-   "(Plavix)",
-   "prasugrel PRA-soo-grel tablet 10 mg a day Rx",
-   "(Effient)",
-   "ticagrelor tye-KA-grel-or tablet 90 mg 2 times a Rx",
-   "(Brilinta) day",
-   "Glycoprotein Antagonists",
-   "eptifibatide ep-ti-FIB-a-tide injection bolus: 180 mcg/kg Rx",
-   "(Integrilin) infusion: 2 mcg/kg/",
-   "min (up to 15 mg/",
-   "hr)",
-   "tirofiban tye-roe-FYE-ban injection initial dose: Rx",
-   "(Aggrastat) 25 mcg/kg",
-   "infusion: 0.15 mcg/",
-   "kg/min",
-   "Thrombolytic Agents",
-   "alteplase AL-te-plase injection 90–100 mg Rx",
-   "(Activase)",
-   "tenecteplase ten-EK-te-plase injection 30–50 mg Rx",
-   "(TNKase)",
-   "Direct Thrombin Inhibitors",
-   "Direct thrombin inhibitors bind directly to thrombin. They can inhibit circulating thrombin and thrombin",
-   "that is bound to fibrin. They may have a more predictable anticoagulant effect than heparins."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 62,
-  "title": null,
-  "body": [
-   "Bivalirudin (Angiomax) is used to treat patients with unstable angina who are undergoing",
-   "percutaneous coronary intervention (PCI), a nonsurgical procedure in which a catheter is used to",
-   "place a stent to open blood vessels in the heart. It is a specific and reversible thrombin inhibitor.",
-   "Bivalirudin is also appropriate for patients with heparin-induced thrombocytopenia who are",
-   "undergoing PCI. (See the Cautions and Considerations section under Heparin and Low-Molecular-",
-   "Weight Heparins later in this chapter for information on heparin-induced thrombocytopenia.)",
-   "Dabigatran (Pradaxa) is a direct thrombin inhibitor indicated for the treatment and prevention of",
-   "venous thrombosis and PE and the prevention of a stroke in nonvalvular atrial fibrillation (atrial",
-   "fibrillation caused by conditions other than heart valve disorders).",
-   "Dosage Forms and Administration",
-   "Dabigatran is administered orally and can be taken with or without food. It must be stored and",
-   "dispensed in the original container (either a bottle or blister packs). Once a bottle is opened, it must be",
-   "used within four months. Bivalirudin is administered via injection.",
-   "Safety Alert",
-   "Some dosage forms of bivalirudin are prediluted; others are vials whose contents need to be",
-   "diluted before administration.",
-   "Side Effects",
-   "Common side effects of dabigatran include nausea, headache, back pain, and bleeding due to",
-   "excessive anticoagulation. Side effects of bivalirudin include hypotension, pain, headache, nausea,",
-   "bleeding, and back pain. Common side effects of dabigatran include GI issues and hemorrhage.",
-   "Contraindications",
-   "Direct thrombin inhibitors are contraindicated in active bleeding. Dabigatran is also contraindicated in",
-   "patients who have a mechanical prosthetic heart valve.",
-   "Cautions and Considerations",
-   "Direct thrombin inhibitors increase the risk of potentially fatal bleeding. They should be discontinued",
-   "several days before surgery, if possible. Patients should report any signs of bleeding to their",
-   "prescribers and follow instructions regarding laboratory tests.",
-   "Safety Alert",
-   "Dabigatran carries multiple boxed warnings and must also be dispensed with a Medication",
-   "Guide.",
-   "Dabigatran must be dispensed with an FDA Medication Guide and carries boxed warnings. One Is for"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 63,
-  "title": null,
-  "body": [
-   "an increased risk of thrombotic events if it is discontinued prematurely. Another is for risk of spinal or",
-   "epidural hematoma. Older adults should use it with extreme caution, and other alternatives should be",
-   "considered due to increased risk of hemorrhage or stroke. Dabigatran should be used cautiously in",
-   "patients who have kidney impairment; dose adjustment is necessary.",
-   "Emergency dabigatran reversal can be achieved with the use of idarucizumab (Praxbind). It is",
-   "reserved for patients who are using dabigatran and require emergency surgery or urgent procedures",
-   "or have life-threatening or uncontrolled bleeding. It is given IV as two 2.5 g doses.",
-   "Drug Interactions",
-   "Direct thrombin inhibitors may enhance the risk of bleeding with other anticoagulants. Concurrent use",
-   "should be avoided if possible.",
-   "Urokinase may enhance the anticoagulant effects of dabigatran. P-glycoprotein inducers (such as",
-   "carbamazepine, clotrimazole, phenytoin, rifampin, and spironolactone) decrease concentrations of",
-   "dabigatran; P-glycoprotein inhibitors (such as amiodarone, clarithromycin, dronedarone, itraconazole,",
-   "ketoconazole, and verapamil) may increase concentrations.",
-   "Workplace Wisdom",
-   "More manufacturers are prepackaging drugs so they will not have to be repackaged in the",
-   "pharmacy. This practice has several benefits:",
-   "1. It reduces the chance that the drug will be handled inappropriately or exposed to unclean or",
-   "unsafe environments.",
-   "2. It protects light- and moisture-sensitive drugs by allowing them to stay in their original",
-   "containers.",
-   "3. It may reduce confusion for patients taking multiple medications, because the bottle differs",
-   "from those of other drugs they have received from the pharmacy.",
-   "4. It may be safer for the technician and pharmacist who dispense the drugs, particularly",
-   "teratogenic drugs, which should not be handled by pregnant individuals.",
-   "Heparin and Low-Molecular-Weight Heparins",
-   "Heparin is a naturally occurring circulatory anticoagulant produced in mast cells (immune system",
-   "cells). It works by inhibiting clotting factors in the clotting cascade and inactivating thrombin and",
-   "factor Xa. It does not dissolve a thrombus (clot that stays in place) but will help stabilize the thrombus",
-   "and prevent emboli (clots that circulate) from breaking off the thrombus and circulating in the blood.",
-   "Safety Alert",
-   "Heparin flushes are dilute solutions used to keep IV lines patent. They should not be confused",
-   "with therapeutic doses of heparin.",
-   "Heparin is indicated to prevent and treat thromboembolic disorders (relating to the blocking of a blood"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 64,
-  "title": null,
-  "body": [
-   "vessel by a particle that has broken off of a thrombus), such as DVT or PE, and treat thrombotic",
-   "complications associated with atrial fibrillation, to prevent clotting in arterial and cardiac surgery, and",
-   "as an anticoagulant for dialysis. Commercially available heparin is derived from porcine (pig) mucosal",
-   "tissue.",
-   "Low-molecular-weight heparins are a class of anticoagulants derived from heparin. A low-molecular-",
-   "weight heparin (LMWH) works similarly to heparin but affects factor Xa more than it affects thrombin.",
-   "The benefits is that dosing is more predictable, they can be injected SubQ (by the patient, if",
-   "appropriately trained), and have longer half-lives, allowing them to be dosed once or twice a day.",
-   "LMWHs are often the anticoagulants of choice during pregnancy and used as bridge therapy from IV",
-   "heparin to oral warfarin. Like commercially available heparin, LMWHs are derived from porcine",
-   "mucosal tissue.",
-   "Dalteparin (Fragmin) is an LMWH used to prevent thromboembolism. Enoxaparin (Lovenox), another",
-   "LMWH, is used to prevent thrombosis after surgery and to treat DVT with or without PE.",
-   "Dosage Forms and Administration",
-   "Dosage of heparin is measured not in milligrams but in units based on biologic activity; the pharmacy",
-   "technician must convert units to milliliters to determine the correct volume. Heparin for therapeutic",
-   "anticoagulation is administered only IV or SubQ; it must never be given via intramuscular (IM) injection",
-   "due to the risk of hematoma (internal pooling of blood).",
-   "LMWH products are available in vials and prefilled syringes with an attached needle intended for SubQ",
-   "injection. Although doses are fixed by the manufacturer, prescribers sometimes use a dose based on",
-   "body weight. If a pharmacy technician receives a prescription for a fraction of a dose or a mixed dose,",
-   "it is prudent to check with the prescriber to ensure accuracy.",
-   "Put Down Roots",
-   "LMWHs end with the suffix -parin.",
-   "Dalteparin, like heparin, is dosed in units. Enoxaparin is dosed in milligrams.",
-   "Side Effects",
-   "Common side effects of heparin include bruising, bleeding due to excessive anticoagulation, and",
-   "thrombocytopenia. Heparin should be used with caution because hemorrhaging may easily occur.",
-   "Side effects of LMWHs include bruising, bleeding due to excessive anticoagulation, fever, pain at the",
-   "injection site, and thrombocytopenia.",
-   "Contraindications",
-   "Heparin should not be used in patients with severe thrombocytopenia or uncontrolled active bleeding.",
-   "Full-dose heparin should also be avoided when proper coagulation tests cannot be obtained.",
-   "Hypersensitivity to pork products also contraindicates use."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 65,
-  "title": null,
-  "body": [
-   "Safety Alert",
-   "Hospital pharmacy technicians must be very careful to dispense the appropriate syringe and",
-   "needle for SubQ heparin injections. If an IM syringe and needle are dispensed, serious damage",
-   "can occur. Pharmacy personnel should know which drugs need which syringes.",
-   "Concurrent use of LMWHs with other anticoagulants should be avoided.",
-   "LMWHs are contraindicated in patients who have a history of heparin-induced thrombocytopenia (see",
-   "Cautions and Considerations), a hypersensitivity to heparin or pork products, or active major bleeding.",
-   "Cautions and Considerations",
-   "LMWHs have a boxed warning for the risk of epidural or spinal hematoma when undergoing",
-   "anesthesia or spinal puncture.",
-   "Heparin-induced thrombocytopenia (HIT), a potentially fatal immune-mediated reaction caused by",
-   "heparin or LMWH, is a rare but serious side effect. HIT is detected primarily through a significant drop",
-   "in platelet count. To determine the presence of HIT, patients should report any skin rashes or signs of",
-   "bleeding to their prescribers right away. Patients who have a history of HIT should not use LMWH.",
-   "Protamine sulfate is an antidote to heparin. It works by combining with heparin to form a complex",
-   "that does not exert anticoagulant effects. It is used when a patient is hemorrhaging or has a high risk",
-   "of hemorrhage. Approximately 1 mg of protamine sulfate neutralizes 100 units of heparin.",
-   "LMWHs require dose adjustment in patients who have impaired renal function; they are",
-   "contraindicated in some cases of severe kidney problems. Patients should inform their prescribers",
-   "and pharmacists if they know they have kidney disease.",
-   "Drug Interactions",
-   "Heparin and LMWHs may enhance the risk of serious bleeding posed by other anticoagulants.",
-   "Concurrent use should be avoided, if possible.",
-   "Factor Xa Inhibitors",
-   "Factor Xa is a clotting factor that is central to coagulation. Factor Xa inhibitors are anticoagulants that",
-   "block its activity and prevent blood clots from developing or getting worse. They can directly or",
-   "indirectly inhibit factor Xa. See Table 10.11 for more information.",
-   "The individual drugs within the factor Xa inhibitor class have differing indications. Table 10.12",
-   "illustrates the therapeutic uses for each drug."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 66,
-  "title": null,
-  "body": [
-   "TABLE 10.12 Indications for Factor Xa Inhibitors",
-   "Reduce",
-   "DVT DVT/PE Stroke/Systemic",
-   "Drug Recurrent DVT/",
-   "Prophylaxis Treatment Embolism in NVAF",
-   "PE",
-   "apixaban Yes Yes Yes Yes",
-   "edoxaban No Yes Yes Yes",
-   "fondaparinux Yes Yes Yes No",
-   "rivaroxaban Yes Yes Yes Yes",
-   "Dosage Forms and Administration",
-   "Apixaban (Eliquis) and edoxaban (Savaysa) may be administered without regard to meals. If patients",
-   "are unable to swallow whole tablets, tablets may be crushed and suspended in water or juice or mixed",
-   "with applesauce. Rivaroxaban (Xarelto) may be administered with or without food at lower doses (up",
-   "to 10 mg). Doses of 15 mg or more should be taken with food. Rivaroxaban tablets may be crushed",
-   "and mixed with applesauce. Fondaparinux (Arixtra) is an injectable drug available as a prefilled",
-   "syringe for SubQ administration that should not be administered IM.",
-   "Side Effects",
-   "Bleeding is a common side effect.",
-   "Contraindications",
-   "They are contraindicated in active bleeding. Fondaparinux is contraindicated in severe kidney",
-   "impairment, bacterial endocarditis, and thrombocytopenia associated with a positive test for",
-   "antiplatelet antibodies in the presence of fondaparinux.",
-   "Cautions and Considerations",
-   "The oral factor Xa inhibitors—apixaban, edoxaban, and rivaroxaban—must be dispensed with",
-   "Medication Guides. Factor Xa inhibitors have boxed warnings. One is for a risk of spinal or epidural",
-   "hematomas, which may result in long-term or permanent paralysis. (Fondaparinux also carries the",
-   "boxed warning for spinal or epidural hematomas). Another is for thromboembolic events, which may",
-   "result from premature discontinuation. Edoxaban has an additional boxed warning for reduced",
-   "efficacy in patients with nonvalvular atrial fibrillation with creatinine clearance of greater than 95",
-   "milliliters per minute.",
-   "Safety Alert",
-   "Factor Xa inhibitors carry multiple boxed warnings."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 67,
-  "title": null,
-  "body": [
-   "For life-threatening or uncontrolled bleeding, a reversal agent exists for the oral factor Xa inhibitors",
-   "discussed in this chapter. Andexanet alfa (Andexxa) dosing is based on drug used, dose last taken,",
-   "and timing of the most recent dose. It is an injectable drug and given as a bolus followed by an",
-   "infusion.",
-   "Factor Xa inhibitors should be used with caution in patients who have kidney impairment; dose",
-   "reduction is usually required.",
-   "Drug Interactions",
-   "Drugs with anticoagulant properties should be avoided with factor Xa inhibitors, if possible, because",
-   "of a possible enhanced anticoagulant effect.",
-   "The concentrations of apixaban and rivaroxaban may be decreased by St. John’s wort. Edoxaban",
-   "concentrations may be decreased by rifampin.",
-   "Vitamin K Antagonists",
-   "The clotting cascade involves various factors that lead to the formation of a fibrin clot. Disruption of",
-   "specific factors can decrease the body’s ability to form clots. Certain factors are considered vitamin K",
-   "dependent: factors II, VII, IX, and X. Vitamin K antagonists work on these specific factors.",
-   "Warfarin, a vitamin K antagonist, affects liver metabolism and prevents production of vitamin K–",
-   "dependent clotting factors (II, VII, IX, and X). The goal is to prevent future clots. As with heparin,",
-   "warfarin has no effect on existing clots, but it can prevent clot formation, the extension of formed",
-   "clots, and secondary complications of thrombosis.",
-   "Dosage Forms and Administration",
-   "Warfarin is rapidly and completely absorbed from the GI tract. At least 3–5 days are necessary for",
-   "warfarin to achieve a therapeutic effect.",
-   "It was available as the brand-name product Coumadin; now multiple generic formulations are",
-   "available. For patient safety reasons, all US manufacturers of warfarin use the same color-coding",
-   "system that corresponds with tablet strength; see Table 10.13.",
-   "Practice Tip",
-   "Although many vegetables contain vitamin K, green, leafy vegetables, such as kale, spinach, and",
-   "collard greens, have the highest vitamin K content.",
-   "TABLE 10.13 Warfarin Tablet Strength and Associated Color",
-   "Tablet Strength Tablet Color",
-   "1 mg Pink"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 68,
-  "title": null,
-  "body": [
-   "Tablet Strength Tablet Color",
-   "2 mg Lavender (light purple)",
-   "2.5 mg Green",
-   "3 mg Tan",
-   "4 mg Blue",
-   "5 mg Peach (light orange)",
-   "6 mg Teal (blue green)",
-   "7.5 mg Yellow",
-   "10 mg White",
-   "Side Effects",
-   "The most common side effect is bleeding. Other side effects include hair loss, skin lesions, and",
-   "purple/blue toe syndrome. Bleeding may manifest as blood in the urine or stool; black, tarry stools;",
-   "bleeding in the mouth or gums; unusual or unexplained bruising; vomiting blood (or material that",
-   "resembles coffee grounds); and nosebleeds. Patients who experience these side effects should",
-   "contact their prescribers.",
-   "Contraindications",
-   "Contraindications include hemorrhagic tendencies, recent or potential surgery of the eye or CNS,",
-   "major regional lumbar block anesthesia or traumatic surgery resulting in large open surfaces, blood",
-   "dyscrasias, severe uncontrolled hypertension, pericarditis or pericardial effusion, bacterial",
-   "endocarditis, eclampsia or preeclampsia, threatened abortion, and pregnancy.",
-   "Name Exchange",
-   "Warfarin is the generic name for Coumadin."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 69,
-  "title": null,
-  "body": [
-   "Patients who are taking oral warfarin must consume a consistent amount of",
-   "green vegetables, such as kale, spinach, broccoli, and brussels sprouts, to",
-   "prevent a drug–food interaction.",
-   "Enlightened Media/Shutterstock.com",
-   "Cautions and Considerations",
-   "It carries a boxed warning for the risk of major or fatal bleeding and must be dispensed with an FDA",
-   "Medication Guide.",
-   "Warfarin has a narrow therapeutic index. This means small differences in dose or blood concentration",
-   "may lead to serious therapeutic failures or adverse drug events. Patients require laboratory monitoring",
-   "(the INR) to ensure their blood levels are within its narrow therapeutic index. Patients are encouraged",
-   "to take it at the same time each day to maintain steady drug levels. Warfarin is also affected by",
-   "certain foods. Because it inhibits vitamin K–dependent clotting factors, changes in the amount of",
-   "ingested vitamin K can affect its activity. All patients, especially those just starting therapy, should",
-   "learn about food and drug interactions. Foods high in vitamin K (such as green, leafy vegetables) do",
-   "not have to be avoided entirely. Patients should simply avoid varying the amount of these foods that",
-   "they typically eat, whether a little or a lot. Wide swings in the amount of vitamin K consumed will",
-   "affect the activity of oral anticoagulants. Warfarin doses are adjusted according to each patient’s",
-   "typical daily food intake. Alcohol increases warfarin’s effects. Patients taking anticoagulant drugs",
-   "should not drink excessive amounts of alcohol, or bleeding could occur. Moderate alcohol intake (1–2",
-   "drinks a day) typically does not affect anticoagulation therapy. Warfarin should also not be used in",
-   "patients with a high potential of medication nonadherence.",
-   "Safety Alert",
-   "Warfarin has a boxed warning for the risk of major or fatal bleeding.",
-   "Warfarin reversal can be achieved with phytonadione (Mephyton), also known as vitamin K. Vitamin K",
-   "may be ingested orally or administered via injection. Oral or IV routes are preferred. IM and SubQ",
-   "administration should be avoided unless no other route is possible. Vitamin K may cause flushing,",
-   "changes in taste, dizziness, sweating, rapid pulse, and difficulty breathing.",
-   "Drug Interactions",
-   "It is highly protein bound and metabolized through the liver; therefore, it interacts with many",
-   "alternative therapies, OTC drugs, and prescription drugs. The drug interactions are too numerous to",
-   "mention, but Table 10.14 lists some of the most common prescription drugs. Aspirin and NSAIDs",
-   "affect clotting by changing platelet action, so they generally should not be taken with warfarin or other",
-   "anticoagulants. (The risk is lower with some other anticoagulants, such as heparin and LMWHs.)"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 70,
-  "title": null,
-  "body": [
-   "Work Wise",
-   "Always reinforce adherence to therapy and regular follow-up for anticoagulation therapy",
-   "patients. Patients new to warfarin require frequent blood tests, including an INR test every two",
-   "days. After a patient has achieved a stable INR level, monthly or quarterly INR tests are still",
-   "required.",
-   "TABLE 10.14 Common Drugs That Interact with Warfarin",
-   "• Amiodarone",
-   "• carbamazepine",
-   "• cimetidine",
-   "• fenofibrate",
-   "• fluconazole",
-   "• fluoxetine",
-   "• fluvastatin",
-   "• gemfibrozil",
-   "• levothyroxine",
-   "• lovastatin",
-   "• metronidazole",
-   "• phenytoin",
-   "• rifampin",
-   "• rosuvastatin",
-   "• simvastatin",
-   "• sulfamethoxazole",
-   "• tamoxifen",
-   "• voriconazole",
-   "Interactions that affect warfarin activity can be serious. A decrease in effectiveness can cause",
-   "unwanted clots; an increase in effectiveness can cause bleeding. Either way, the results of these",
-   "interactions can be life threatening. Patients should tell their prescribers and pharmacists about all",
-   "medications they take so that potential interactions can be identified.",
-   "Antiplatelet Agents",
-   "An antiplatelet agent interferes with the chemical reactions that cause platelets to be sticky and",
-   "aggregate. Table 10.11 includes the most common. They decrease the risk of stroke and clotting",
-   "associated with cardiovascular blockage. Their specific mechanisms of action vary, but they decrease",
-   "platelet adhesion and aggregation. General antiplatelet agents include aspirin, clopidogrel, prasugrel,",
-   "and ticagrelor.",
-   "Dosage Forms and Administration",
-   "General antiplatelet medications are typically administered orally. The rectal suppository formulation",
-   "of aspirin is not typically used."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 71,
-  "title": null,
-  "body": [
-   "Side Effects",
-   "Bleeding is the major side effect. It may present as blood in the urine or stool, black- or tarry-colored",
-   "stools, bleeding in the mouth or gums, unusual or unexplained bleeding, vomiting blood or material",
-   "that looks like coffee grounds, or nosebleeds.",
-   "Contraindications",
-   "See drug-specific sections on contraindications.",
-   "Cautions and Considerations",
-   "As they increase the risk of bleeding, they should be discontinued before surgeries.",
-   "Drug Interactions",
-   "All antiplatelet drugs can enhance the antiplatelet properties of other drugs that affect platelets.",
-   "Concurrent anticoagulant use may increase risk of bleeding.",
-   "Aspirin",
-   "Aspirin, a common general antiplatelet drug, is covered in depth in Chapter 6.",
-   "Clopidogrel",
-   "Clopidogrel (Plavix) blocks adenosine diphosphate (ADP, a chemical involved in energy transmission",
-   "in biologic systems) receptors and thus prevents fibrinogen binding. It also reduces platelet adhesion",
-   "and aggregation. It is approved to prevent the recurrence of atherosclerotic events, such as MI and",
-   "stroke.",
-   "Dosage Forms and Administration",
-   "It is administered orally and without regard to meals.",
-   "Side Effects",
-   "See the general side effects for the class.",
-   "Contraindications",
-   "It should not be used in patients with active pathologic bleeding, such as caused by a peptic ulcer or",
-   "intracranial hemorrhage.",
-   "Cautions and Considerations"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 72,
-  "title": null,
-  "body": [
-   "It carries a boxed warning specific to patients who are poor CYP2C19 metabolizers and must be",
-   "dispensed with an FDA Medication Guide. In addition to the cautions and considerations noted earlier,",
-   "it must be discontinued at least five days before surgery due to the increased risk of bleeding.",
-   "Drug Interactions",
-   "Potentially significant drug interactions exist. It may increase concentrations of dasabuvir and",
-   "enzalutamide. Esomeprazole, omeprazole, and pantoprazole may diminish its effects.",
-   "Prasugrel",
-   "Prasugrel (Effient) is taken with aspirin to reduce cardiovascular death, MI, and stroke. It is",
-   "specifically for patients who have undergone PCI. With aspirin, it reduces the risk of an MI. It",
-   "maintains the stent by keeping platelets from sticking together and forming blood clots inside it and",
-   "the arteries of the heart.",
-   "Dosage Forms and Administration",
-   "It must be dispensed and stored in the original container. Tablets can be crushed and mixed with",
-   "water before ingestion, if necessary.",
-   "It should be stopped at least seven days before surgery.",
-   "Side Effects",
-   "In addition to the antiplatelet drug side effects noted earlier, it has side effects of hypertension or",
-   "hypotension, edema, and hyperlipidemia.",
-   "Contraindications",
-   "Contraindications include active bleeding and prior stroke.",
-   "Cautions and Considerations",
-   "It must be dispensed with an FDA Medication Guide. In addition to the cautions and considerations",
-   "noted earlier, it has a boxed warning for risk of significant or fatal bleeding. Another warning states",
-   "that it is generally not recommended in patients age 75+. It should not be used in patients likely to",
-   "undergo coronary artery bypass surgery.",
-   "Safety Alert",
-   "Prasugrel has a boxed warning for the risk of significant or fatal bleeding.",
-   "Drug Interactions"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 73,
-  "title": null,
-  "body": [
-   "It may enhance the effect of other drugs that thin the blood. Cangrelor may decrease its antiplatelet",
-   "effect.",
-   "Ticagrelor",
-   "Ticagrelor (Brilinta) is used to decrease cardiovascular events in patients who have coronary",
-   "syndromes or a history of MI. It may also reduce the rate of stent thrombosis in patients who have",
-   "received a stent to treat an acute coronary syndrome, an umbrella term for any sudden obstruction of",
-   "a coronary artery, reducing blood flow to the heart.",
-   "Dosage Forms and Administration",
-   "Tablets can be crushed and mixed with water.",
-   "Side Effects",
-   "In addition to the antiplatelet drug side effects noted earlier, it may cause shortness of breath. This",
-   "side effect may decrease with prolonged use.",
-   "Contraindications",
-   "Ticagrelor is contraindicated in active bleeding and patients with a history of intracranial hemorrhage",
-   "or severe liver impairment.",
-   "Cautions and Considerations",
-   "Ticagrelor must be distributed with an FDA Medication Guide. In addition to the cautions and",
-   "considerations noted earlier, it has several boxed warnings. One is for increased risk of bleeding",
-   "(sometimes fatal). Another states that maintenance doses of aspirin should not be greater than",
-   "100 mg a day due to risk of decreasing efficacy. It should be avoided in patients who require urgent",
-   "coronary artery bypass grafts.",
-   "Safety Alert",
-   "Ticagrelor carries boxed warnings related to increased bleeding risk.",
-   "It must be discontinued at least five days before surgery due to the increased risk of bleeding.",
-   "Drug Interactions",
-   "Ticagrelor’s activity may be diminished by dexamethasone. Pimozide and simvastatin concentrations",
-   "may be increased by ticagrelor.",
-   "Glycoprotein Antagonists"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 74,
-  "title": null,
-  "body": [
-   "Another antiplatelet agent is a glycoprotein antagonist, which binds to a receptor on platelets,",
-   "preventing platelet aggregation and the binding of fibrinogen and other adhesive molecules. The",
-   "action is reversible. They are indicated for acute coronary syndrome and are administered during",
-   "invasive procedures to prevent artery closure. They include eptifibatide (Integrilin) and tirofiban",
-   "(Aggrastat). See Table 10.11.",
-   "Dosage Forms and Administration",
-   "They should be protected from light. Eptifibatide should be refrigerated until dispensed.",
-   "Safety Alert",
-   "Tirofiban (Aggrastat) may be confused with Aggrenox (the brand name for aspirin combined",
-   "with dipyridamole).",
-   "Side Effects",
-   "The primary side effects of eptifibatide are bleeding and thrombocytopenia. Bleeding and",
-   "hypersensitivity reactions may occur with tirofiban.",
-   "Contraindications",
-   "Eptifibatide is contraindicated in patients with active bleeding, a history of a stroke within the last",
-   "month or of a hemorrhagic stroke, severe hypertension, or recent major surgery. It is also",
-   "contraindicated for hemodialysis and concurrent administration of another glycoprotein antagonist.",
-   "Tirofiban should not be used in patients who have active internal bleeding or severe recent physical",
-   "trauma, are undergoing a major surgical procedure, or have a history of thrombocytopenia after its",
-   "use.",
-   "Cautions and Considerations",
-   "The most common complication is bleeding. Eptifibatide should be used with caution in patients who",
-   "have kidney impairment. Tirofiban may cause thrombocytopenia. Tirofiban doses must be reduced in",
-   "patients who have kidney impairment.",
-   "Glycoprotein antagonists are considered to be high-alert medications by the Institute for Safe",
-   "Medication Practices due to the heightened risk of causing significant patient harm when used in",
-   "error.",
-   "Drug Interactions",
-   "Other antiplatelet agents and anticoagulants increase the risk of bleeding with concurrent use of",
-   "glycoprotein antagonists."
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 75,
-  "title": null,
-  "body": [
-   "Thrombolytic Agents",
-   "A thrombolytic agent dissolves clots by binding to the clot protein formed by fibrin. Table 10.11 lists",
-   "the most common. These drugs are recombinant tissue plasminogen activators (tPAs), which are",
-   "laboratory-made proteins that dissolve blood clots. Thrombolytics bind to fibrin in a clot and convert",
-   "plasminogen (a protein found in the blood that is present in clots) to plasmin, an enzyme. The plasmin",
-   "degrades the fibrin matrix of the clot, which results in the clot dissolving.",
-   "Work Wise",
-   "You may hear a thrombolytic referred to as a tPA, the acronym for tissue plasminogen activator.",
-   "Dosage Forms and Administration",
-   "Thrombolytics are supplied as a powder to be dissolved in sterile water for injection or in the diluent",
-   "supplied with the drug for IV use only. While the drug is being reconstituted from the powder, the vial",
-   "should be gently swirled, never shaken, because shaking can disrupt the molecular structure.",
-   "Tenecteplase is incompatible with dextrose, so it should not be used in an IV line containing dextrose",
-   "5% in water; the line should be flushed with saline before and after injection.",
-   "Side Effects",
-   "Side effects include bleeding, arrhythmias, allergy, nausea, vomiting, hypotension, and fever.",
-   "Contraindications",
-   "Thrombolytics have many contraindications. They are all contraindicated in active internal bleeding.",
-   "Alteplase is contraindicated in patients who have a history of a recent stroke, recent intracranial or",
-   "intraspinal surgery, recent serious head trauma, or severe uncontrolled hypertension. Tenecteplase",
-   "should be avoided in patients with a recent ischemic stroke within 3 months, a history of intracranial",
-   "hemorrhage, or conditions associated with high intracranial bleeding risk (such as severe uncontrolled",
-   "hypertension).",
-   "Cautions and Considerations",
-   "Thrombolytics greatly increase the risk of bleeding and hemorrhage. Patients with conditions that",
-   "increase the risk of bleeding and older adults should use them cautiously.",
-   "Drug Interactions",
-   "Thrombolytics may increase bleeding when used with other drugs that increase that risk.",
-   "Last modified: Wednesday, 17 June 2026, 9:15 AM"
-  ],
-  "section": "10.5 Heart Failure and Drug Treatments"
- },
- {
-  "n": 76,
-  "title": "10.8 Complementary and Alternative Therapies",
-  "body": [
-   "10.8 Complementary and Alternative Therapies",
-   "Plant sterol esters have been found to significantly lower LDL cholesterol and can be helpful adjuncts",
-   "to diet and drug therapy for hyperlipidemia. Beta-sitosterol is a plant sterol similar in chemical",
-   "structure to cholesterol. It is used in several food products, such as margarine and juice, as a",
-   "nutraceutical for cardiovascular disease. The typical dosage is 800 mg–6 g a day in divided doses",
-   "with meals. It should not be taken with ezetimibe (Zetia), because that blocks its absorption and",
-   "renders the dose ineffective.",
-   "Red yeast rice is a fermented rice product that is used in recipes and in medications to lower",
-   "cholesterol and improve cardiovascular health. It is available in capsule and tablet form and contains",
-   "varying amounts of monacolins, agents with HMG-CoA reductase inhibitor activity. Other ingredients",
-   "in it, such as sterols, isoflavones, and monounsaturated fatty acids, also may lower cholesterol. Red",
-   "yeast rice supplements are usually taken at a dosage of 1,800 mg a day, divided in two doses. Alpha-",
-   "tocopherol (vitamin E) supplements are used for a variety of conditions, such as cardiovascular",
-   "disease, cancer, and diabetic neuropathy. The effectiveness for these conditions has not been proven,",
-   "and evidence suggests that vitamin E may increase the risk of HF. However, many individuals take this",
-   "antioxidant for better health. A total dosage of 400 international units a day has been found to be safe",
-   "and possibly effective for selected conditions; higher dosages can cause side effects and are",
-   "associated with poor outcomes.",
-   "Garlic contains organosulfur compounds that have antihyperlipidemic, antihypertensive, and",
-   "antifungal effects. A variety of garlic products and supplements is available, and garlic has been",
-   "found to be possibly effective in treating atherosclerosis, hypertension, skin fungal infections, and",
-   "some cancers. The product must contain allicin, the odorous active ingredient produced by crushing",
-   "garlic cloves. A regimen of 600–1,200 mg a day, divided into three doses, has been used in clinical",
-   "trials. One clove of fresh garlic a day has also been used. Patients taking warfarin, saquinavir (a drug",
-   "used to treat HIV), or other protease inhibitors should not take garlic.",
-   "Last modified: Wednesday, 17 June 2026, 9:15 AM"
-  ],
-  "section": "10.8 Complementary and Alternative Therapies"
- },
- {
-  "n": 77,
   "title": "1.1 Medicinal Drugs",
   "body": [
    "1.1 Medicinal Drugs",
@@ -2907,12 +40,12 @@ window.PHARM62 = [
    "Effects",
    "Drug Source Drug Name Therapeutic Effect",
    "Animal: pig Armour Thyroid Thyroid hormone",
-   "Bioengineered: adalimuab Humira Stimulator of red blood cell formation"
+   "Bioengineered: adalimuab Humira Stimulator of red blood cell formation",
   ],
   "section": "1.1 Medicinal Drugs"
  },
  {
-  "n": 78,
+  "n": 2,
   "title": null,
   "body": [
    "Drug Source Drug Name Therapeutic Effect",
@@ -2941,12 +74,12 @@ window.PHARM62 = [
    "related educational programs and publications. Another consideration is the ability to use the name",
    "for drug identification and exchange of information internationally. A request for a drug name is made",
    "after an investigational new drug application has been submitted to the FDA.",
-   "Last modified: Tuesday, 16 June 2026, 12:59 PM"
+   "Last modified: Tuesday, 16 June 2026, 12:59 PM",
   ],
-  "section": "1.1 Medicinal Drugs"
+  "section": "Drug Source Drug Name Therapeutic Effect"
  },
  {
-  "n": 79,
+  "n": 3,
   "title": "1.2 Drug Actions",
   "body": [
    "1.2 Drug Actions",
@@ -2972,12 +105,12 @@ window.PHARM62 = [
    "Kateryna Kon/Shutterstock.com",
    "For the body to maintain healthy control over its processes, cells must perform various tasks, and they",
    "communicate with each other, primarily through the action of chemical messengers. These",
-   "messengers are chemical substances that cells produce and send out into the extracellular fluids."
+   "messengers are chemical substances that cells produce and send out into the extracellular fluids.",
   ],
   "section": "1.2 Drug Actions"
  },
  {
-  "n": 80,
+  "n": 4,
   "title": null,
   "body": [
    "Histamine, prostaglandin, and bradykinin are some important endogenous chemical messengers",
@@ -3014,12 +147,12 @@ window.PHARM62 = [
    "the endogenous messenger may have a high affinity for the receptor site. When it binds there, it",
    "prevents the endogenous messenger from doing so. If the drug does not trigger the cell’s response",
    "itself, it inhibits the natural reaction of the body to the messenger. Such a drug is termed an",
-   "antagonist (see Figure 1.1)."
+   "antagonist (see Figure 1.1).",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "Histamine, prostaglandin, and bradykinin are some important endogenous chemical messengers"
  },
  {
-  "n": 81,
+  "n": 5,
   "title": null,
   "body": [
    "FIGURE 1.1 Antagonist Drugs",
@@ -3055,12 +188,12 @@ window.PHARM62 = [
    "constituents are absorbed into the bloodstream. Absorption depends on its route of administration, its",
    "solubility in blood or other bodily fluids, and other physical properties. The form of the drug is an",
    "important factor controlling its solubility. For example, drugs in liquid solution are already dissolved,",
-   "so they are absorbed more readily than those in solid form."
+   "so they are absorbed more readily than those in solid form.",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "FIGURE 1.1 Antagonist Drugs"
  },
  {
-  "n": 82,
+  "n": 6,
   "title": null,
   "body": [
    "FIGURE 1.2 Pharmacokinetic Process",
@@ -3083,12 +216,12 @@ window.PHARM62 = [
    "Absorption of certain orally administered drugs depends on food. Some drugs are absorbed",
    "better by the body on an empty stomach. Others are better absorbed with food. As a pharmacy",
    "technician, you can help patients by placing auxiliary labels on drugs that require special",
-   "attention to food."
+   "attention to food.",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "FIGURE 1.2 Pharmacokinetic Process"
  },
  {
-  "n": 83,
+  "n": 7,
   "title": null,
   "body": [
    "Because of its large surface area, the small intestine is the primary site of absorption for many drugs,",
@@ -3127,12 +260,12 @@ window.PHARM62 = [
    "of chemical steps that convert a drug to a metabolite is called a metabolic pathway. The liver is the",
    "primary site for drug metabolism, through a system of enzymes called cytochrome P-450.",
    "Many factors can alter metabolism. Disease states, age, and genetic predisposition all affect the way",
-   "the body metabolizes drugs. In addition, induction and inhibition of the cytochrome P-450 enzymes"
+   "the body metabolizes drugs. In addition, induction and inhibition of the cytochrome P-450 enzymes",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "Because of its large surface area, the small intestine is the primary site of absorption for many drugs,"
  },
  {
-  "n": 84,
+  "n": 8,
   "title": null,
   "body": [
    "are two processes that are important to drug metabolism.",
@@ -3171,12 +304,12 @@ window.PHARM62 = [
    "reached where no greater benefit is seen or the adverse effects or toxicities are greater than the",
    "benefits. This limitation is called the ceiling effect. This relationship can be seen on a dose–response",
    "curve (see Figure 1.3). Increased dosing beyond the ceiling may result in toxicity, leading to side",
-   "effects or even death."
+   "effects or even death.",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "are two processes that are important to drug metabolism."
  },
  {
-  "n": 85,
+  "n": 9,
   "title": null,
   "body": [
    "FIGURE 1.3 Dose–Response Curve",
@@ -3209,12 +342,12 @@ window.PHARM62 = [
    "The therapeutic range, also called the therapeutic window, is the range of serum concentrations for a",
    "particular drug that provides the optimum probability of achieving the desired response with the least",
    "probability of toxicity. Figure 1.5 illustrates the concept. A defined therapeutic range provides the best",
-   "chance for success. Some patients may require concentrations below or above the usual therapeutic"
+   "chance for success. Some patients may require concentrations below or above the usual therapeutic",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "FIGURE 1.3 Dose–Response Curve"
  },
  {
-  "n": 86,
+  "n": 10,
   "title": null,
   "body": [
    "range.",
@@ -3240,12 +373,12 @@ window.PHARM62 = [
    "amount of a drug that will bring the blood concentration rapidly to a therapeutic level. When it reaches",
    "a therapeutic level, the patient receives a maintenance dose at regular intervals. The rate of clearance",
    "of the drug is important for calculating the maintenance dose.",
-   "Pharmacokinetic Modeling"
+   "Pharmacokinetic Modeling",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "range."
  },
  {
-  "n": 87,
+  "n": 11,
   "title": null,
   "body": [
    "Pharmacokinetic modeling is a method of mathematically describing the ADME process. For some",
@@ -3259,12 +392,12 @@ window.PHARM62 = [
    "be gone in 10–14 hours. If the t1/2 is 30 hours, then it will take 150–210 hours, or 6–9 days, to",
    "eliminate most of the drug. A drug with a long half-life may produce effects for days or even weeks",
    "after being discontinued.",
-   "Last modified: Tuesday, 16 June 2026, 2:04 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:04 PM",
   ],
-  "section": "1.2 Drug Actions"
+  "section": "Pharmacokinetic modeling is a method of mathematically describing the ADME process. For some"
  },
  {
-  "n": 88,
+  "n": 12,
   "title": "1.3 Drug Effects",
   "body": [
    "1.3 Drug Effects",
@@ -3298,12 +431,12 @@ window.PHARM62 = [
    "Allergic Responses",
    "An allergic response is a local or general reaction of the immune system to a substance. A substance",
    "that produces an allergic response is an allergen. In general, a molecule that stimulates an immune",
-   "response, whether allergic or not, is an antigen."
+   "response, whether allergic or not, is an antigen.",
   ],
   "section": "1.3 Drug Effects"
  },
  {
-  "n": 89,
+  "n": 13,
   "title": null,
   "body": [
    "When someone is exposed to an allergen for the first time, they may not have any noticeable reaction.",
@@ -3337,12 +470,12 @@ window.PHARM62 = [
    "effectiveness of a drug when taken with another drug, with certain foods or beverages, or for certain",
    "medical conditions. A common mechanism in which a substance can interact with a drug is by",
    "inducing or inhibiting enzymes that metabolize the drug, as described. Cytochrome P-450 contributes",
-   "to many drug interactions because it plays a key role in oxidizing drugs and other substances."
+   "to many drug interactions because it plays a key role in oxidizing drugs and other substances.",
   ],
-  "section": "1.3 Drug Effects"
+  "section": "When someone is exposed to an allergen for the first time, they may not have any noticeable reaction."
  },
  {
-  "n": 90,
+  "n": 14,
   "title": null,
   "body": [
    "Grapefruit and grapefruit juice interfere with proper absorption of several",
@@ -3376,20 +509,20 @@ window.PHARM62 = [
    "when given alone, and the second drug increases its potency.",
    "The combined effect of two drugs is more intense or longer in duration than the",
    "Synergism sum of their individual effects. Drugs that work synergistically are usually",
-   "prescribed together."
+   "prescribed together.",
   ],
-  "section": "1.3 Drug Effects"
+  "section": "Grapefruit and grapefruit juice interfere with proper absorption of several"
  },
  {
-  "n": 91,
+  "n": 15,
   "title": null,
   "body": [
-   "Last modified: Tuesday, 16 June 2026, 1:00 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:00 PM",
   ],
-  "section": "1.3 Drug Effects"
+  "section": "Last modified: Tuesday, 16 June 2026, 1:00 PM"
  },
  {
-  "n": 92,
+  "n": 16,
   "title": "1.4 CAM",
   "body": [
    "1.4 CAM",
@@ -3428,12 +561,12 @@ window.PHARM62 = [
    "A dietary supplement is a product that is used to supplement the diet and support health. This",
    "describes a category of nonprescription ingredients that includes vitamins, minerals, herbs and other",
    "botanicals, amino acids, enzymes, and live microbials (probiotics). Glucosamine is an example; it",
-   "provides nutrients for bone cartilage to treat mild arthritic symptoms. Dietary supplements may cause"
+   "provides nutrients for bone cartilage to treat mild arthritic symptoms. Dietary supplements may cause",
   ],
   "section": "1.4 CAM"
  },
  {
-  "n": 93,
+  "n": 17,
   "title": null,
   "body": [
    "side effects, adverse reactions, and drug interactions. As with OTC drugs, consumers can purchase",
@@ -3449,12 +582,12 @@ window.PHARM62 = [
    "supplements to support health.",
    "▸ View long description",
    "Pharmacy technicians should be aware that dietary supplements do not have the same stringent",
-   "controls as prescription medications and are regulated by the Dietary Supplement Health and"
+   "controls as prescription medications and are regulated by the Dietary Supplement Health and",
   ],
-  "section": "1.4 CAM"
+  "section": "side effects, adverse reactions, and drug interactions. As with OTC drugs, consumers can purchase"
  },
  {
-  "n": 94,
+  "n": 18,
   "title": null,
   "body": [
    "Education Act of 1994. The FDA can regulate dietary supplements only when concerns for patient",
@@ -3484,23 +617,23 @@ window.PHARM62 = [
    "safety or effectiveness to diagnose, treat, cure, prevent, or mitigate any disease. The FDA has",
    "oversight over their manufacturing and labeling to ensure compliance with Current Good",
    "Manufacturing Practices.",
-   "The flowers and leaves of the borage plant are used as a homeopathic remedy"
+   "The flowers and leaves of the borage plant are used as a homeopathic remedy",
   ],
-  "section": "1.4 CAM"
+  "section": "Education Act of 1994. The FDA can regulate dietary supplements only when concerns for patient"
  },
  {
-  "n": 95,
+  "n": 19,
   "title": null,
   "body": [
    "to treat fever, cough, and depression. The seed oil of the plant is used to treat",
    "skin conditions, such as eczema and seborrheic dermatitis.",
    "iStock.com/Mantonature",
-   "Last modified: Friday, 10 July 2026, 10:28 AM"
+   "Last modified: Friday, 10 July 2026, 10:28 AM",
   ],
-  "section": "1.4 CAM"
+  "section": "to treat fever, cough, and depression. The seed oil of the plant is used to treat"
  },
  {
-  "n": 96,
+  "n": 20,
   "title": "2.1 History of Medicinal Drugs",
   "body": [
    "2.1 History of Medicinal Drugs",
@@ -3526,12 +659,12 @@ window.PHARM62 = [
    "causes and was the first to dissect the human body to study the functions of",
    "specific organs.",
    "iStock.com/PhilSigin",
-   "Hippocrates, a Greek physician, (c. 460–377 BCE) was the first to propose that diseases have natural"
+   "Hippocrates, a Greek physician, (c. 460–377 BCE) was the first to propose that diseases have natural",
   ],
   "section": "2.1 History of Medicinal Drugs"
  },
  {
-  "n": 97,
+  "n": 21,
   "title": null,
   "body": [
    "causes, not supernatural ones. Although he practiced herbal medicine like others of his time,",
@@ -3560,12 +693,12 @@ window.PHARM62 = [
    "Ζ ζ zeta z",
    "Η η eta h",
    "Θ θ theta th",
-   "Ι ι iota i"
+   "Ι ι iota i",
   ],
-  "section": "2.1 History of Medicinal Drugs"
+  "section": "causes, not supernatural ones. Although he practiced herbal medicine like others of his time,"
  },
  {
-  "n": 98,
+  "n": 22,
   "title": null,
   "body": [
    "Capital Lowercase Greek Name English",
@@ -3582,12 +715,12 @@ window.PHARM62 = [
    "Υ υ upsilon u",
    "Φ ϕ phi ph",
    "Χ χ chi ch",
-   "Ψ ψ psi ps"
+   "Ψ ψ psi ps",
   ],
-  "section": "2.1 History of Medicinal Drugs"
+  "section": "Capital Lowercase Greek Name English"
  },
  {
-  "n": 99,
+  "n": 23,
   "title": null,
   "body": [
    "Capital Lowercase Greek Name English",
@@ -3620,12 +753,12 @@ window.PHARM62 = [
    "Drugs in the Modern Age",
    "During the 17th and 18th centuries, pharmacy and chemistry made important progress. In 1618,",
    "London physicians compiled the first English pharmacopoeia. Some drug mixtures developed at this",
-   "time, such as tincture of opium, cocoa, and ipecac, are still used today."
+   "time, such as tincture of opium, cocoa, and ipecac, are still used today.",
   ],
-  "section": "2.1 History of Medicinal Drugs"
+  "section": "Capital Lowercase Greek Name English"
  },
  {
-  "n": 100,
+  "n": 24,
   "title": null,
   "body": [
    "Claude Bernard used laboratory methods to study drugs and demonstrated that",
@@ -3657,12 +790,12 @@ window.PHARM62 = [
    "Association) was formed. During this time, a major issue was drug quality, as no laws regulated",
    "pharmacy practice. Through this organization, pharmacists realized the opportunity for individual",
    "growth and increased professional stature.",
-   "19th- and 20th-Century Pharmacology"
+   "19th- and 20th-Century Pharmacology",
   ],
-  "section": "2.1 History of Medicinal Drugs"
+  "section": "Claude Bernard used laboratory methods to study drugs and demonstrated that"
  },
  {
-  "n": 101,
+  "n": 25,
   "title": null,
   "body": [
    "By the second half of the 19th century, pharmacology became a scientific discipline. Following the",
@@ -3690,12 +823,12 @@ window.PHARM62 = [
    "discovered by bacteriologist Sir Alexander Fleming in 1928, but it wasn’t until 1940, when Ernst Chain",
    "and Howard Florey, two fellow scientists, became interested in Fleming’s work that penicillin was able",
    "to be mass produced and used during World War II.",
-   "Last modified: Tuesday, 16 June 2026, 1:27 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:27 PM",
   ],
-  "section": "2.1 History of Medicinal Drugs"
+  "section": "By the second half of the 19th century, pharmacology became a scientific discipline. Following the"
  },
  {
-  "n": 102,
+  "n": 26,
   "title": "2.2 Contemporary Pharmacy Practice",
   "body": [
    "2.2 Contemporary Pharmacy Practice",
@@ -3723,12 +856,12 @@ window.PHARM62 = [
    "Total <200 mg/dL Female 12.0–15.0 g/dL",
    "LDL 65–170 mg/dL WBC with differential 4,500–11,000",
    "HDL 40–60 mg/dL per microliter",
-   "Triglycerides 45–150 mg/dL"
+   "Triglycerides 45–150 mg/dL",
   ],
   "section": "2.2 Contemporary Pharmacy Practice"
  },
  {
-  "n": 103,
+  "n": 27,
   "title": null,
   "body": [
    "ALT = alanine aminotransferase; AST = aspartate aminotransferase; CBC = complete blood count;",
@@ -3754,12 +887,12 @@ window.PHARM62 = [
    "requiring the professional judgment of a pharmacist. They are also important members of the",
    "healthcare team. Although only pharmacists may legally counsel patients, technicians are involved in",
    "all aspects of drug distribution. Depending on state law, their responsibilities could include the",
-   "following:"
+   "following:",
   ],
-  "section": "2.2 Contemporary Pharmacy Practice"
+  "section": "ALT = alanine aminotransferase; AST = aspartate aminotransferase; CBC = complete blood count;"
  },
  {
-  "n": 104,
+  "n": 28,
   "title": null,
   "body": [
    "In addition to dispensing medications, the pharmacist plays an important role in",
@@ -3806,12 +939,12 @@ window.PHARM62 = [
    "them are more likely to do so correctly.",
    "Across the country, technicians are increasingly responsible for overseeing the automated dispensing",
    "process, which is a computerized drug storage method that automatically tracks drug distribution. As",
-   "the pharmacies use more automation, technicians must monitor and refill those machines."
+   "the pharmacies use more automation, technicians must monitor and refill those machines.",
   ],
-  "section": "2.2 Contemporary Pharmacy Practice"
+  "section": "In addition to dispensing medications, the pharmacist plays an important role in"
  },
  {
-  "n": 105,
+  "n": 29,
   "title": null,
   "body": [
    "Technicians also work advanced computer programs to make sure drugs are dispensed safely and",
@@ -3853,12 +986,12 @@ window.PHARM62 = [
    "across the country. PTEC’s efforts focus on curriculums, educational materials, and instructional",
    "techniques. In July 1998, at the national meeting in Aspen, Colorado, the first pharmacology text",
    "written especially for technicians was introduced by Paradigm Education Solutions.",
-   "Last modified: Tuesday, 16 June 2026, 1:30 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:30 PM",
   ],
-  "section": "2.2 Contemporary Pharmacy Practice"
+  "section": "Technicians also work advanced computer programs to make sure drugs are dispensed safely and"
  },
  {
-  "n": 106,
+  "n": 30,
   "title": "2.3 Drug Regulation",
   "body": [
    "2.3 Drug Regulation",
@@ -3892,12 +1025,12 @@ window.PHARM62 = [
    "is Health Canada. The FDA does not test drugs itself, although it does conduct limited research in the",
    "areas of drug quality, safety, and effectiveness. A company seeking to market a drug is responsible for",
    "testing it and submitting evidence that it is safe and clinically effective.",
-   "Drug Approval Process"
+   "Drug Approval Process",
   ],
   "section": "2.3 Drug Regulation"
  },
  {
-  "n": 107,
+  "n": 31,
   "title": null,
   "body": [
    "All drugs must be proven safe and effective through the FDA approval process to",
@@ -3932,12 +1065,12 @@ window.PHARM62 = [
    "Clinical Trials",
    "If initial laboratory and animal model research on a drug is sufficiently promising, the developer will",
    "submit an application to the FDA requesting permission to begin testing on humans. An",
-   "investigational drug, also known as an experimental drug, is a chemical or biological substance that"
+   "investigational drug, also known as an experimental drug, is a chemical or biological substance that",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "All drugs must be proven safe and effective through the FDA approval process to"
  },
  {
-  "n": 108,
+  "n": 32,
   "title": null,
   "body": [
    "the FDA has approved for testing on people during clinical trials. Scientists use human testing to try to",
@@ -3977,12 +1110,12 @@ window.PHARM62 = [
    "drugs used to treat serious diseases within 6 months. Figure 2.1 illustrates the FDA review process.",
    "FIGURE 2.1 After the government approves a manufacturer’s investigational",
    "drug application, a drug must pass through three phases of testing on human",
-   "subjects before it is ready for final review by the FDA."
+   "subjects before it is ready for final review by the FDA.",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "the FDA has approved for testing on people during clinical trials. Scientists use human testing to try to"
  },
  {
-  "n": 109,
+  "n": 33,
   "title": null,
   "body": [
    "© Paradigm Education Solutions",
@@ -4027,12 +1160,12 @@ window.PHARM62 = [
    "FDA will remove it from the market.",
    "Medication Guides",
    "The FDA may require that a Medication Guide be provided with a filled prescription. These are paper",
-   "handouts that contain specific risk information and dispensed to patients with certain medications as"
+   "handouts that contain specific risk information and dispensed to patients with certain medications as",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "© Paradigm Education Solutions"
  },
  {
-  "n": 110,
+  "n": 34,
   "title": null,
   "body": [
    "a part of the Risk Evaluation and Mitigation Strategy program. It is important to know that they are",
@@ -4063,12 +1196,12 @@ window.PHARM62 = [
    "For drugs with a significant risk of serious adverse reactions that could lead to permanent injury or",
    "death, a boxed (or black box) warning is placed on the package insert (see Figure 2.2). This warning",
    "alerts prescribers to the known risks associated with it. The prescriber must then weigh the benefits",
-   "of using this drug against the associated risks. Thousands of drugs on the market have boxed"
+   "of using this drug against the associated risks. Thousands of drugs on the market have boxed",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "a part of the Risk Evaluation and Mitigation Strategy program. It is important to know that they are"
  },
  {
-  "n": 111,
+  "n": 35,
   "title": null,
   "body": [
    "warnings. Within the boxed warning, each bullet is followed by a parenthetical. For example, in Figure",
@@ -4098,12 +1231,12 @@ window.PHARM62 = [
    "prescribing and using these drugs. For example, Schedule I drugs have the highest risk for abuse and",
    "have no accepted medical use. They are only used for research purposes. Table 2.3 summarizes the",
    "five categories and includes corresponding abuse potential, accepted medicinal uses, and examples",
-   "of each category. Product labels must show the drug’s schedule (see Figure 2.3)."
+   "of each category. Product labels must show the drug’s schedule (see Figure 2.3).",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "warnings. Within the boxed warning, each bullet is followed by a parenthetical. For example, in Figure"
  },
  {
-  "n": 112,
+  "n": 36,
   "title": null,
   "body": [
    "TABLE 2.3 Schedules for Controlled Substances*",
@@ -4157,12 +1290,12 @@ window.PHARM62 = [
    "phenobarbita",
    "dependence use months if",
    "authorized by",
-   "a physician."
+   "a physician.",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "TABLE 2.3 Schedules for Controlled Substances*"
  },
  {
-  "n": 113,
+  "n": 37,
   "title": null,
   "body": [
    "Physical and DEA",
@@ -4201,12 +1334,12 @@ window.PHARM62 = [
    "lowest potential for abuse and dependency and may be available in certain states without a",
    "prescription. In most states, these prescriptions have the same restrictions for refills as legend drugs,",
    "but some states are more restrictive and impose the same requirements as C-III and C-IV drugs, which",
-   "be refilled only five times, or six fillings per prescription, within a six-month period. C-IIs are not"
+   "be refilled only five times, or six fillings per prescription, within a six-month period. C-IIs are not",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "Physical and DEA"
  },
  {
-  "n": 114,
+  "n": 38,
   "title": null,
   "body": [
    "refillable, but the time for which the prescription is good depends on the state. The pharmacy must",
@@ -4249,12 +1382,12 @@ window.PHARM62 = [
    "• It must be identical in strength, dosage form, and route of administration.",
    "• It must have the same use indications.",
    "• It must meet the same batch requirements for identity, strength, purity, and quality.",
-   "• It must yield similar blood absorption and urinary excretion curves for the active ingredient."
+   "• It must yield similar blood absorption and urinary excretion curves for the active ingredient.",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "refillable, but the time for which the prescription is good depends on the state. The pharmacy must"
  },
  {
-  "n": 115,
+  "n": 39,
   "title": null,
   "body": [
    "When these criteria are met, the generic should produce pharmacologic effects similar to the original.",
@@ -4296,12 +1429,12 @@ window.PHARM62 = [
    "(insulin glargine-yfgn), is interchangeable with and can be substituted for Lantus (insulin glargine) to",
    "treat diabetes mellitus.",
    "Over-the-Counter Drugs",
-   "Many medicines used to treat illnesses are available as over-the-counter (OTC) drugs. These drugs"
+   "Many medicines used to treat illnesses are available as over-the-counter (OTC) drugs. These drugs",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "When these criteria are met, the generic should produce pharmacologic effects similar to the original."
  },
  {
-  "n": 116,
+  "n": 40,
   "title": null,
   "body": [
    "do not require a prescription. Drug companies know that people recognize and trust certain brand",
@@ -4325,12 +1458,12 @@ window.PHARM62 = [
    "OTC medications they need and explaining its uses. This is not considered counseling; it may simply",
    "involve reading the label to someone who cannot see it clearly. For this reason, it is important to be",
    "familiar with OTC drugs.",
-   "Last modified: Tuesday, 16 June 2026, 2:13 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:13 PM",
   ],
-  "section": "2.3 Drug Regulation"
+  "section": "do not require a prescription. Drug companies know that people recognize and trust certain brand"
  },
  {
-  "n": 117,
+  "n": 41,
   "title": "3.1 Evidence-Based Study Methods",
   "body": [
    "3.1 Evidence-Based Study Methods",
@@ -4368,12 +1501,12 @@ window.PHARM62 = [
    "with a variety of concepts and categories at the same time, it allows them to quickly identify and",
    "compare the distinguishing features of each. It is hypothesized that interleaving benefits learning",
    "because it encourages greater attention and promotes retrieval skills and possibly higher-level",
-   "thinking."
+   "thinking.",
   ],
   "section": "3.1 Evidence-Based Study Methods"
  },
  {
-  "n": 118,
+  "n": 42,
   "title": null,
   "body": [
    "Flash cards can be an easy way to incorporate the interleaving method in your",
@@ -4404,12 +1537,12 @@ window.PHARM62 = [
    "Contiguity Principle as a Study Method",
    "Educational literature has identified and described various styles of learning. Visual learning (the",
    "learner prefers seeing), auditory learning (the learner prefers hearing), and kinesthetic learning (the",
-   "learner prefers doing) are three of the most common learning styles."
+   "learner prefers doing) are three of the most common learning styles.",
   ],
-  "section": "3.1 Evidence-Based Study Methods"
+  "section": "Flash cards can be an easy way to incorporate the interleaving method in your"
  },
  {
-  "n": 119,
+  "n": 43,
   "title": null,
   "body": [
    "Although many instructors try to address the learning style preferences within their classrooms,",
@@ -4430,12 +1563,12 @@ window.PHARM62 = [
    "▸ View long description",
    "Eliminating Distractions",
    "Eliminating distractions is one way to ensure efficient study time.",
-   "PeopleImages/Shutterstock.com"
+   "PeopleImages/Shutterstock.com",
   ],
-  "section": "3.1 Evidence-Based Study Methods"
+  "section": "Although many instructors try to address the learning style preferences within their classrooms,"
  },
  {
-  "n": 120,
+  "n": 44,
   "title": null,
   "body": [
    "Choose a quiet, low traffic location—such as a library carrel or dedicated study space—to reduce",
@@ -4463,12 +1596,12 @@ window.PHARM62 = [
    "will never master the information. However, if they approach pharmacology with a growth mindset,",
    "their reaction may be completely different. Instead of wanting to quit, they may find the challenge",
    "exciting and see a complicated topic as an obstacle that they can and will overcome.",
-   "Last modified: Friday, 10 July 2026, 10:54 AM"
+   "Last modified: Friday, 10 July 2026, 10:54 AM",
   ],
-  "section": "3.1 Evidence-Based Study Methods"
+  "section": "Choose a quiet, low traffic location—such as a library carrel or dedicated study space—to reduce"
  },
  {
-  "n": 121,
+  "n": 45,
   "title": "3.2 Pharmacy-Specific Study Aids",
   "body": [
    "3.2 Pharmacy-Specific Study Aids",
@@ -4500,12 +1633,12 @@ window.PHARM62 = [
    "be memorized. See Figures 3.2 and 3.3.",
    "Figure 3.2 Learning Drugs by Class Overview",
    "© Paradigm Education Solutions",
-   "▸ View long description"
+   "▸ View long description",
   ],
   "section": "3.2 Pharmacy-Specific Study Aids"
  },
  {
-  "n": 122,
+  "n": 46,
   "title": null,
   "body": [
    "Figure 3.3 Learning by Drug Class",
@@ -4534,12 +1667,12 @@ window.PHARM62 = [
    "stem of a drug class is known, focus can shift to learning the features of the entire class instead of",
    "individual drugs. Furthermore, knowing drug stems can help determine the class of a drug quickly,",
    "without necessarily memorizing the specific brand and generic names. Table 3.1 provides a list of",
-   "common drug stems of drug classes. Pharmacy technicians may find it useful to memorize these."
+   "common drug stems of drug classes. Pharmacy technicians may find it useful to memorize these.",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "Figure 3.3 Learning by Drug Class"
  },
  {
-  "n": 123,
+  "n": 47,
   "title": null,
   "body": [
    "TABLE 3.1 Stems of Common Drug Classes",
@@ -4583,12 +1716,12 @@ window.PHARM62 = [
    "-ipramine tricyclic antidepressants depression desipramine",
    "Leukotriene receptor",
    "-lukast asthma montelukast",
-   "antagonists"
+   "antagonists",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "TABLE 3.1 Stems of Common Drug Classes"
  },
  {
-  "n": 124,
+  "n": 48,
   "title": null,
   "body": [
    "Generic",
@@ -4626,12 +1759,12 @@ window.PHARM62 = [
    "1. Prefix (random part that should contribute to a distinctive name)",
    "2. Substem A, which indicates the target class",
    "3. Substem B, which indicates the antibody origin",
-   "4. Common suffix of -mab"
+   "4. Common suffix of -mab",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "Generic"
  },
  {
-  "n": 125,
+  "n": 49,
   "title": null,
   "body": [
    "Tables 3.2 and 3.3 list Substem A (target class) and Substem B (antibody origin) stems and",
@@ -4660,12 +1793,12 @@ window.PHARM62 = [
    "Human u",
    "Chimeric xi",
    "Chimeric/humanized xizu",
-   "Humanized zu"
+   "Humanized zu",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "Tables 3.2 and 3.3 list Substem A (target class) and Substem B (antibody origin) stems and"
  },
  {
-  "n": 126,
+  "n": 50,
   "title": null,
   "body": [
    "Consider the generic drug name ustekinumab. You can decode it by considering the four components",
@@ -4700,12 +1833,12 @@ window.PHARM62 = [
    "common rhyming mnemonic is “30 days hath September, April, June, and November.”",
    "Practice Tip",
    "Mnemonics can be helpful when memorizing pharmacology facts. Websites can be a good",
-   "source for finding mnemonics. You can also create your own mnemonics."
+   "source for finding mnemonics. You can also create your own mnemonics.",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "Consider the generic drug name ustekinumab. You can decode it by considering the four components"
  },
  {
-  "n": 127,
+  "n": 51,
   "title": null,
   "body": [
    "Mnemonics in Pharmacology",
@@ -4736,12 +1869,12 @@ window.PHARM62 = [
    "Matrices (comparison tables) help you study by organizing complex information into a clear, side by",
    "side structure that makes patterns and differences easy to spot. For pharmacology, you can build a",
    "matrix with rows for drug classes (e.g., ACE inhibitors, beta-blockers, SSRIs) and columns",
-   "for mechanism of action, therapeutic uses, key contraindications, common adverse effects, notable"
+   "for mechanism of action, therapeutic uses, key contraindications, common adverse effects, notable",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "Mnemonics in Pharmacology"
  },
  {
-  "n": 128,
+  "n": 52,
   "title": null,
   "body": [
    "interactions, and monitoring parameters. This format supports faster retrieval (you know exactly",
@@ -4789,12 +1922,12 @@ window.PHARM62 = [
    "(selected)",
    "agents may blunt effect/worsen (withdrawal hypertension); may",
    "kidney function mask hypoglycemia signs",
-   "Last modified: Tuesday, 16 June 2026, 2:33 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:33 PM",
   ],
-  "section": "3.2 Pharmacy-Specific Study Aids"
+  "section": "interactions, and monitoring parameters. This format supports faster retrieval (you know exactly"
  },
  {
-  "n": 129,
+  "n": 53,
   "title": "3.3 Drug Information Resources",
   "body": [
    "3.3 Drug Information Resources",
@@ -4830,12 +1963,12 @@ window.PHARM62 = [
    "• How supplied/preparation",
    "• Stability/storage and handling",
    "FDA Orange, Purple, and Green Books",
-   "The FDA publishes three online reference books that catalog a variety of information about approved"
+   "The FDA publishes three online reference books that catalog a variety of information about approved",
   ],
   "section": "3.3 Drug Information Resources"
  },
  {
-  "n": 130,
+  "n": 54,
   "title": null,
   "body": [
    "drugs and their uses. The first is the Approved Drug Products with Therapeutic Equivalence Evaluations,",
@@ -4869,12 +2002,12 @@ window.PHARM62 = [
    "Micromedex is an online and app-based product that provides information on more than 1,400 drugs,",
    "including dosing guidelines, side effects, contraindications, cautions and considerations, pregnancy",
    "and lactation ratings, pharmacokinetics, a drug interaction tool, and an IV drug compatibility checker.",
-   "Patients may bring pills into your practice setting in pillboxes instead of the"
+   "Patients may bring pills into your practice setting in pillboxes instead of the",
   ],
-  "section": "3.3 Drug Information Resources"
+  "section": "drugs and their uses. The first is the Approved Drug Products with Therapeutic Equivalence Evaluations,"
  },
  {
-  "n": 131,
+  "n": 55,
   "title": null,
   "body": [
    "packaging that accompanied the medication at the time of dispensing. Online",
@@ -4889,12 +2022,12 @@ window.PHARM62 = [
    "In addition to being a resource while practicing, drug resource apps may help you study. For example,",
    "you could quiz yourself about boxed warnings for a certain drug and check your answers using these",
    "resources or look up drugs by brand name and self-test on the associated generic name.",
-   "Last modified: Tuesday, 16 June 2026, 1:46 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:46 PM",
   ],
-  "section": "3.3 Drug Information Resources"
+  "section": "packaging that accompanied the medication at the time of dispensing. Online"
  },
  {
-  "n": 132,
+  "n": 56,
   "title": "3.4 Health Information Resources",
   "body": [
    "3.4 Health Information Resources",
@@ -4918,12 +2051,12 @@ window.PHARM62 = [
    "Always assess internet sources for validity. If the website is published by the government or a",
    "university, health organization, or hospital, it is more likely to be reputable. Check the “About” or",
    "“Contact” pages to identify who (or what entity) runs the website.",
-   "Government Healthcare Websites"
+   "Government Healthcare Websites",
   ],
   "section": "3.4 Health Information Resources"
  },
  {
-  "n": 133,
+  "n": 57,
   "title": null,
   "body": [
    "The Centers for Disease Control and Prevention (CDC) is a governmental organization aimed to",
@@ -4960,12 +2093,12 @@ window.PHARM62 = [
    "Safety Alert",
    "The FDA’s website publishes safety information regarding recent recalls of drugs, supplements,",
    "and food.",
-   "Medical Dictionaries and Encyclopedias"
+   "Medical Dictionaries and Encyclopedias",
   ],
-  "section": "3.4 Health Information Resources"
+  "section": "The Centers for Disease Control and Prevention (CDC) is a governmental organization aimed to"
  },
  {
-  "n": 134,
+  "n": 58,
   "title": null,
   "body": [
    "The medical field has a reputation for unique terminology, multiple abbreviations, and jargon. Many",
@@ -4981,12 +2114,12 @@ window.PHARM62 = [
    "MedlinePlus also offers medical definitions and a medical encyclopedia. The latter provides",
    "definitions, potential causes, symptoms, test and examination basics of disease states, treatment",
    "options, and preventive steps. MedlinePlus is available online and can be accessed for free.",
-   "Last modified: Tuesday, 16 June 2026, 1:46 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:46 PM",
   ],
-  "section": "3.4 Health Information Resources"
+  "section": "The medical field has a reputation for unique terminology, multiple abbreviations, and jargon. Many"
  },
  {
-  "n": 135,
+  "n": 59,
   "title": "4.1 The Prescription",
   "body": [
    "4.1 The Prescription",
@@ -5016,12 +2149,12 @@ window.PHARM62 = [
    "subscription instructions to the pharmacist on how to dispense the medication",
    "directions for the patient (e.g., how and when to take the medication;",
    "signa",
-   "commonly called the sig)"
+   "commonly called the sig)",
   ],
   "section": "4.1 The Prescription"
  },
  {
-  "n": 136,
+  "n": 60,
   "title": null,
   "body": [
    "Part Description",
@@ -5043,12 +2176,12 @@ window.PHARM62 = [
    "FIGURE 4.1 The Essential Elements of a Prescription",
    "The pharmacy technician should always double-check these elements.",
    "© Paradigm Education Solutions",
-   "▸ View long description"
+   "▸ View long description",
   ],
-  "section": "4.1 The Prescription"
+  "section": "Part Description"
  },
  {
-  "n": 137,
+  "n": 61,
   "title": null,
   "body": [
    "FIGURE 4.2 Eprescription",
@@ -5065,12 +2198,12 @@ window.PHARM62 = [
    "patient instructions are not abbreviated to ensure proper use of the medication. Evidence shows that",
    "abbreviations are often a source of a medication error (a preventable event that may cause or lead to",
    "inappropriate medication use or patient harm). When taking a verbal order or prescription, it is",
-   "recommended that abbreviations not be used."
+   "recommended that abbreviations not be used.",
   ],
-  "section": "4.1 The Prescription"
+  "section": "FIGURE 4.2 Eprescription"
  },
  {
-  "n": 138,
+  "n": 62,
   "title": null,
   "body": [
    "Put Down Roots",
@@ -5096,12 +2229,12 @@ window.PHARM62 = [
    "bid twice a day npo nothing by mouth",
    "c with pc after meals",
    "cap capsule po by mouth",
-   "DAW dispense as written pm as needed"
+   "DAW dispense as written pm as needed",
   ],
-  "section": "4.1 The Prescription"
+  "section": "Put Down Roots"
  },
  {
-  "n": 139,
+  "n": 63,
   "title": null,
   "body": [
    "Abbreviation Translation Abbreviation Translation",
@@ -5121,12 +2254,12 @@ window.PHARM62 = [
    "should not be used with metrics or medical abbreviations, because they can be a source of",
    "medication errors.",
    "Work Wise",
-   "Many drugs look alike in spelling or packaging, such as azaTHIOprine and azaCITIDine. Other"
+   "Many drugs look alike in spelling or packaging, such as azaTHIOprine and azaCITIDine. Other",
   ],
-  "section": "4.1 The Prescription"
+  "section": "Abbreviation Translation Abbreviation Translation"
  },
  {
-  "n": 140,
+  "n": 64,
   "title": null,
   "body": [
    "drugs sound alike, such as Celexa and Zyprexa. To help prevent errors, the ISMP publishes a list",
@@ -5166,12 +2299,12 @@ window.PHARM62 = [
    "*A “trailing zero” may be used only where required to demonstrate the level of precision of the",
    "value being reported, such as for laboratory results, imaging studies that report size of lesions, or",
    "catheter/tube sizes. It may not be used in medication orders or other medication-related",
-   "documentation."
+   "documentation.",
   ],
-  "section": "4.1 The Prescription"
+  "section": "drugs sound alike, such as Celexa and Zyprexa. To help prevent errors, the ISMP publishes a list"
  },
  {
-  "n": 141,
+  "n": 65,
   "title": null,
   "body": [
    "Medication Orders in the Institutional Setting",
@@ -5189,12 +2322,12 @@ window.PHARM62 = [
    "medications that have a specific limit on how long they should be used.",
    "• Controlled Substances Defines the process and procedure on how and by whom controlled",
    "substances should be prescribed and how they are stored, tracked, distributed, and documented.",
-   "Last modified: Tuesday, 16 June 2026, 1:59 PM"
+   "Last modified: Tuesday, 16 June 2026, 1:59 PM",
   ],
-  "section": "4.1 The Prescription"
+  "section": "Medication Orders in the Institutional Setting"
  },
  {
-  "n": 142,
+  "n": 66,
   "title": "4.2 Correct Drug Administration Rights",
   "body": [
    "4.2 Correct Drug Administration Rights",
@@ -5226,12 +2359,12 @@ window.PHARM62 = [
    "hours after a meal), and others should be taken with food. Sometimes, a certain time span is",
    "needed between doses to maintain a therapeutically effective blood level.",
    "• Right Documentation You must accurately record that the correct patient has been given the",
-   "correct medication with the right strength, route, and time."
+   "correct medication with the right strength, route, and time.",
   ],
   "section": "4.2 Correct Drug Administration Rights"
  },
  {
-  "n": 143,
+  "n": 67,
   "title": null,
   "body": [
    "FIGURE 4.3 “Rights” for Correct Drug Administration",
@@ -5243,12 +2376,12 @@ window.PHARM62 = [
    "medication dispensing container.",
    "© Paradigm Education Solutions",
    "▸ View long description",
-   "Last modified: Tuesday, 16 June 2026, 2:01 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:01 PM",
   ],
-  "section": "4.2 Correct Drug Administration Rights"
+  "section": "FIGURE 4.3 “Rights” for Correct Drug Administration"
  },
  {
-  "n": 144,
+  "n": 68,
   "title": "4.3 Dosage Forms and Routes of Administration",
   "body": [
    "4.3 Dosage Forms and Routes of Administration",
@@ -5282,12 +2415,12 @@ window.PHARM62 = [
    "suspensions",
    "syrups",
    "tablets",
-   "troches/lozenges"
+   "troches/lozenges",
   ],
   "section": "4.3 Dosage Forms and Routes of Administration"
  },
  {
-  "n": 145,
+  "n": 69,
   "title": null,
   "body": [
    "Primary Dosage",
@@ -5319,12 +2452,12 @@ window.PHARM62 = [
    "sponges",
    "sprays",
    "suppositories",
-   "transdermal patches"
+   "transdermal patches",
   ],
-  "section": "4.3 Dosage Forms and Routes of Administration"
+  "section": "Primary Dosage"
  },
  {
-  "n": 146,
+  "n": 70,
   "title": null,
   "body": [
    "Oral Routes",
@@ -5356,12 +2489,12 @@ window.PHARM62 = [
    "remind the patient not to drink water or swallow excessively until the tablet is completely absorbed.",
    "Parenteral Routes",
    "Administration of drugs by injection is the parenteral route (meaning “outside the intestines”).",
-   "Injections can be painful, with a risk of infection at the site, but may be necessary. Some drugs, such"
+   "Injections can be painful, with a risk of infection at the site, but may be necessary. Some drugs, such",
   ],
-  "section": "4.3 Dosage Forms and Routes of Administration"
+  "section": "Oral Routes"
  },
  {
-  "n": 147,
+  "n": 71,
   "title": null,
   "body": [
    "as insulin, are inactivated in digestive juices, so swallowing them would be ineffective. Others would",
@@ -5384,12 +2517,12 @@ window.PHARM62 = [
    "• skin: intradermal",
    "• tissue beneath the skin: subcutaneous (SC, SQ, or subcut)",
    "• spinal column: intraspinal or intrathecal",
-   "Topical Routes"
+   "Topical Routes",
   ],
-  "section": "4.3 Dosage Forms and Routes of Administration"
+  "section": "as insulin, are inactivated in digestive juices, so swallowing them would be ineffective. Others would"
  },
  {
-  "n": 148,
+  "n": 72,
   "title": null,
   "body": [
    "A nicotine patch is a topical medication that a patient can use to quit smoking.",
@@ -5414,12 +2547,12 @@ window.PHARM62 = [
    "result in local and/or systemic drug effects. Examples of intranasal drugs that are used for local effect",
    "include corticosteroids (for rhinitis) and decongestants (for congestion). Nasal drugs that are used for",
    "systemic effect include hormone products, migraine medications, and nicotine replacement. Nasal",
-   "products are typically available as a spray or drops for instillation."
+   "products are typically available as a spray or drops for instillation.",
   ],
-  "section": "4.3 Dosage Forms and Routes of Administration"
+  "section": "A nicotine patch is a topical medication that a patient can use to quit smoking."
  },
  {
-  "n": 149,
+  "n": 73,
   "title": null,
   "body": [
    "Rectal suppositories are usually packaged in foil and require refrigeration.",
@@ -5436,12 +2569,12 @@ window.PHARM62 = [
    "pertaining to one area of the body) caused by either bacteria or fungi. This route can also have some",
    "systemic absorption (absorption into the bloodstream), enabling the medication to circulate and",
    "affect other parts of the body.",
-   "Last modified: Tuesday, 16 June 2026, 2:37 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:37 PM",
   ],
-  "section": "4.3 Dosage Forms and Routes of Administration"
+  "section": "Rectal suppositories are usually packaged in foil and require refrigeration."
  },
  {
-  "n": 150,
+  "n": 74,
   "title": "4.4 Factors That Influence Drug Action",
   "body": [
    "4.4 Factors That Influence Drug Action",
@@ -5470,12 +2603,12 @@ window.PHARM62 = [
    "Special Considerations in Older Adults",
    "Constipation is a common GI change in older adults.",
    "Dragana Gordic/Shutterstock.com",
-   "Adults aged 65 and older require special consideration with medication management. Aging affects"
+   "Adults aged 65 and older require special consideration with medication management. Aging affects",
   ],
   "section": "4.4 Factors That Influence Drug Action"
  },
  {
-  "n": 151,
+  "n": 75,
   "title": null,
   "body": [
    "both the chemical reactions drugs undergo in the body (pharmacokinetics) and how the body reacts",
@@ -5525,12 +2658,12 @@ window.PHARM62 = [
    "body mass and total body mass decrease. Albumin (the main blood plasma protein) production",
    "decreases, possibly because of poor nutrition, hepatic disorders, or other disease states.",
    "Decreased bone density (osteoporosis) causes some loss of height. Arthritis also affects the",
-   "skeletal system."
+   "skeletal system.",
   ],
-  "section": "4.4 Factors That Influence Drug Action"
+  "section": "both the chemical reactions drugs undergo in the body (pharmacokinetics) and how the body reacts"
  },
  {
-  "n": 152,
+  "n": 76,
   "title": null,
   "body": [
    "Pharm Fact",
@@ -5573,12 +2706,12 @@ window.PHARM62 = [
    "Beers Criteria (commonly called the Beers List). This list, which was originally published to provide",
    "information on potentially problematic drugs for patients in long-term care facilities, is now useful for",
    "older adult patients in other settings. It continues to grow and is periodically revised. Computer",
-   "databases commonly contain warnings attached to these drugs. A warning does not mean that the"
+   "databases commonly contain warnings attached to these drugs. A warning does not mean that the",
   ],
-  "section": "4.4 Factors That Influence Drug Action"
+  "section": "Pharm Fact"
  },
  {
-  "n": 153,
+  "n": 77,
   "title": null,
   "body": [
    "patient should not take the drug but rather that they should be closely monitored. A corresponding",
@@ -5619,12 +2752,12 @@ window.PHARM62 = [
    "Special Considerations in Children",
    "Treating children with medications requires special attention. Children undergo profound physiologic",
    "changes during growth that affect drug ADME. Failure to understand these changes and their effects",
-   "can lead to underestimating or overestimating drug dosage, which may cause treatment failure,"
+   "can lead to underestimating or overestimating drug dosage, which may cause treatment failure,",
   ],
-  "section": "4.4 Factors That Influence Drug Action"
+  "section": "patient should not take the drug but rather that they should be closely monitored. A corresponding"
  },
  {
-  "n": 154,
+  "n": 78,
   "title": null,
   "body": [
    "severe ADRs, or even fatal toxicity.",
@@ -5664,12 +2797,12 @@ window.PHARM62 = [
    "has been addressed before any drugs are dispensed. If the patient has no allergies, the technician",
    "enters “NKA” (no known allergies) or “NKDA” (no known drug allergies) into the record. Under no",
    "circumstances should this field be left blank either in the computer or on the patient chart.",
-   "Last modified: Tuesday, 16 June 2026, 2:38 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:38 PM",
   ],
-  "section": "4.4 Factors That Influence Drug Action"
+  "section": "severe ADRs, or even fatal toxicity."
  },
  {
-  "n": 155,
+  "n": 79,
   "title": "4.5 Teaching Patients Medication Management",
   "body": [
    "4.5 Teaching Patients Medication Management",
@@ -5694,12 +2827,12 @@ window.PHARM62 = [
    "However, technicians should read that information verbatim and bear in mind that they must not offer",
    "advice to patients.",
    "When a patient receives a prescription, it will sometimes include labels that",
-   "provide instructions for how to self-administer the medication properly. These,"
+   "provide instructions for how to self-administer the medication properly. These,",
   ],
   "section": "4.5 Teaching Patients Medication Management"
  },
  {
-  "n": 156,
+  "n": 80,
   "title": null,
   "body": [
    "referred to as auxiliary labels, use color and symbols to communicate their",
@@ -5736,12 +2869,12 @@ window.PHARM62 = [
    "death. Reasons a patient does not adhere to a care plan can be varied and often complex, including",
    "uncomfortable side effects, failure to understand the disease, confusion caused by cognitive",
    "impairment or regimen complexity, and simple forgetfulness. In general, teenagers and older adults",
-   "have the highest rates of nonadherence."
+   "have the highest rates of nonadherence.",
   ],
-  "section": "4.5 Teaching Patients Medication Management"
+  "section": "referred to as auxiliary labels, use color and symbols to communicate their"
  },
  {
-  "n": 157,
+  "n": 81,
   "title": null,
   "body": [
    "Side effects are a common reason for nonadherence. If a medication produces discomfort, the patient",
@@ -5774,12 +2907,12 @@ window.PHARM62 = [
    "electronic devices, and using technology such as mobile device reminders and applications.",
    "It is essential that patients monitor their own medication regimens and routines. Pharmacists and",
    "technicians can foster trust, encouraging them to follow recommendations that support adherence.",
-   "Last modified: Tuesday, 16 June 2026, 2:42 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:42 PM",
   ],
-  "section": "4.5 Teaching Patients Medication Management"
+  "section": "Side effects are a common reason for nonadherence. If a medication produces discomfort, the patient"
  },
  {
-  "n": 158,
+  "n": 82,
   "title": "4.6 Medication Safety",
   "body": [
    "4.6 Medication Safety",
@@ -5823,12 +2956,12 @@ window.PHARM62 = [
    "administration",
    "technique",
    "omitting a dose",
-   "Technician Role"
+   "Technician Role",
   ],
   "section": "4.6 Medication Safety"
  },
  {
-  "n": 159,
+  "n": 83,
   "title": null,
   "body": [
    "Technicians are an integral part of the medication dispensing process, and pharmacists rely heavily",
@@ -5863,12 +2996,12 @@ window.PHARM62 = [
    "Containers",
    "Brand Name Generic Name",
    "Accolate zafirlukast",
-   "Afinitor everolimus"
+   "Afinitor everolimus",
   ],
-  "section": "4.6 Medication Safety"
+  "section": "Technicians are an integral part of the medication dispensing process, and pharmacists rely heavily"
  },
  {
-  "n": 160,
+  "n": 84,
   "title": null,
   "body": [
    "Brand Name Generic Name",
@@ -5896,12 +3029,12 @@ window.PHARM62 = [
    "Trileptal oxcarbazepine",
    "Truvada emtricitabine, tenofovir",
    "Tyzeka telbivudine",
-   "Viread tenofovir"
+   "Viread tenofovir",
   ],
-  "section": "4.6 Medication Safety"
+  "section": "Brand Name Generic Name"
  },
  {
-  "n": 161,
+  "n": 85,
   "title": null,
   "body": [
    "Brand Name Generic Name",
@@ -5942,20 +3075,20 @@ window.PHARM62 = [
    "may involve special dispensing and/or prescribing requirements. REMS programs may require",
    "prescribers and dispensing pharmacists to complete training regarding certain drugs, and technicians",
    "may need to take special steps when dispensing the drug. REMS programs may vary from state to",
-   "state, but the technician needs to be aware of them and the purpose behind them."
+   "state, but the technician needs to be aware of them and the purpose behind them.",
   ],
-  "section": "4.6 Medication Safety"
+  "section": "Brand Name Generic Name"
  },
  {
-  "n": 162,
+  "n": 86,
   "title": null,
   "body": [
-   "Last modified: Tuesday, 16 June 2026, 2:45 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:45 PM",
   ],
-  "section": "4.6 Medication Safety"
+  "section": "Last modified: Tuesday, 16 June 2026, 2:45 PM"
  },
  {
-  "n": 163,
+  "n": 87,
   "title": "4.7 Understanding the Profession",
   "body": [
    "4.7 Understanding the Profession",
@@ -5972,12 +3105,12 @@ window.PHARM62 = [
    "Board (PTCB), American Association of Pharmacy Technicians (AAPT), and National Pharmacy",
    "Technician Association (NPTA). These organizations offer valuable resources, career tools, and",
    "insights to help you thrive in the pharmacy field.",
-   "Last modified: Tuesday, 16 June 2026, 2:46 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:46 PM",
   ],
   "section": "4.7 Understanding the Profession"
  },
  {
-  "n": 164,
+  "n": 88,
   "title": "5.1 Anatomy and Physiology of the Integumentary System",
   "body": [
    "5.1 Anatomy and Physiology of the Integumentary System",
@@ -6007,12 +3140,12 @@ window.PHARM62 = [
    "glands empty their secretions directly onto the surface of the epidermis. A sweat gland, also known as",
    "an eccrine sweat gland, produces sweat, which is made up of mostly water and salts. The larger,",
    "deeper sweat glands of the axillary, perineal, and genital regions (called apocrine sweat glands)",
-   "produce sweat containing various organic materials that can cause an offensive odor when broken"
+   "produce sweat containing various organic materials that can cause an offensive odor when broken",
   ],
   "section": "5.1 Anatomy and Physiology of the Integumentary System"
  },
  {
-  "n": 165,
+  "n": 89,
   "title": null,
   "body": [
    "down by bacteria on the skin. The apocrine sweat glands in the skin of the external ear canal produce",
@@ -6022,12 +3155,12 @@ window.PHARM62 = [
    "organs and tissues. It is composed of elastic fibers, also called fascia, and a layer of fat cells, called",
    "adipose tissue. The thickness of the subcutaneous tissue varies depending on the region of the body.",
    "Breast tissue arises from the subcutaneous tissue.",
-   "Last modified: Tuesday, 16 June 2026, 2:57 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:57 PM",
   ],
-  "section": "5.1 Anatomy and Physiology of the Integumentary System"
+  "section": "down by bacteria on the skin. The apocrine sweat glands in the skin of the external ear canal produce"
  },
  {
-  "n": 166,
+  "n": 90,
   "title": "5.2 Sun Exposure and Drug Treatments",
   "body": [
    "5.2 Sun Exposure and Drug Treatments",
@@ -6054,12 +3187,12 @@ window.PHARM62 = [
    "Sunscreen Active Ingredient Ultraviolet (UV) Coverage",
    "avobenzone UVA-1, UVA-2",
    "homosalate UVB",
-   "octinoxate UVB"
+   "octinoxate UVB",
   ],
   "section": "5.2 Sun Exposure and Drug Treatments"
  },
  {
-  "n": 167,
+  "n": 91,
   "title": null,
   "body": [
    "Sunscreen Active Ingredient Ultraviolet (UV) Coverage",
@@ -6095,12 +3228,12 @@ window.PHARM62 = [
    "Pharm Fact",
    "Because photosensitivity is common and has various causes, individuals may react differently to",
    "a particular drug.",
-   "Technicians must watch for computer prompts on their pharmacy’s system to know whether a"
+   "Technicians must watch for computer prompts on their pharmacy’s system to know whether a",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Sunscreen Active Ingredient Ultraviolet (UV) Coverage"
  },
  {
-  "n": 168,
+  "n": 92,
   "title": null,
   "body": [
    "particular drug needs a sticker warning the patient to avoid exposure to sunlight while taking it.",
@@ -6122,12 +3255,12 @@ window.PHARM62 = [
    "Antihypertensives",
    "ACE Inhibitors enalapril",
    "ramipril",
-   "ARBs valsartan"
+   "ARBs valsartan",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "particular drug needs a sticker warning the patient to avoid exposure to sunlight while taking it."
  },
  {
-  "n": 169,
+  "n": 93,
   "title": null,
   "body": [
    "Drug Class Drug Example",
@@ -6151,12 +3284,12 @@ window.PHARM62 = [
    "procarbazine",
    "vinblastine",
    "Diabetes Agents sulfonylureas",
-   "NSAIDs all agents"
+   "NSAIDs all agents",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Drug Class Drug Example"
  },
  {
-  "n": 170,
+  "n": 94,
   "title": null,
   "body": [
    "Drug Class Drug Example",
@@ -6186,21 +3319,21 @@ window.PHARM62 = [
    "Aloe gel has soothing and wound-healing properties. It inhibits bradykinin, a pain-inducing agent, and",
    "slows the synthesis of thromboxane, which may speed the healing of burns and sun overexposure.",
    "Aloe gel also has antibacterial and antifungal properties. When combined with lidocaine, aloe gel is",
-   "especially soothing."
+   "especially soothing.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Drug Class Drug Example"
  },
  {
-  "n": 171,
+  "n": 95,
   "title": null,
   "body": [
-   "Last modified: Tuesday, 16 June 2026, 2:59 PM"
+   "Last modified: Tuesday, 16 June 2026, 2:59 PM",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Last modified: Tuesday, 16 June 2026, 2:59 PM"
  },
  {
-  "n": 172,
-  "title": null,
+  "n": 96,
+  "title": "5.3 Acne, Wrinkles, Rosacea, and Drug Treatments",
   "body": [
    "5.3 Acne, Wrinkles, Rosacea, and Drug Treatments",
    "Acne is characterized by clogged pores and follicles.",
@@ -6227,12 +3360,12 @@ window.PHARM62 = [
    "Drug Treatments",
    "First-line treatment for mild to moderate acne is to cleanse the affected area twice a day with a mild",
    "soap or cleanser to remove excess oil, dirt, and dead skin cells that clog pores. Although this will not",
-   "eliminate acne, it can help prevent new blackheads and pimples from forming."
+   "eliminate acne, it can help prevent new blackheads and pimples from forming.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "5.3 Acne, Wrinkles, Rosacea, and Drug Treatments"
  },
  {
-  "n": 173,
+  "n": 97,
   "title": null,
   "body": [
    "Treatment of repeated acne lesions starts with OTC products, such as benzoyl peroxide. Moderate to",
@@ -6271,12 +3404,12 @@ window.PHARM62 = [
    "foam, gel, lotion,",
    "Clindets, Clindesse, Evoclin, Veltin, klin-da-MYE-sin Rx",
    "topical solution",
-   "Ziana)"
+   "Ziana)",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Treatment of repeated acne lesions starts with OTC products, such as benzoyl peroxide. Moderate to"
  },
  {
-  "n": 174,
+  "n": 98,
   "title": null,
   "body": [
    "Dispensing",
@@ -6316,12 +3449,12 @@ window.PHARM62 = [
    "id ointment, pads,",
    "pH, Stri-Dex products)",
    "patch, shampoo,",
-   "wipes"
+   "wipes",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 175,
+  "n": 99,
   "title": null,
   "body": [
    "Dispensing",
@@ -6355,12 +3488,12 @@ window.PHARM62 = [
    "Dosage Form Description Best For",
    "cream semisolid most skin types",
    "oil and water",
-   "absorbs quickly"
+   "absorbs quickly",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 176,
+  "n": 100,
   "title": null,
   "body": [
    "Dosage Form Description Best For",
@@ -6388,12 +3521,12 @@ window.PHARM62 = [
    "recommended. Benzoyl peroxide has a bleaching quality that could cause discoloration of hair and",
    "fabric. The oral form of dapsone has serious side effects, but the topical form avoids many of these",
    "because it is not absorbed systemically. Dapsone should not be used by anyone younger than 12.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dosage Form Description Best For"
  },
  {
-  "n": 177,
+  "n": 101,
   "title": null,
   "body": [
    "Acne products should not be used on moles, warts, or areas of skin that are infected, red, or irritated.",
@@ -6427,12 +3560,12 @@ window.PHARM62 = [
    "from dispensing the drug. A pharmacy technician is responsible for setting up the iPLEDGE program.",
    "A patient must have their iPLEDGE card to receive a prescription. Furthermore, if a patient has any",
    "form of mental illness, the program is unlikely to accept them. A depressed mood is a major side",
-   "effect of this drug."
+   "effect of this drug.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Acne products should not be used on moles, warts, or areas of skin that are infected, red, or irritated."
  },
  {
-  "n": 178,
+  "n": 102,
   "title": null,
   "body": [
    "Pharm Fact",
@@ -6469,12 +3602,12 @@ window.PHARM62 = [
    "patient should stop using the product. In addition, retinoids should not be used along with topical",
    "antibiotics, such as tetracyclines, because the antibiotics can increase these side effects.",
    "Oral agents, such as isotretinoin, have systemic side effects that can include depression, psychosis,",
-   "pancreatitis, high triglyceride levels, and hepatotoxicity. Patients who already have any of these"
+   "pancreatitis, high triglyceride levels, and hepatotoxicity. Patients who already have any of these",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Pharm Fact"
  },
  {
-  "n": 179,
+  "n": 103,
   "title": null,
   "body": [
    "conditions should not take isotretinoin. Patients must be monitored closely for mental status",
@@ -6506,12 +3639,12 @@ window.PHARM62 = [
    "available in various dosage forms.",
    "Side Effects",
    "Side effects are rare, other than irritation to the skin at the site of application.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "conditions should not take isotretinoin. Patients must be monitored closely for mental status"
  },
  {
-  "n": 180,
+  "n": 104,
   "title": null,
   "body": [
    "Brimonidine and sodium sulfacetamide / sulfur do not have contraindications.",
@@ -6526,13 +3659,13 @@ window.PHARM62 = [
    "Drug Interactions",
    "Topical brimonidine may increase the antihypertensive effects of drugs that reduce blood pressure",
    "and enhance the central nervous system (CNS) depressant side effects of other drugs.",
-   "Last modified: Tuesday, 16 June 2026, 3:01 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:01 PM",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Brimonidine and sodium sulfacetamide / sulfur do not have contraindications."
  },
  {
-  "n": 181,
-  "title": null,
+  "n": 105,
+  "title": "5.4 Dermatitis, Eczema, Psoriasis, Dandruff, and Drug",
   "body": [
    "5.4 Dermatitis, Eczema, Psoriasis, Dandruff, and Drug",
    "Treatments",
@@ -6560,12 +3693,12 @@ window.PHARM62 = [
    "include",
    "• balsam of Peru for wound healing and tissue repair",
    "• camphor or menthol to provide local anesthetic action to relieve pain and itching",
-   "• eucalyptol (eucalyptus oil) for antimicrobial activity"
+   "• eucalyptol (eucalyptus oil) for antimicrobial activity",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "5.4 Dermatitis, Eczema, Psoriasis, Dandruff, and Drug"
  },
  {
-  "n": 182,
+  "n": 106,
   "title": null,
   "body": [
    "• talc or kaolin for moisture absorption",
@@ -6595,12 +3728,12 @@ window.PHARM62 = [
    "Dandruff is a malfunction of the oil-producing glands around hair follicles on the scalp, accompanied",
    "by accelerated cell proliferation in the scalp. Overproduction of sebum and cells results in layers of",
    "epidermis sticking together and flaking off as they dry. Specks of skin become visible in the hair and",
-   "on the scalp. Although unsightly, dandruff is not harmful."
+   "on the scalp. Although unsightly, dandruff is not harmful.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "• talc or kaolin for moisture absorption"
  },
  {
-  "n": 183,
+  "n": 107,
   "title": null,
   "body": [
    "Table 5.5 identifies agents commonly used to treat dermatitis, eczema, psoriasis, and dandruff.",
@@ -6637,12 +3770,12 @@ window.PHARM62 = [
    "Treatment with topical corticosteroids starts with OTC-strength products, such as 0.5% and 1%",
    "hydrocortisone. Both strengths are usually effective for poison ivy and diaper rash (the lower strength",
    "should be used for infants and children). Combination products that contain an antifungal along with",
-   "a corticosteroid can be useful for severe diaper rash."
+   "a corticosteroid can be useful for severe diaper rash.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Table 5.5 identifies agents commonly used to treat dermatitis, eczema, psoriasis, and dandruff."
  },
  {
-  "n": 184,
+  "n": 108,
   "title": null,
   "body": [
    "Corticosteroid products vary in potency depending on the formulation. Ointments are typically more",
@@ -6670,12 +3803,12 @@ window.PHARM62 = [
    "Dovonex, Sorilux) topical solution",
    "Topical Corticosteroids",
    "Low Potency",
-   "alclometasone (Aclovate) al-kloe-MET-a-sone cream, ointment Rx"
+   "alclometasone (Aclovate) al-kloe-MET-a-sone cream, ointment Rx",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Corticosteroid products vary in potency depending on the formulation. Ointments are typically more"
  },
  {
-  "n": 185,
+  "n": 109,
   "title": null,
   "body": [
    "Dispensing",
@@ -6717,12 +3850,12 @@ window.PHARM62 = [
    "clocortolone (Cloderm) kloe-KOR-toe-lone cream Rx",
    "cream, gel, ointment",
    "desoximetasone (Topicort) des-ox-i-MET-a-sone Rx",
-   "spray"
+   "spray",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 186,
+  "n": 110,
   "title": null,
   "body": [
    "Dispensing",
@@ -6757,12 +3890,12 @@ window.PHARM62 = [
    "ointment",
    "betamethasone dipropionate, bay-ta-METH-a-sone cream, gel, lotion,",
    "Rx",
-   "augmented (Diprolene) dye-PRO-pee-on-ate ointment"
+   "augmented (Diprolene) dye-PRO-pee-on-ate ointment",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 187,
+  "n": 111,
   "title": null,
   "body": [
    "Dispensing",
@@ -6802,12 +3935,12 @@ window.PHARM62 = [
    "potent (very-high-potency) corticosteroids are restricted in the length of treatment and/or total",
    "amount of product that may be used. These agents should not be used for longer than two",
    "consecutive weeks. The total amount used in one week should not exceed 50 g, and these products",
-   "should not be applied close to the eyes or mucous membranes."
+   "should not be applied close to the eyes or mucous membranes.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 188,
+  "n": 112,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -6841,12 +3974,12 @@ window.PHARM62 = [
    "flushing can occur when drinking alcohol. Prolonged use of pimecrolimus and tacrolimus is usually",
    "avoided because it has been associated with rare cases of malignancy.",
    "Drug Interactions",
-   "Topical tacrolimus may increase the adverse effects of alcohol. Antidepressants, antifungals, calcium"
+   "Topical tacrolimus may increase the adverse effects of alcohol. Antidepressants, antifungals, calcium",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Drug Interactions"
  },
  {
-  "n": 189,
+  "n": 113,
   "title": null,
   "body": [
    "channel blockers, cyclosporine, and danazol may increase tacrolimus levels.",
@@ -6878,12 +4011,12 @@ window.PHARM62 = [
    "Multivitamins and other vitamin D analogs may enhance the toxic effects of calcipotriene.",
    "Calamine",
    "Mild itching from insect bites, rashes, hives, poison ivy or poison oak, or other allergic reactions can",
-   "be relieved with calamine (see Table 5.6). It works through a counterirritant action that involves"
+   "be relieved with calamine (see Table 5.6). It works through a counterirritant action that involves",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "channel blockers, cyclosporine, and danazol may increase tacrolimus levels."
  },
  {
-  "n": 190,
+  "n": 114,
   "title": null,
   "body": [
    "evaporation and cooling, which soothe the itchy sensation. Many calamine products also contain zinc",
@@ -6909,12 +4042,12 @@ window.PHARM62 = [
    "(SelRex). Patients should use these products once a day or regularly to control dandruff. Coal tar",
    "shampoos, including Neutrogena T/Gel, are also available OTC, but only patients with severe cases",
    "tend to use them. Coal tar is safe, but it can be messy and odorous, and most patients find long-term",
-   "use unpleasant."
+   "use unpleasant.",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "evaporation and cooling, which soothe the itchy sensation. Many calamine products also contain zinc"
  },
  {
-  "n": 191,
+  "n": 115,
   "title": null,
   "body": [
    "Roblan/Shutterstock.com TripleP Studio/Shutterstock.com",
@@ -6936,12 +4069,12 @@ window.PHARM62 = [
    "medical advice to determine whether the issue has an alternative cause.",
    "Drug Interactions",
    "Topical products generally do not have serious drug interactions.",
-   "Last modified: Tuesday, 16 June 2026, 3:04 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:04 PM",
   ],
-  "section": "5.2 Sun Exposure and Drug Treatments"
+  "section": "Roblan/Shutterstock.com TripleP Studio/Shutterstock.com"
  },
  {
-  "n": 193,
+  "n": 116,
   "title": "5.5 Skin Infections and Drug Treatments",
   "body": [
    "5.5 Skin Infections and Drug Treatments",
@@ -6976,12 +4109,12 @@ window.PHARM62 = [
    "ciclopirox (Ciclodan, Loprox, shampoo, topical",
    "sye-kloe-PEER-ox Rx",
    "Penlac) solution, topical",
-   "suspension"
+   "suspension",
   ],
   "section": "5.5 Skin Infections and Drug Treatments"
  },
  {
-  "n": 194,
+  "n": 117,
   "title": null,
   "body": [
    "clotrimazole (Alevazol, cream, ointment,",
@@ -7017,12 +4150,12 @@ window.PHARM62 = [
    "prior to surgery to prevent infection from an incision through the skin.",
    "Impetigo is a skin infection caused by S. aureus or Streptococcus. It is superficial but highly",
    "contagious and common in early childhood, particularly in warm, humid climates and where hygiene is",
-   "poor. It is uncommon in adults but does occur, particularly in older or immunocompromised patients."
+   "poor. It is uncommon in adults but does occur, particularly in older or immunocompromised patients.",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "clotrimazole (Alevazol, cream, ointment,"
  },
  {
-  "n": 195,
+  "n": 118,
   "title": null,
   "body": [
    "Staph-Infection-Pictures.com",
@@ -7051,12 +4184,12 @@ window.PHARM62 = [
    "(Mycitracin Triple Antibiotic, Neosporin, Triple Antibiotic Ointment) are used to prevent or treat minor",
    "skin infections.",
    "Mupirocin (Centany) is a common topical treatment for impetigo caused by S. aureus or Streptococcus",
-   "pyogenes. It should not be applied to the eye; patients should discontinue use if rash, itching, or"
+   "pyogenes. It should not be applied to the eye; patients should discontinue use if rash, itching, or",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "Staph-Infection-Pictures.com"
  },
  {
-  "n": 196,
+  "n": 119,
   "title": null,
   "body": [
    "irritation occurs or if they experience no improvement within 5 days.",
@@ -7091,12 +4224,12 @@ window.PHARM62 = [
    "ringworm, the infection spreads outward as the center heals, leaving a ring. Tinea infections respond",
    "well to topical antifungal agents, such as butenafine (Lotrimin Ultra, Mentax) and terbinafine (Lamisil,",
    "Lamisil AT). Because they are fungicidal (they kill the fungus), butenafine and terbinafine are more",
-   "effective than other antifungal agents that are fungistatic (they only slow or stop fungal growth)."
+   "effective than other antifungal agents that are fungistatic (they only slow or stop fungal growth).",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "irritation occurs or if they experience no improvement within 5 days."
  },
  {
-  "n": 197,
+  "n": 120,
   "title": null,
   "body": [
    "Lotrimin Ultra is available OTC and identical to Mentax, the prescription form of butenafine. However,",
@@ -7125,12 +4258,12 @@ window.PHARM62 = [
    "Dosage Forms and Administration",
    "Butenafine is applied once daily for four weeks. After the last application, it may maintain its effect for",
    "an additional four weeks, making it popular for athlete’s foot and ringworm. Ciclopirox is available as a",
-   "cream but also a topical solution (Penlac Nail Lacquer)."
+   "cream but also a topical solution (Penlac Nail Lacquer).",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "Lotrimin Ultra is available OTC and identical to Mentax, the prescription form of butenafine. However,"
  },
  {
-  "n": 198,
+  "n": 121,
   "title": null,
   "body": [
    "Ketoconazole (Extina, Ketodan Kit, Xolegel) is a 2% gel indicated for seborrheic dermatitis for persons",
@@ -7163,12 +4296,12 @@ window.PHARM62 = [
    "Ketoconazole is for external use only and should not be used on mucous membranes. Ketoconazole",
    "cream contains sulfites and should be avoided in patients with sulfite sensitivity.",
    "Drug Interactions",
-   "Antifungal agents can reduce the effectiveness of progesterone, especially vaginal dosage forms."
+   "Antifungal agents can reduce the effectiveness of progesterone, especially vaginal dosage forms.",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "Ketoconazole (Extina, Ketodan Kit, Xolegel) is a 2% gel indicated for seborrheic dermatitis for persons"
  },
  {
-  "n": 199,
+  "n": 122,
   "title": null,
   "body": [
    "Topical Antivirals",
@@ -7195,12 +4328,12 @@ window.PHARM62 = [
    "Herpes simplex virus type 1 is associated with orofacial lesions, as shown.",
    "Dosage Forms and Administration",
    "Acyclovir is available as both a topical cream and ointment and as a tablet. Docosanol is available as",
-   "a cream and must be applied five times a day to be effective."
+   "a cream and must be applied five times a day to be effective.",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "Topical Antivirals"
  },
  {
-  "n": 200,
+  "n": 123,
   "title": null,
   "body": [
    "Side Effects",
@@ -7213,12 +4346,12 @@ window.PHARM62 = [
    "syndrome.",
    "Drug Interactions",
    "Topical acyclovir and docosanol have no known significant interactions.",
-   "Last modified: Tuesday, 16 June 2026, 3:05 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:05 PM",
   ],
-  "section": "5.5 Skin Infections and Drug Treatments"
+  "section": "Side Effects"
  },
  {
-  "n": 201,
+  "n": 124,
   "title": "5.6 External Parasites and Drug Treatments",
   "body": [
    "5.6 External Parasites and Drug Treatments",
@@ -7244,12 +4377,12 @@ window.PHARM62 = [
    "mites (0.2–0.4 mm long) are white, flat, and oval. Along with spiders and ticks, mites belong to the",
    "arachnid class of animals (similar to insects but with eight legs rather than six).",
    "The female mite burrows into the epidermis and secretes substances that disintegrate the skin. It",
-   "digests the skin and sucks in the intracellular fluid but does not consume any blood because the"
+   "digests the skin and sucks in the intracellular fluid but does not consume any blood because the",
   ],
   "section": "5.6 External Parasites and Drug Treatments"
  },
  {
-  "n": 202,
+  "n": 125,
   "title": null,
   "body": [
    "capillaries are below the epidermis.",
@@ -7272,12 +4405,12 @@ window.PHARM62 = [
    "Patients rarely need repeated treatment. Persistent inflammation and itching may be due to",
    "scratching, contact dermatitis, or a secondary infection rather than the mite infestation. Additional",
    "applications could cause dermatitis.",
-   "Lice are wingless insects that live parasitically on various animals, including most mammals. The lice"
+   "Lice are wingless insects that live parasitically on various animals, including most mammals. The lice",
   ],
-  "section": "5.6 External Parasites and Drug Treatments"
+  "section": "capillaries are below the epidermis."
  },
  {
-  "n": 203,
+  "n": 126,
   "title": null,
   "body": [
    "that only live on humans exist in all climate zones, from polar to tropical, and may infest persons from",
@@ -7310,12 +4443,12 @@ window.PHARM62 = [
    "This is why the treatment must be repeated. Shining a bright light on the scalp is the best way to see",
    "nits. They appear white and look like dandruff. They cannot be shaken off but can be removed using a",
    "delousing comb.",
-   "Pubic lice, or crab lice, are 0.8–1.2 mm long and live in the pubic area. An infestation may resemble"
+   "Pubic lice, or crab lice, are 0.8–1.2 mm long and live in the pubic area. An infestation may resemble",
   ],
-  "section": "5.6 External Parasites and Drug Treatments"
+  "section": "that only live on humans exist in all climate zones, from polar to tropical, and may infest persons from"
  },
  {
-  "n": 204,
+  "n": 127,
   "title": null,
   "body": [
    "dermatitis and be very itchy; corticosteroids worsen it. Sexual contact can transmit pubic lice. To",
@@ -7349,12 +4482,12 @@ window.PHARM62 = [
    "the mouth, face, lips, or tongue; blisters; peeling skin; wheezing; or trouble swallowing or breathing.",
    "Drug Interactions",
    "The products listed for the treatment of lice do not have drug interactions.",
-   "Workplace Wisdom"
+   "Workplace Wisdom",
   ],
-  "section": "5.6 External Parasites and Drug Treatments"
+  "section": "dermatitis and be very itchy; corticosteroids worsen it. Sexual contact can transmit pubic lice. To"
  },
  {
-  "n": 205,
+  "n": 128,
   "title": null,
   "body": [
    "Table 5.8 lists common agents to treat lice. Instructions to the patient vary with the type of",
@@ -7368,12 +4501,12 @@ window.PHARM62 = [
    "For both head and pubic lice, it is important to comb the hair with a clean, fine-tooth comb",
    "for at least eight days (the life cycle of a common louse) to ensure that all nits and adult",
    "lice are removed.",
-   "Last modified: Tuesday, 16 June 2026, 3:06 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:06 PM",
   ],
-  "section": "5.6 External Parasites and Drug Treatments"
+  "section": "Table 5.8 lists common agents to treat lice. Instructions to the patient vary with the type of"
  },
  {
-  "n": 206,
+  "n": 129,
   "title": "5.7 Antiseptics and Disinfectants",
   "body": [
    "5.7 Antiseptics and Disinfectants",
@@ -7408,12 +4541,12 @@ window.PHARM62 = [
    "brands) ide",
    "isopropyl alcohol (various eye-so-PROE-pil AL-",
    "liquid disinfectant OTC",
-   "brands) koe-hawl"
+   "brands) koe-hawl",
   ],
   "section": "5.7 Antiseptics and Disinfectants"
  },
  {
-  "n": 207,
+  "n": 130,
   "title": null,
   "body": [
    "Dispensing",
@@ -7451,12 +4584,12 @@ window.PHARM62 = [
    "Agent Action",
    "inhibits growth and development of microorganisms but does not necessarily kill",
    "antiseptic",
-   "them"
+   "them",
   ],
-  "section": "5.7 Antiseptics and Disinfectants"
+  "section": "Dispensing"
  },
  {
-  "n": 208,
+  "n": 131,
   "title": null,
   "body": [
    "Agent Action",
@@ -7487,12 +4620,12 @@ window.PHARM62 = [
    "Zinc oxide (Desitin Maximum Strength Original) is a mild antiseptic and astringent used for some",
    "conjunctival (relating to the mucous membrane lining the eyelids’ inner surface) and skin diseases. It",
    "is an ingredient in some brands of calamine lotion. The oxide salt, a zinc salt, is combined with a",
-   "petroleum jelly and a waxy lanolin base for diaper rash and other minor skin irritations."
+   "petroleum jelly and a waxy lanolin base for diaper rash and other minor skin irritations.",
   ],
-  "section": "5.7 Antiseptics and Disinfectants"
+  "section": "Agent Action"
  },
  {
-  "n": 209,
+  "n": 132,
   "title": null,
   "body": [
    "Miscellaneous Products",
@@ -7511,24 +4644,24 @@ window.PHARM62 = [
    "scheduled mouth cleansings throughout the day with it have significantly decreased incidences of",
    "pneumonia. Prolonged use can cause staining of teeth and increase tartar production, so everyday",
    "use should be avoided.",
-   "Last modified: Tuesday, 16 June 2026, 3:07 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:07 PM",
   ],
-  "section": "5.7 Antiseptics and Disinfectants"
+  "section": "Miscellaneous Products"
  },
  {
-  "n": 210,
+  "n": 133,
   "title": "5.8 Complementary and Alternative Therapies",
   "body": [
    "5.8 Complementary and Alternative Therapies",
    "Clove oil is an antiseptic used on exposed dentin (dense material that composes the principal mass of",
    "a tooth). Mixed with zinc oxide or zinc acetate, it is used as a dental application in temporary fillings",
    "and cements and periodontal and intra-alveolar packs.",
-   "Last modified: Tuesday, 16 June 2026, 3:08 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:08 PM",
   ],
   "section": "5.8 Complementary and Alternative Therapies"
  },
  {
-  "n": 211,
+  "n": 134,
   "title": "6.1 Anatomy of the Musculoskeletal System",
   "body": [
    "6.1 Anatomy of the Musculoskeletal System",
@@ -7544,12 +4677,12 @@ window.PHARM62 = [
    "framework of the human body.",
    "Bones are connected by cartilage, ligaments, and other connective tissue. The place of union or",
    "junction between two or more bones of the skeleton is called a joint. The human body contains a wide",
-   "variety of joints. The anatomy of a typical joint where two bones meet is shown in Figure 6.2."
+   "variety of joints. The anatomy of a typical joint where two bones meet is shown in Figure 6.2.",
   ],
   "section": "6.1 Anatomy of the Musculoskeletal System"
  },
  {
-  "n": 212,
+  "n": 135,
   "title": null,
   "body": [
    "FIGURE 6.2 Anatomy of a Joint",
@@ -7569,12 +4702,12 @@ window.PHARM62 = [
    "connected to bones by tough, cordlike tissues called tendons. Muscles are typically grouped into three",
    "types: skeletal, smooth, and cardiac (see Figure 6.3).",
    "FIGURE 6.3 Types of Muscle Tissue",
-   "Muscle comes in several types, including skeletal, smooth, and cardiac"
+   "Muscle comes in several types, including skeletal, smooth, and cardiac",
   ],
-  "section": "6.1 Anatomy of the Musculoskeletal System"
+  "section": "FIGURE 6.2 Anatomy of a Joint"
  },
  {
-  "n": 213,
+  "n": 136,
   "title": null,
   "body": [
    "muscle.",
@@ -7587,12 +4720,12 @@ window.PHARM62 = [
    "occurs in the lining of various organs, including the stomach, esophagus, uterus, and bladder.",
    "Cardiac muscle is found only in the heart and also known as heart muscle. This muscle works",
    "involuntarily and pumps blood throughout the body, but its texture is striated like skeletal muscle.",
-   "Last modified: Friday, 10 July 2026, 11:12 AM"
+   "Last modified: Friday, 10 July 2026, 11:12 AM",
   ],
-  "section": "6.1 Anatomy of the Musculoskeletal System"
+  "section": "muscle."
  },
  {
-  "n": 214,
+  "n": 137,
   "title": "6.2 Physiology of the Musculoskeletal System",
   "body": [
    "6.2 Physiology of the Musculoskeletal System",
@@ -7612,12 +4745,12 @@ window.PHARM62 = [
    "the body. An osteoclast is a cell that breaks down bone and releases calcium into the bloodstream.",
    "Conversely, an osteoblast is a cell that takes this calcium from the blood and uses it to build bone",
    "tissue (see Figure 6.5). Long bones are also responsible for producing blood cells, including red and",
-   "white blood cells."
+   "white blood cells.",
   ],
   "section": "6.2 Physiology of the Musculoskeletal System"
  },
  {
-  "n": 215,
+  "n": 138,
   "title": null,
   "body": [
    "FIGURE 6.5 Microscopic View of Bone",
@@ -7642,12 +4775,12 @@ window.PHARM62 = [
    "joints) and osteoporosis (a condition affecting the bones). Although less common, muscle disorders",
    "can also significantly impact patients. An understanding of common prescriptions and over-the-",
    "counter (OTC) treatments for musculoskeletal disorders is essential for pharmacy technicians.",
-   "Last modified: Tuesday, 16 June 2026, 3:19 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:19 PM",
   ],
-  "section": "6.2 Physiology of the Musculoskeletal System"
+  "section": "FIGURE 6.5 Microscopic View of Bone"
  },
  {
-  "n": 216,
+  "n": 139,
   "title": "6.3 Osteoarthritis and Drug Treatments",
   "body": [
    "6.3 Osteoarthritis and Drug Treatments",
@@ -7675,12 +4808,12 @@ window.PHARM62 = [
    "▸ View long description",
    "Drug treatment for OA is unique in that several OTC drugs are used as standards of therapy.",
    "Acetaminophen, for example, is commonly used by itself or in combination with other drugs. NSAIDs",
-   "are used in both oral and topical formulations. Duloxetine, which is typically used for depression,"
+   "are used in both oral and topical formulations. Duloxetine, which is typically used for depression,",
   ],
   "section": "6.3 Osteoarthritis and Drug Treatments"
  },
  {
-  "n": 217,
+  "n": 140,
   "title": null,
   "body": [
    "anxiety, and pain, may also be prescribed. See Table 6.1 for a list of agents used to treat osteoarthritis.",
@@ -7718,12 +4851,12 @@ window.PHARM62 = [
    "Motrin) fen chewable tablet, every 6–8 hr",
    "cream, injection, Rx: 400–800",
    "oral drops, oral mg every 6–8 hr",
-   "suspension, tablet"
+   "suspension, tablet",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "anxiety, and pain, may also be prescribed. See Table 6.1 for a list of agents used to treat osteoarthritis."
  },
  {
-  "n": 218,
+  "n": 141,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -7767,12 +4900,12 @@ window.PHARM62 = [
    "misoprostol mye-soe-PROST- mg and",
    "(Arthrotec) awl misoprostol 200",
    "mcg 3 times a",
-   "day"
+   "day",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 219,
+  "n": 142,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -7810,12 +4943,12 @@ window.PHARM62 = [
    "• have a clotting disorder,",
    "• are at risk for Reye’s syndrome,",
    "• are intolerant to aspirin (a 6% chance of cross-reactivity), or",
-   "• have postsurgical pain."
+   "• have postsurgical pain.",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 220,
+  "n": 143,
   "title": null,
   "body": [
    "Acetaminophen is available generically and by the brand name Tylenol",
@@ -7843,12 +4976,12 @@ window.PHARM62 = [
    "the prescriber must be notified.",
    "Work Wise",
    "Acetaminophen is often abbreviated as APAP (pronounced eh-pap). This is an abbreviation of its",
-   "chemical name, acetyl-para-aminophenol."
+   "chemical name, acetyl-para-aminophenol.",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Acetaminophen is available generically and by the brand name Tylenol"
  },
  {
-  "n": 221,
+  "n": 144,
   "title": null,
   "body": [
    "Contraindications",
@@ -7883,12 +5016,12 @@ window.PHARM62 = [
    "NSAIDs work primarily by inhibiting cyclooxygenase (COX) enzymes, reducing PG synthesis in tissues,",
    "thereby decreasing inflammation and the sensation of pain. Unlike opioids, NSAIDs act mainly at the",
    "site of inflammation rather than centrally, although they do lower body temperature through central",
-   "mechanisms. It is unlikely that all NSAIDs act solely on PGs or through a single mechanism."
+   "mechanisms. It is unlikely that all NSAIDs act solely on PGs or through a single mechanism.",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 222,
+  "n": 145,
   "title": null,
   "body": [
    "Various NSAIDs are available, most of which work similarly. Common NSAIDs include diclofenac",
@@ -7919,12 +5052,12 @@ window.PHARM62 = [
    "short-term use only. Ketorolac (Toradol) is indicated for short-term use (less than five days) in",
    "moderate to severe pain. It acts peripherally to inhibit PG synthesis. It is useful in patients who cannot",
    "tolerate narcotics. When injected, a dose of 30 mg provides pain relief comparable to 12 mg of",
-   "morphine."
+   "morphine.",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Various NSAIDs are available, most of which work similarly. Common NSAIDs include diclofenac"
  },
  {
-  "n": 223,
+  "n": 146,
   "title": null,
   "body": [
    "Safety Alert",
@@ -7966,12 +5099,12 @@ window.PHARM62 = [
    "secretion, and reducing gastric acid production. When NSAIDs block PG synthesis, these protective",
    "effects are lost, increasing the risk of gastritis, ulcers, and GI bleeding. Approximately 20% of chronic",
    "NSAID users develop gastric side effects. Patients should be instructed to report symptoms such as",
-   "persistent abdominal pain or black, tarry stools immediately, as these may indicate a GI bleed. NSAIDs"
+   "persistent abdominal pain or black, tarry stools immediately, as these may indicate a GI bleed. NSAIDs",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Safety Alert"
  },
  {
-  "n": 224,
+  "n": 147,
   "title": null,
   "body": [
    "should always be taken with food, used at the lowest effective dose for the shortest duration possible,",
@@ -8008,12 +5141,12 @@ window.PHARM62 = [
    "miscarriage, premature birth, or congenital malformations.",
    "Cautions and Considerations",
    "The following cautions and considerations apply to all the drugs listed in Table 6.1 unless otherwise",
-   "stated."
+   "stated.",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "should always be taken with food, used at the lowest effective dose for the shortest duration possible,"
  },
  {
-  "n": 225,
+  "n": 148,
   "title": null,
   "body": [
    "Safety Alert",
@@ -8049,12 +5182,12 @@ window.PHARM62 = [
    "cyclooxygenase-2 (COX-2), enzymes that promote the production of PGs and cause pain and",
    "inflammation. COX-1 also produces PGs that protect the stomach lining.",
    "Celecoxib works by selectively inhibiting COX-2. This means it decreases pain and inflammation",
-   "without the unwanted effect of reducing GI protection. In other words, celecoxib has anti-inflammatory"
+   "without the unwanted effect of reducing GI protection. In other words, celecoxib has anti-inflammatory",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "Safety Alert"
  },
  {
-  "n": 226,
+  "n": 149,
   "title": null,
   "body": [
    "and pain-relieving properties without dramatically increasing the risk of GI side effects.",
@@ -8087,12 +5220,12 @@ window.PHARM62 = [
    "Celecoxib must be dispensed with an FDA Medication Guide.",
    "Nephrotoxic agents (agents toxic to the kidneys, such as other NSAIDs and angiotensin-converting",
    "enzyme [ACE] inhibitors) increase the nephrotoxic effects. Anticoagulants may increase bleeding risk.",
-   "Last modified: Tuesday, 16 June 2026, 3:20 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:20 PM",
   ],
-  "section": "6.3 Osteoarthritis and Drug Treatments"
+  "section": "and pain-relieving properties without dramatically increasing the risk of GI side effects."
  },
  {
-  "n": 228,
+  "n": 150,
   "title": "6.4 Rheumatoid Arthritis and Drug Treatments",
   "body": [
    "6.4 Rheumatoid Arthritis and Drug Treatments",
@@ -8119,12 +5252,12 @@ window.PHARM62 = [
    "prevent long-term disability. Although medications cannot cure RA, they can reduce pain, improve",
    "mobility, and slow joint damage.",
    "Treatment involves immunomodulatory drugs that suppress the overactive immune response, which",
-   "increases susceptibility to infections and, in some cases, malignancy—two major risks of therapy. RA"
+   "increases susceptibility to infections and, in some cases, malignancy—two major risks of therapy. RA",
   ],
   "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
  },
  {
-  "n": 229,
+  "n": 151,
   "title": null,
   "body": [
    "medications fall into two main categories:",
@@ -8164,12 +5297,12 @@ window.PHARM62 = [
    "sulfasalazine sul-fa-SAL-a- tablet 500 mg twice a Rx",
    "(Azulfidine, Azulfidine zeen day, then increase",
    "EN-tabs) to 1 g twice a day",
-   "Biologic DMARDs"
+   "Biologic DMARDs",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "medications fall into two main categories:"
  },
  {
-  "n": 230,
+  "n": 152,
   "title": null,
   "body": [
    "Dosage Common Dispensing",
@@ -8208,12 +5341,12 @@ window.PHARM62 = [
    "combinations of multiple DMARDs are prescribed. DMARDs work best when started within the first",
    "three months after RA diagnosis. Remission can sometimes be achieved. At a minimum, early therapy",
    "slows the joint destruction that creates disability.",
-   "Put Down Roots"
+   "Put Down Roots",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Dosage Common Dispensing"
  },
  {
-  "n": 231,
+  "n": 153,
   "title": null,
   "body": [
    "It may be helpful to remember that some of the generic names of the biologic DMARDs end",
@@ -8251,12 +5384,12 @@ window.PHARM62 = [
    "ability. Evidence suggests that it exhibits an additive effect when combined with methotrexate.",
    "Baricitinib (Olumiant), tofacitinib (Xeljanz), and upadacitinib (Rinvoq) are DMARDs that inhibit an",
    "enzyme called JAK. These JAK inhibitors may be used for RA and other autoimmune conditions, such",
-   "as ankylosing spondylitis, psoriatic arthritis, Crohn’s disease, and UC."
+   "as ankylosing spondylitis, psoriatic arthritis, Crohn’s disease, and UC.",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "It may be helpful to remember that some of the generic names of the biologic DMARDs end"
  },
  {
-  "n": 232,
+  "n": 154,
   "title": null,
   "body": [
    "Put Down Roots",
@@ -8286,12 +5419,12 @@ window.PHARM62 = [
    "Rituximab is administered by IV infusion at weeks 0 and 2, with repeat dosing every 24 weeks after.",
    "Baricitinib, tofacitinib, and upadacitinib are oral medications and typically dosed daily.",
    "Side Effects",
-   "See Table 6.3."
+   "See Table 6.3.",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Put Down Roots"
  },
  {
-  "n": 233,
+  "n": 155,
   "title": null,
   "body": [
    "Contraindications",
@@ -8325,12 +5458,12 @@ window.PHARM62 = [
    "loss, liver problems, peripheral",
    "neuropathy (nerve pain), hair loss,",
    "high blood pressure, anemia, blood",
-   "disorders, lung disease"
+   "disorders, lung disease",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 234,
+  "n": 156,
   "title": null,
   "body": [
    "Generic (Brand) Side Effects Contraindications",
@@ -8375,12 +5508,12 @@ window.PHARM62 = [
    "rituximab (Rituxan, infusion reactions (fever, chills, active serious infections",
    "Truxima, Ruxience) hypotension, bronchospasm) that can",
    "be severe during the first dose;",
-   "increased risk of infection"
+   "increased risk of infection",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Generic (Brand) Side Effects Contraindications"
  },
  {
-  "n": 235,
+  "n": 157,
   "title": null,
   "body": [
    "Generic (Brand) Side Effects Contraindications",
@@ -8423,12 +5556,12 @@ window.PHARM62 = [
    "an experienced prescriber should hydroxychloroquine.",
    "be prescribing Hydroxychloroquine may enhance",
    "the toxicities of lumefantrine and",
-   "mefloquine."
+   "mefloquine.",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Generic (Brand) Side Effects Contraindications"
  },
  {
-  "n": 236,
+  "n": 158,
   "title": null,
   "body": [
    "Generic (Brand) Cautions and Considerations Drug Interactions",
@@ -8479,12 +5612,12 @@ window.PHARM62 = [
    "Enteric-coated tablets may not be",
    "fully absorbed; if tablets pass in",
    "stool, discontinue this",
-   "formulation"
+   "formulation",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Generic (Brand) Cautions and Considerations Drug Interactions"
  },
  {
-  "n": 237,
+  "n": 159,
   "title": null,
   "body": [
    "Generic (Brand) Cautions and Considerations Drug Interactions",
@@ -8528,12 +5661,12 @@ window.PHARM62 = [
    "by",
    "pimecrolimus and tocilizumab",
    "Live vaccines may cause infection;",
-   "avoid concurrent use."
+   "avoid concurrent use.",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Generic (Brand) Cautions and Considerations Drug Interactions"
  },
  {
-  "n": 238,
+  "n": 160,
   "title": null,
   "body": [
    "Generic (Brand) Cautions and Considerations Drug Interactions",
@@ -8576,12 +5709,12 @@ window.PHARM62 = [
    "rate of all-cause mortality; higher Live vaccines may cause infection;",
    "risk of cardiovascular events avoid concurrent use",
    "(such as heart attack and stroke)",
-   "Last modified: Tuesday, 16 June 2026, 3:25 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:25 PM",
   ],
-  "section": "6.4 Rheumatoid Arthritis and Drug Treatments"
+  "section": "Generic (Brand) Cautions and Considerations Drug Interactions"
  },
  {
-  "n": 239,
+  "n": 161,
   "title": "6.5 Gouty Arthritis and Drug Treatments",
   "body": [
    "6.5 Gouty Arthritis and Drug Treatments",
@@ -8608,12 +5741,12 @@ window.PHARM62 = [
    "big toe.",
    "Yok_onepiece/Shutterstock.com",
    "Treatment for gout can be used for an acute attack or for prevention purposes. A gout attack is a",
-   "severe and debilitating pain episode, with the worst pain occurring in the first 24 hours. Most attacks"
+   "severe and debilitating pain episode, with the worst pain occurring in the first 24 hours. Most attacks",
   ],
   "section": "6.5 Gouty Arthritis and Drug Treatments"
  },
  {
-  "n": 240,
+  "n": 162,
   "title": null,
   "body": [
    "usually resolve in 3–10 days with proper medication. Potent and fast-acting NSAIDs (such as",
@@ -8652,12 +5785,12 @@ window.PHARM62 = [
    "attack. Long-term therapy is used to prevent attacks.",
    "Side Effects",
    "Side effects include diarrhea, nausea, and vomiting. Neutropenia (abnormally low neutrophils, a type",
-   "of WBC) may also occur and be worsened by other drugs (such as HMG-CoA reductase inhibitors"
+   "of WBC) may also occur and be worsened by other drugs (such as HMG-CoA reductase inhibitors",
   ],
-  "section": "6.5 Gouty Arthritis and Drug Treatments"
+  "section": "usually resolve in 3–10 days with proper medication. Potent and fast-acting NSAIDs (such as"
  },
  {
-  "n": 241,
+  "n": 163,
   "title": null,
   "body": [
    "[statins]).",
@@ -8686,12 +5819,12 @@ window.PHARM62 = [
    "It should be taken after meals. Patients should be instructed to drink plenty of fluid.",
    "Side Effects",
    "Side effects include skin rash, nausea, and diarrhea.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "6.5 Gouty Arthritis and Drug Treatments"
+  "section": "[statins])."
  },
  {
-  "n": 242,
+  "n": 164,
   "title": null,
   "body": [
    "Allopurinol does not have any reported contraindications.",
@@ -8720,12 +5853,12 @@ window.PHARM62 = [
    "cardiovascular disease. It should be dispensed with an FDA Medication Guide.",
    "Practice Tip",
    "Febuxostat, a medication used in patients with gout, must be dispensed with an FDA Medication",
-   "Guide."
+   "Guide.",
   ],
-  "section": "6.5 Gouty Arthritis and Drug Treatments"
+  "section": "Allopurinol does not have any reported contraindications."
  },
  {
-  "n": 243,
+  "n": 165,
   "title": null,
   "body": [
    "It has been associated with severe hypersensitivity reactions and should be discontinued if signs of",
@@ -8753,12 +5886,12 @@ window.PHARM62 = [
    "Drug Interactions",
    "Probenecid may increase the concentrations of doripenem, ketorolac, meropenem, methotrexate, and",
    "penicillins. Salicylates (such as aspirin) may also interact with probenecid.",
-   "Last modified: Thursday, 18 June 2026, 1:39 PM"
+   "Last modified: Thursday, 18 June 2026, 1:39 PM",
   ],
-  "section": "6.5 Gouty Arthritis and Drug Treatments"
+  "section": "It has been associated with severe hypersensitivity reactions and should be discontinued if signs of"
  },
  {
-  "n": 244,
+  "n": 166,
   "title": "6.6 Osteoporosis and Drug Treatments",
   "body": [
    "6.6 Osteoporosis and Drug Treatments",
@@ -8799,12 +5932,12 @@ window.PHARM62 = [
    "score, which compares a patient’s BMD with that of a healthy young adult reference. BMD screening",
    "may occur at a provider office, hospital, or even community pharmacy. With BMD information, patients",
    "can make changes in their lives, such as performing weight-bearing exercises, eating foods high in",
-   "calcium, quitting smoking, and decreasing caffeine intake, which are all ways to increase bone"
+   "calcium, quitting smoking, and decreasing caffeine intake, which are all ways to increase bone",
   ],
   "section": "6.6 Osteoporosis and Drug Treatments"
  },
  {
-  "n": 245,
+  "n": 167,
   "title": null,
   "body": [
    "density. If a diagnosis of osteoporosis is made by a healthcare practitioner, drug therapy may be",
@@ -8844,12 +5977,12 @@ window.PHARM62 = [
    "(Tymlos) tide",
    "teriparatide ter-i-PAR-a-tide injection 20 mcg a day Rx",
    "(Forteo)",
-   "RANKL Inhibitor"
+   "RANKL Inhibitor",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "density. If a diagnosis of osteoporosis is made by a healthcare practitioner, drug therapy may be"
  },
  {
-  "n": 246,
+  "n": 168,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -8886,12 +6019,12 @@ window.PHARM62 = [
    "tract, so they must be taken with a full glass of water to ensure that they do not become lodged in the",
    "esophagus. Patients must remain upright for at least 30 minutes afterward to prevent reflux. In most",
    "cases, bisphosphonate infusions are administered in a physician’s office or clinic.",
-   "Side Effects"
+   "Side Effects",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 247,
+  "n": 169,
   "title": null,
   "body": [
    "Side effects can include headache, nausea, vomiting, diarrhea, constipation, abdominal pain,",
@@ -8926,12 +6059,12 @@ window.PHARM62 = [
    "Antacids, calcium, iron, magnesium, and multivitamins may decrease the concentration of oral",
    "bisphosphonates. Antacids should be taken two hours before or one hour after bisphosphonates.",
    "PPIs may decrease the effectiveness of bisphosphonates.",
-   "Selective Estrogen Receptor Modulators"
+   "Selective Estrogen Receptor Modulators",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Side effects can include headache, nausea, vomiting, diarrhea, constipation, abdominal pain,"
  },
  {
-  "n": 248,
+  "n": 170,
   "title": null,
   "body": [
    "Selective estrogen receptor modulators (SERMs) bind to estrogen receptors and act like estrogen in",
@@ -8962,12 +6095,12 @@ window.PHARM62 = [
    "It should not be taken if prolonged immobility is anticipated, due to the increased risk of blood clots or",
    "stroke. If patients using SERMs experience pain, swelling, or bruising in one leg or difficulty breathing,",
    "they should seek medical care immediately.",
-   "Drug Interactions"
+   "Drug Interactions",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Selective estrogen receptor modulators (SERMs) bind to estrogen receptors and act like estrogen in"
  },
  {
-  "n": 249,
+  "n": 171,
   "title": null,
   "body": [
    "Cholestyramine may decrease absorption of raloxifene, and concurrent use should be avoided.",
@@ -9003,12 +6136,12 @@ window.PHARM62 = [
    "Romosozumab is available as an injection (SubQ) only. It comes in single-use prefilled syringes. The",
    "full dose requires two syringes and should be administered by a healthcare professional in the",
    "abdomen, thigh, or upper arm. It should be limited to 12 monthly doses. Patients should supplement",
-   "with calcium and vitamin D."
+   "with calcium and vitamin D.",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Cholestyramine may decrease absorption of raloxifene, and concurrent use should be avoided."
  },
  {
-  "n": 250,
+  "n": 172,
   "title": null,
   "body": [
    "Side Effects",
@@ -9042,12 +6175,12 @@ window.PHARM62 = [
    "preceding year. If a patient experiences a heart attack or stroke while on therapy, it should be",
    "discontinued. Hypocalcemia may occur. Hypocalcemia should be corrected in advance. Patients",
    "should supplement with calcium and vitamin D, and calcium levels should be monitored.",
-   "Osteonecrosis of the jaw and bone fractures may occur. Hypersensitivity reactions have occurred."
+   "Osteonecrosis of the jaw and bone fractures may occur. Hypersensitivity reactions have occurred.",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Side Effects"
  },
  {
-  "n": 251,
+  "n": 173,
   "title": null,
   "body": [
    "Patients may experience angioedema, itching, and rash. Use should be discontinued in patients with",
@@ -9056,12 +6189,12 @@ window.PHARM62 = [
    "Abaloparatide and teriparatide may increase the risk of digoxin toxicity. Denosumab may enhance the",
    "adverse effects of immunosuppressants. Calcitonin and romosozumab have no known major drug",
    "interactions.",
-   "Last modified: Tuesday, 16 June 2026, 3:27 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:27 PM",
   ],
-  "section": "6.6 Osteoporosis and Drug Treatments"
+  "section": "Patients may experience angioedema, itching, and rash. Use should be discontinued in patients with"
  },
  {
-  "n": 252,
+  "n": 174,
   "title": "6.7 Muscle Spasms and Drug Treatments",
   "body": [
    "6.7 Muscle Spasms and Drug Treatments",
@@ -9099,12 +6232,12 @@ window.PHARM62 = [
    "TABLE 6.7 Common Muscle Relaxants",
    "Common Dispensing",
    "Generic (Brand) Pronunciation Dosage Form",
-   "Dosage Status"
+   "Dosage Status",
   ],
   "section": "6.7 Muscle Spasms and Drug Treatments"
  },
  {
-  "n": 253,
+  "n": 175,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -9146,12 +6279,12 @@ window.PHARM62 = [
    "times a day",
    "orphenadrine or-FEN-a-dreen injection, tablet 100 mg 2 Rx",
    "times a day",
-   "tizanidine (Zanaflex) tye-ZAN-i-deen capsule, tablet varies Rx"
+   "tizanidine (Zanaflex) tye-ZAN-i-deen capsule, tablet varies Rx",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 254,
+  "n": 176,
   "title": null,
   "body": [
    "FIGURE 6.7 Muscle Control and Relaxation",
@@ -9182,12 +6315,12 @@ window.PHARM62 = [
    "Side Effects",
    "Muscle relaxants cause drowsiness and dizziness. Side effects unique to specific muscle relaxants",
    "are listed in Table 6.8.",
-   "Safety Alert"
+   "Safety Alert",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "FIGURE 6.7 Muscle Control and Relaxation"
  },
  {
-  "n": 255,
+  "n": 177,
   "title": null,
   "body": [
    "The Institute for Safe Medication Practices includes baclofen on its list of drugs that have a",
@@ -9228,12 +6361,12 @@ window.PHARM62 = [
    "juice, applesauce, or pudding.",
    "Long-term therapy should be",
    "tapered gradually before",
-   "discontinuation."
+   "discontinuation.",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "The Institute for Safe Medication Practices includes baclofen on its list of drugs that have a"
  },
  {
-  "n": 256,
+  "n": 178,
   "title": null,
   "body": [
    "Generic (Brand) Dosage Considerations Side Effects",
@@ -9271,12 +6404,12 @@ window.PHARM62 = [
    "Pharm Fact",
    "Many drugs are prescribed for unlabeled uses. Baclofen, for example, is sometimes used to",
    "control hiccups.",
-   "Metaxalone is contraindicated in patients with significantly impaired hepatic or renal function or a"
+   "Metaxalone is contraindicated in patients with significantly impaired hepatic or renal function or a",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "Generic (Brand) Dosage Considerations Side Effects"
  },
  {
-  "n": 257,
+  "n": 179,
   "title": null,
   "body": [
    "history of drug-induced hemolytic anemias or other anemias.",
@@ -9313,12 +6446,12 @@ window.PHARM62 = [
    "use in older adults.",
    "Use with alcohol and other CNS",
    "depressants increases the risk of",
-   "toxicity."
+   "toxicity.",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "history of drug-induced hemolytic anemias or other anemias."
  },
  {
-  "n": 258,
+  "n": 180,
   "title": null,
   "body": [
    "Generic (Brand) Cautions and Considerations Drug Interactions",
@@ -9358,12 +6491,12 @@ window.PHARM62 = [
    "with caution in these patients.",
    "Benzodiazepines are on the AGS",
    "Beers Criteria as being potentially",
-   "inappropriate for use in older adults."
+   "inappropriate for use in older adults.",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "Generic (Brand) Cautions and Considerations Drug Interactions"
  },
  {
-  "n": 259,
+  "n": 181,
   "title": null,
   "body": [
    "Generic (Brand) Cautions and Considerations Drug Interactions",
@@ -9414,12 +6547,12 @@ window.PHARM62 = [
    "rebound hypertension and",
    "tachycardia. Doses should be",
    "tapered prior to discontinuation.",
-   "Last modified: Tuesday, 16 June 2026, 3:28 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:28 PM",
   ],
-  "section": "6.7 Muscle Spasms and Drug Treatments"
+  "section": "Generic (Brand) Cautions and Considerations Drug Interactions"
  },
  {
-  "n": 261,
+  "n": 182,
   "title": "6.8 Inflammation and Swelling and Drug Treatments",
   "body": [
    "6.8 Inflammation and Swelling and Drug Treatments",
@@ -9442,12 +6575,12 @@ window.PHARM62 = [
    "Tissue injury leads to the release of various chemical messengers and",
    "ultimately to inflammation.",
    "© Paradigm Education Solutions",
-   "▸ View long description"
+   "▸ View long description",
   ],
   "section": "6.8 Inflammation and Swelling and Drug Treatments"
  },
  {
-  "n": 262,
+  "n": 183,
   "title": null,
   "body": [
    "Salicylates",
@@ -9486,12 +6619,12 @@ window.PHARM62 = [
    "and aggregation within blood vessels.",
    "Work Wise",
    "Aspirin is sometimes abbreviated as ASA. This stands for its chemical name, acetylsalicylic",
-   "acid."
+   "acid.",
   ],
-  "section": "6.8 Inflammation and Swelling and Drug Treatments"
+  "section": "Salicylates"
  },
  {
-  "n": 263,
+  "n": 184,
   "title": null,
   "body": [
    "Choline magnesium trisalicylate (Trilisate) is approved to treat arthritis. It acts on the hypothalamus",
@@ -9526,12 +6659,12 @@ window.PHARM62 = [
    "Common Salicylates",
    "Generic",
    "Cautions and Considerations Drug Interactions",
-   "(Brand)"
+   "(Brand)",
   ],
-  "section": "6.8 Inflammation and Swelling and Drug Treatments"
+  "section": "Choline magnesium trisalicylate (Trilisate) is approved to treat arthritis. It acts on the hypothalamus"
  },
  {
-  "n": 264,
+  "n": 185,
   "title": null,
   "body": [
    "Generic",
@@ -9572,12 +6705,12 @@ window.PHARM62 = [
    "vomiting, acid-base disturbances, petechial hemorrhages, hyperthermia, delirium, convulsions, and",
    "coma.",
    "Practice Tip",
-   "Prescription salicylates must be dispensed with an FDA Medication Guide."
+   "Prescription salicylates must be dispensed with an FDA Medication Guide.",
   ],
-  "section": "6.8 Inflammation and Swelling and Drug Treatments"
+  "section": "Generic"
  },
  {
-  "n": 265,
+  "n": 186,
   "title": null,
   "body": [
    "Salicylates should be avoided after surgery or tooth extraction in patients with hemophilia (because",
@@ -9606,12 +6739,12 @@ window.PHARM62 = [
    "other viral infections. It includes a range of mental changes (mild amnesia, lethargy,",
    "disorientation, and agitation) that can culminate in coma and progressive",
    "unresponsiveness, seizures, relaxed muscles, dilated pupils, and respiratory failure.",
-   "Last modified: Tuesday, 16 June 2026, 3:30 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:30 PM",
   ],
-  "section": "6.8 Inflammation and Swelling and Drug Treatments"
+  "section": "Salicylates should be avoided after surgery or tooth extraction in patients with hemophilia (because"
  },
  {
-  "n": 266,
+  "n": 187,
   "title": "6.9 Complementary and Alternative Therapies for Disorders",
   "body": [
    "6.9 Complementary and Alternative Therapies for Disorders",
@@ -9639,12 +6772,12 @@ window.PHARM62 = [
    "1,500 mg a day (given in divided doses, 500 mg 3 times a day). Side effects are usually mild and",
    "include nausea, heartburn, diarrhea, and constipation. Taking it with food can decrease these effects.",
    "Although studies have not proven glucosamine to be harmful, it is recommended that patients with",
-   "shellfish allergies avoid it."
+   "shellfish allergies avoid it.",
   ],
   "section": "6.9 Complementary and Alternative Therapies for Disorders"
  },
  {
-  "n": 267,
+  "n": 188,
   "title": null,
   "body": [
    "Willow bark contains salicin and is used for pain.",
@@ -9652,12 +6785,12 @@ window.PHARM62 = [
    "Willow bark (Salix alba), a bark that contains salicin, has been used to treat many kinds of pain. It is a",
    "traditional analgesic therapy for OA. Several studies have confirmed this finding. Additional studies",
    "comparing willow bark to conventional medicinal agents for safety and effectiveness are warranted.",
-   "Last modified: Thursday, 18 June 2026, 1:39 PM"
+   "Last modified: Thursday, 18 June 2026, 1:39 PM",
   ],
-  "section": "6.9 Complementary and Alternative Therapies for Disorders"
+  "section": "Willow bark contains salicin and is used for pain."
  },
  {
-  "n": 268,
+  "n": 189,
   "title": "7.1 Anatomy and Physiology of the Nervous System",
   "body": [
    "7.1 Anatomy and Physiology of the Nervous System",
@@ -9679,12 +6812,12 @@ window.PHARM62 = [
    "parasympathetic nervous system, which control specific autonomic functions. As shown in Figure",
    "7.2, the sympathetic nervous system transmits information to the body from the sympathetic ganglion",
    "chain in the thoracic and lumbar regions of the spinal cord. The parasympathetic nervous system",
-   "transmits information to the body from the brain and the cervical and sacral regions of the spinal cord."
+   "transmits information to the body from the brain and the cervical and sacral regions of the spinal cord.",
   ],
   "section": "7.1 Anatomy and Physiology of the Nervous System"
  },
  {
-  "n": 269,
+  "n": 190,
   "title": null,
   "body": [
    "FIGURE 7.2 Autonomic Nervous System",
@@ -9708,12 +6841,12 @@ window.PHARM62 = [
    "until it ends at the axon terminal. Schwann cells help the nerve signal travel along axons smoothly and",
    "efficiently.",
    "The neuron’s axon terminal bulbs contain neurotransmitters that can then be released onto",
-   "subsequent cells, as shown in Figure 7.3, to stimulate or inhibit the activity of that cell or target tissue."
+   "subsequent cells, as shown in Figure 7.3, to stimulate or inhibit the activity of that cell or target tissue.",
   ],
-  "section": "7.1 Anatomy and Physiology of the Nervous System"
+  "section": "FIGURE 7.2 Autonomic Nervous System"
  },
  {
-  "n": 270,
+  "n": 191,
   "title": null,
   "body": [
    "FIGURE 7.3 Release of Neurotransmitters from a Neuron",
@@ -9744,12 +6877,12 @@ window.PHARM62 = [
    "remember), motivation, behavior, and mood",
    "epinephrine",
    "CNS affects thalamus, hypothalamus, and spinal cord",
-   "(adrenaline)"
+   "(adrenaline)",
   ],
-  "section": "7.1 Anatomy and Physiology of the Nervous System"
+  "section": "FIGURE 7.3 Release of Neurotransmitters from a Neuron"
  },
  {
-  "n": 271,
+  "n": 192,
   "title": null,
   "body": [
    "Anatomical",
@@ -9790,12 +6923,12 @@ window.PHARM62 = [
    "vessels (vasodilation)",
    "In general, the most important action of adrenergic receptors are bronchodilation and heart",
    "stimulation. However, alpha and beta-2 receptors have opposite effects on blood vessels. The overall",
-   "action of an adrenergic neurotransmitter depends on its concentration. Beta-2 receptors widen blood"
+   "action of an adrenergic neurotransmitter depends on its concentration. Beta-2 receptors widen blood",
   ],
-  "section": "7.1 Anatomy and Physiology of the Nervous System"
+  "section": "Anatomical"
  },
  {
-  "n": 272,
+  "n": 193,
   "title": null,
   "body": [
    "vessels in response to moderate neurotransmitter levels; higher levels stimulate the alpha receptors to",
@@ -9823,12 +6956,12 @@ window.PHARM62 = [
    "multiple sclerosis (MS), Alzheimer’s disease, restless legs syndrome (RLS), fibromyalgia, and",
    "Huntington’s disease. For some of these, medical researchers are still searching for definitive",
    "treatments.",
-   "Last modified: Tuesday, 16 June 2026, 3:44 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:44 PM",
   ],
-  "section": "7.1 Anatomy and Physiology of the Nervous System"
+  "section": "vessels in response to moderate neurotransmitter levels; higher levels stimulate the alpha receptors to"
  },
  {
-  "n": 273,
+  "n": 194,
   "title": "7.2 Seizure Disorders and Drug Treatments",
   "body": [
    "7.2 Seizure Disorders and Drug Treatments",
@@ -9859,12 +6992,12 @@ window.PHARM62 = [
    "• Substance related (alcohol withdrawal, extreme intoxication, drug use)",
    "• Chronic neurological conditions (epilepsy, head injury, brain tumor)",
    "The two major types of seizures are focal and generalized (see Figure 7.4). Each type is further",
-   "subdivided according to its manifestations."
+   "subdivided according to its manifestations.",
   ],
   "section": "7.2 Seizure Disorders and Drug Treatments"
  },
  {
-  "n": 274,
+  "n": 195,
   "title": null,
   "body": [
    "FIGURE 7.4 Focal and Generalized Seizure Activity",
@@ -9900,12 +7033,12 @@ window.PHARM62 = [
    "withdrawal from the anticonvulsive medication.",
    "• An absence seizure (formerly called a petit mal seizure) begins with interruption of the patient’s",
    "activities by some or all of the following signs: blank stare, rotating eyes, momentary break in",
-   "consciousness, uncontrolled facial movements, chewing, rapid eye blinking, and twitching or"
+   "consciousness, uncontrolled facial movements, chewing, rapid eye blinking, and twitching or",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "FIGURE 7.4 Focal and Generalized Seizure Activity"
  },
  {
-  "n": 275,
+  "n": 196,
   "title": null,
   "body": [
    "jerking of an arm or a leg. However, this includes no generalized convulsions. Absence seizures",
@@ -9951,12 +7084,12 @@ window.PHARM62 = [
    "seizure type. In the past, most patients with epilepsy were treated with phenytoin, phenobarbital, or",
    "both. Clinicians now recognize that different seizure types respond better to specific antiepileptic",
    "agents. A drug that controls one seizure type may exacerbate another. The newer drugs are seizure",
-   "specific; that is, their pharmacologic action is directed toward controlling a certain type of seizure"
+   "specific; that is, their pharmacologic action is directed toward controlling a certain type of seizure",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "jerking of an arm or a leg. However, this includes no generalized convulsions. Absence seizures"
  },
  {
-  "n": 276,
+  "n": 197,
   "title": null,
   "body": [
    "activity.",
@@ -9996,12 +7129,12 @@ window.PHARM62 = [
    "Vimpat IV) solution, tablet",
    "oxcarbazepine ox-kar-BAZ-e- oral suspension,",
    "Rx",
-   "(Oxtellar XR, Trileptal) peen tablet"
+   "(Oxtellar XR, Trileptal) peen tablet",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "activity."
  },
  {
-  "n": 277,
+  "n": 198,
   "title": null,
   "body": [
    "Controlled",
@@ -10035,12 +7168,12 @@ window.PHARM62 = [
    "capsule, oral",
    "pregabalin (Lyrica) pree-GAB-a-lin Rx C-V",
    "solution, tablet",
-   "primidone (Mysoline) PRYE-mih-done tablet Rx"
+   "primidone (Mysoline) PRYE-mih-done tablet Rx",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Controlled"
  },
  {
-  "n": 278,
+  "n": 199,
   "title": null,
   "body": [
    "Controlled",
@@ -10074,12 +7207,12 @@ window.PHARM62 = [
    "XR, Keppra, Keppra XR, Rx",
    "tam solution, tablet",
    "Roweepra, Spritam)",
-   "Benzodiazepines"
+   "Benzodiazepines",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Controlled"
  },
  {
-  "n": 279,
+  "n": 200,
   "title": null,
   "body": [
    "Controlled",
@@ -10114,12 +7247,12 @@ window.PHARM62 = [
    "Safety Alert",
    "Medication Guides must be given to patients upon dispensing anticonvulsants. Technicians",
    "should remember to include these materials when patients pick up their medications from the",
-   "pharmacy."
+   "pharmacy.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Controlled"
  },
  {
-  "n": 280,
+  "n": 201,
   "title": null,
   "body": [
    "Sodium Channel Blockers",
@@ -10173,12 +7306,12 @@ window.PHARM62 = [
    "stomach pain pimavanserin, pretomanib,",
    "ranolazine, sonidegib,",
    "velpatasvir, venetoclax,",
-   "zanubrutinib"
+   "zanubrutinib",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Sodium Channel Blockers"
  },
  {
-  "n": 281,
+  "n": 202,
   "title": null,
   "body": [
    "Common",
@@ -10229,12 +7362,12 @@ window.PHARM62 = [
    "neuralgia)",
    "slowed movements, Oxcarbazepine may increase",
    "muscle weakness, levels of phenobarbital and",
-   "sweating phenytoin."
+   "sweating phenytoin.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Common"
  },
  {
-  "n": 282,
+  "n": 203,
   "title": null,
   "body": [
    "Common",
@@ -10285,12 +7418,12 @@ window.PHARM62 = [
    "drug.",
    "Dosage Forms and Administration",
    "Carbamazepine comes as an oral capsule (that should not be chewed), an oral suspension, and",
-   "tablets, only some of which can be chewed. Eslicarbazepine is a tablet taken by mouth, and it can be"
+   "tablets, only some of which can be chewed. Eslicarbazepine is a tablet taken by mouth, and it can be",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Common"
  },
  {
-  "n": 283,
+  "n": 204,
   "title": null,
   "body": [
    "swallowed whole or crushed. Oxcarbazepine comes as a tablet and a suspension usually taken every",
@@ -10326,12 +7459,12 @@ window.PHARM62 = [
    "Dosage Forms and Administration",
    "Lacosamide comes as a tablet, injection, and oral solution. Rufinamide is only available in tablet form",
    "and should be taken with food.",
-   "Side Effects"
+   "Side Effects",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "swallowed whole or crushed. Oxcarbazepine comes as a tablet and a suspension usually taken every"
  },
  {
-  "n": 284,
+  "n": 205,
   "title": null,
   "body": [
    "Common side effects include dizziness, nausea, headache, and tiredness. See Table 7.3 for a more",
@@ -10356,12 +7489,12 @@ window.PHARM62 = [
    "© Paradigm Education Solutions",
    "Phenytoin (Dilantin, Phenytek) and Fosphenytoin (Cerebyx) are used to manage generalized tonic-",
    "clonic seizures, focal seizures, and status epilepticus and prevent seizures after head trauma or",
-   "neurosurgery."
+   "neurosurgery.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Common side effects include dizziness, nausea, headache, and tiredness. See Table 7.3 for a more"
  },
  {
-  "n": 285,
+  "n": 206,
   "title": null,
   "body": [
    "Safety Alert",
@@ -10386,12 +7519,12 @@ window.PHARM62 = [
    "appears, it should be discontinued immediately. Table 7.4 lists phenytoin’s side effects related and",
    "unrelated to dose. Fosphenytoin does have an unusual side effect of brief, intense itching, usually in",
    "the groin, which might be a reaction to the phosphate in the injection, but this is not an allergic",
-   "response."
+   "response.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Safety Alert"
  },
  {
-  "n": 286,
+  "n": 207,
   "title": null,
   "body": [
    "TABLE 7.4 Phenytoin’s and Fosphenytoin’s Side Effects",
@@ -10427,12 +7560,12 @@ window.PHARM62 = [
    "Fosphenytoin is dosed differently from other drugs. Instead of being based on weight (such as",
    "milligrams), it is dosed as milligrams of PE: 1 mg of phenytoin = 1 mg phenytoin equivalent = 1.5",
    "mg fosphenytoin. Pharmacy technicians should be aware that milligrams of fosphenytoin are",
-   "not the same as milligrams of PE."
+   "not the same as milligrams of PE.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "TABLE 7.4 Phenytoin’s and Fosphenytoin’s Side Effects"
  },
  {
-  "n": 287,
+  "n": 208,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -10468,12 +7601,12 @@ window.PHARM62 = [
    "tablets or capsules. Only some of the products can be chewed. Some capsules can be opened and the",
    "contents sprinkled on food. Patients should be told to take the dose with food and not discontinue it",
    "abruptly. See Table 7.3 for additional dosage information for calcium channel blockers.",
-   "Safety Alert"
+   "Safety Alert",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Drug Interactions"
  },
  {
-  "n": 288,
+  "n": 209,
   "title": null,
   "body": [
    "Depakene and Depakote are easily confused.",
@@ -10502,12 +7635,12 @@ window.PHARM62 = [
    "bloodstream; significant psychiatric effects, including suicidal ideation; and serious allergic reactions.",
    "Patients will be monitored closely for any of these effects.",
    "Drug Interactions",
-   "Selected drug interactions are listed in Table 7.5."
+   "Selected drug interactions are listed in Table 7.5.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Depakene and Depakote are easily confused."
  },
  {
-  "n": 289,
+  "n": 210,
   "title": null,
   "body": [
    "TABLE 7.5 Common Uses, Side Effects, and Drug Interactions for",
@@ -10556,12 +7689,12 @@ window.PHARM62 = [
    "seizures. It was designed to mimic the neurotransmitter GABA, but studies have shown that it must",
    "have another mechanism of action. Gabapentin is also commonly used in patients with diabetic",
    "neuropathy.",
-   "Pregabalin (Lyrica) is structurally similar to gabapentin. It reduces the release of excitatory"
+   "Pregabalin (Lyrica) is structurally similar to gabapentin. It reduces the release of excitatory",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "TABLE 7.5 Common Uses, Side Effects, and Drug Interactions for"
  },
  {
-  "n": 290,
+  "n": 211,
   "title": null,
   "body": [
    "neurotransmitters, such as glutamate, and is thought to bind to calcium channels to modulate calcium",
@@ -10594,12 +7727,12 @@ window.PHARM62 = [
    "Drug Interactions",
    "When filling a prescription for phenobarbital, the pharmacy technician should always check the",
    "patient’s profile in the computer for other drugs because it has several interactions. Other selected",
-   "drug interactions are listed in Table 7.6."
+   "drug interactions are listed in Table 7.6.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "neurotransmitters, such as glutamate, and is thought to bind to calcium channels to modulate calcium"
  },
  {
-  "n": 291,
+  "n": 212,
   "title": null,
   "body": [
    "TABLE 7.6 Common Uses, Side Effects, and Drug Interactions for",
@@ -10658,12 +7791,12 @@ window.PHARM62 = [
    "effects of estrogen-based",
    "OCs.",
    "Alcohol ingestion may",
-   "enhance CNS depression."
+   "enhance CNS depression.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "TABLE 7.6 Common Uses, Side Effects, and Drug Interactions for"
  },
  {
-  "n": 292,
+  "n": 213,
   "title": null,
   "body": [
    "Generic Selected Drug",
@@ -10703,12 +7836,12 @@ window.PHARM62 = [
    "Cautions and Considerations",
    "Serious vision problems may occur, so frequent eye examinations are necessary. Patients receive",
    "baseline vision testing and follow-up visits every three months. These visits continue for up to six",
-   "months after the patient has stopped taking the drug."
+   "months after the patient has stopped taking the drug.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Generic Selected Drug"
  },
  {
-  "n": 293,
+  "n": 214,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -10740,12 +7873,12 @@ window.PHARM62 = [
    "and those with metabolic acidosis who are also taking metformin. Lamotrigine, perampanel, and IR",
    "topiramate have no contraindications other than known hypersensitivity.",
    "Cautions and Considerations",
-   "Suicidal ideation may increase. Patients should be monitored in the first few weeks of therapy for this"
+   "Suicidal ideation may increase. Patients should be monitored in the first few weeks of therapy for this",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Drug Interactions"
  },
  {
-  "n": 294,
+  "n": 215,
   "title": null,
   "body": [
    "effect. Felbamate has boxed warnings for aplastic anemia and liver failure. Lamotrigine has a boxed",
@@ -10792,12 +7925,12 @@ window.PHARM62 = [
    "use: bipolar nausea, vomiting, concentrations.",
    "Lamictal XR)",
    "disorder) blurred or double vision",
-   "Valproic acid increases levels."
+   "Valproic acid increases levels.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "effect. Felbamate has boxed warnings for aplastic anemia and liver failure. Lamotrigine has a boxed"
  },
  {
-  "n": 295,
+  "n": 216,
   "title": null,
   "body": [
    "Generic",
@@ -10845,12 +7978,12 @@ window.PHARM62 = [
    "crushed) and must be monitored with blood testing. See Table 7.2 for additional dosage information",
    "for synaptic vesicle protein binders.",
    "Side Effects",
-   "Both cause drowsiness. See Table 7.8 for additional details."
+   "Both cause drowsiness. See Table 7.8 for additional details.",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Generic"
  },
  {
-  "n": 296,
+  "n": 217,
   "title": null,
   "body": [
    "Contraindications",
@@ -10888,12 +8021,12 @@ window.PHARM62 = [
    "Cannabinoids",
    "Cannabidiol (Epidiolex) is an antiseizure medication derived from the hemp (cannabis) plant. The",
    "mechanism of action is unclear, but the medication interacts the cannabinoid receptors in the brain to",
-   "treat Lennox-Gastaut syndrome and Dravet syndrome (a rare but severe epilepsy syndrome in"
+   "treat Lennox-Gastaut syndrome and Dravet syndrome (a rare but severe epilepsy syndrome in",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 297,
+  "n": 218,
   "title": null,
   "body": [
    "children).",
@@ -10922,12 +8055,12 @@ window.PHARM62 = [
    "Side Effects",
    "Common side effects include sedation, confusion, slowed breathing, dependence/withdrawal and",
    "dizziness.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "children)."
  },
  {
-  "n": 298,
+  "n": 219,
   "title": null,
   "body": [
    "Contraindications include narrow-angle glaucoma, severe respiratory depression, and hypersensitivity.",
@@ -10937,12 +8070,12 @@ window.PHARM62 = [
    "misuse, and addiction.",
    "Drug Interactions",
    "Use with other CNS depressants increases sedation and respiratory depression.",
-   "Last modified: Tuesday, 16 June 2026, 3:47 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:47 PM",
   ],
-  "section": "7.2 Seizure Disorders and Drug Treatments"
+  "section": "Contraindications include narrow-angle glaucoma, severe respiratory depression, and hypersensitivity."
  },
  {
-  "n": 299,
+  "n": 220,
   "title": "7.3 Parkinson’s Disease and Drug Treatments",
   "body": [
    "7.3 Parkinson’s Disease and Drug Treatments",
@@ -10970,12 +8103,12 @@ window.PHARM62 = [
    "and 7.6), so an insufficient amount of dopamine is produced to counterbalance ACh production. This",
    "deficiency results in a predominance of cholinergic neuronal activity, which produces excessive motor",
    "nerve stimulation.",
-   "FIGURE 7.5 Cutaway View of the Brain"
+   "FIGURE 7.5 Cutaway View of the Brain",
   ],
   "section": "7.3 Parkinson’s Disease and Drug Treatments"
  },
  {
-  "n": 300,
+  "n": 221,
   "title": null,
   "body": [
    "Major features of the brain.",
@@ -11002,12 +8135,12 @@ window.PHARM62 = [
    "individualized to",
    "carbidopa (Duopa, suspension, Rx",
    "patient",
-   "Rytary, Sinemet) kar-bi-DOE-pa tablet"
+   "Rytary, Sinemet) kar-bi-DOE-pa tablet",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Major features of the brain."
  },
  {
-  "n": 301,
+  "n": 222,
   "title": null,
   "body": [
    "Dispensing",
@@ -11044,12 +8177,12 @@ window.PHARM62 = [
    "(Cogentin) peen",
    "trye-hex-ee- oral solution,",
    "trihexyphenidyl 5–15 mg per day Rx",
-   "FEN-i-dill tablet"
+   "FEN-i-dill tablet",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 302,
+  "n": 223,
   "title": null,
   "body": [
    "Dispensing",
@@ -11083,12 +8216,12 @@ window.PHARM62 = [
    "istradefylline",
    "IS-tra-DEF-i-lin tablet 20–40 mg a day Rx",
    "(Nourianz)",
-   "Levodopa / Carbidopa and Dopamine Agonists"
+   "Levodopa / Carbidopa and Dopamine Agonists",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Dispensing"
  },
  {
-  "n": 303,
+  "n": 224,
   "title": null,
   "body": [
    "Dopamine agonists are the mainstay of treatment for PD. This group of drugs either replaces",
@@ -11134,12 +8267,12 @@ window.PHARM62 = [
    "but they are not always as effective. The average period for which a dopaminergic drug will work",
    "without significant side effects is about five years. Pramipexole (Mirapex, Mirapex ER), rotigotine",
    "(Neupro), and ropinirole (Requip, Requip XL) are dopamine agonists. They work as well as other",
-   "antiparkinsonian drugs but with fewer side effects. Unlike bromocriptine, pramipexole is not an ergot"
+   "antiparkinsonian drugs but with fewer side effects. Unlike bromocriptine, pramipexole is not an ergot",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Dopamine agonists are the mainstay of treatment for PD. This group of drugs either replaces"
  },
  {
-  "n": 304,
+  "n": 225,
   "title": null,
   "body": [
    "derivative. It should be prescribed early in the disease, either as a monotherapy or in combination with",
@@ -11176,12 +8309,12 @@ window.PHARM62 = [
    "Cautions and Considerations",
    "Apomorphine should not be taken along with antiemetic agents, such as ondansetron, granisetron, or",
    "alosetron. If a patient complains of nausea and drug treatment is needed, other antiemetic",
-   "medications should be used."
+   "medications should be used.",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "derivative. It should be prescribed early in the disease, either as a monotherapy or in combination with"
  },
  {
-  "n": 305,
+  "n": 226,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -11215,12 +8348,12 @@ window.PHARM62 = [
    "Primary side effects are confusion, memory issues, hallucination, dry mouth, blurry vision, and urinary",
    "retention.",
    "Contraindications",
-   "Benztropine is contraindicated in children under 3. Both are contraindicated in known hypersensitivity."
+   "Benztropine is contraindicated in children under 3. Both are contraindicated in known hypersensitivity.",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Drug Interactions"
  },
  {
-  "n": 306,
+  "n": 227,
   "title": null,
   "body": [
    "Cautions and Considerations",
@@ -11252,12 +8385,12 @@ window.PHARM62 = [
    "urine discoloration.",
    "Contraindications",
    "Tolcapone is contraindicated in patients with liver disease. All are contraindicated in those with known",
-   "hypersensitivity."
+   "hypersensitivity.",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Cautions and Considerations"
  },
  {
-  "n": 307,
+  "n": 228,
   "title": null,
   "body": [
    "Cautions and Considerations",
@@ -11291,12 +8424,12 @@ window.PHARM62 = [
    "acting, so it can be taken only once a day, whereas other MAOIs have to be taken multiple times a day.",
    "Side Effects",
    "Common side effects include nausea dry mouth, light-headedness, constipation, and worsening",
-   "dyskinesias. Side effects of safinamide include difficulty moving, nausea, and insomnia."
+   "dyskinesias. Side effects of safinamide include difficulty moving, nausea, and insomnia.",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Cautions and Considerations"
  },
  {
-  "n": 308,
+  "n": 229,
   "title": null,
   "body": [
    "Contraindications",
@@ -11327,12 +8460,12 @@ window.PHARM62 = [
    "• sauerkraut",
    "Drug Interactions",
    "MAOIs have many serious drug interactions and should never be administered with tramadol,",
-   "methadone, dextromethorphan, sympathomimetics, fluoxetine, or fluvoxamine."
+   "methadone, dextromethorphan, sympathomimetics, fluoxetine, or fluvoxamine.",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 309,
+  "n": 230,
   "title": null,
   "body": [
    "Other Agents for PD",
@@ -11362,12 +8495,12 @@ window.PHARM62 = [
    "Istradefylline has numerous drug interactions, including lemborexant, lomitapide, lorlatinib, triazolam,",
    "and ubrogepant. Close monitoring must be performed if taken with phenobarbital, phenytoin, rifampin,",
    "St. John’s wort, or corticosteroids, because it may not work as well.",
-   "Last modified: Tuesday, 16 June 2026, 3:50 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:50 PM",
   ],
-  "section": "7.3 Parkinson’s Disease and Drug Treatments"
+  "section": "Other Agents for PD"
  },
  {
-  "n": 310,
+  "n": 231,
   "title": "7.4 Multiple Sclerosis and Drug Treatments",
   "body": [
    "7.4 Multiple Sclerosis and Drug Treatments",
@@ -11401,12 +8534,12 @@ window.PHARM62 = [
    "Mavenclad) cycle over two years",
    "dimethyl fumarate dye-METH-il 240 mg 2 times a",
    "capsule Rx",
-   "(Tecfidera) FYOO-ma-rate day"
+   "(Tecfidera) FYOO-ma-rate day",
   ],
   "section": "7.4 Multiple Sclerosis and Drug Treatments"
  },
  {
-  "n": 311,
+  "n": 232,
   "title": null,
   "body": [
    "Dosage Dispensing",
@@ -11447,12 +8580,12 @@ window.PHARM62 = [
    "inflammation and demyelination (loss of myelin). Interferon therapy is costly (tens of thousands of",
    "dollars a year) and often dispensed only in specialty pharmacies or hospitals.",
    "Interferon beta-1a (Avonex, Rebif) is used for ambulatory patients with relapsing-remitting MS",
-   "(periods of new or increasing symptoms followed by periods of partial or complete recovery). It"
+   "(periods of new or increasing symptoms followed by periods of partial or complete recovery). It",
   ],
-  "section": "7.4 Multiple Sclerosis and Drug Treatments"
+  "section": "Dosage Dispensing"
  },
  {
-  "n": 312,
+  "n": 233,
   "title": null,
   "body": [
    "reduces the frequency of attacks and delays disability. It should not be exposed to high temperatures",
@@ -11487,12 +8620,12 @@ window.PHARM62 = [
    "betas, which are injectable products, these medications are available in various dosage forms.",
    "Cladribine (Leustatin, Mavenclad) is a potent immunosuppressant (drug that suppresses immune",
    "response) used to treat relapsing forms of MS and secondary progressive MS, a severe form that",
-   "occurs in later stages of the disease."
+   "occurs in later stages of the disease.",
   ],
-  "section": "7.4 Multiple Sclerosis and Drug Treatments"
+  "section": "reduces the frequency of attacks and delays disability. It should not be exposed to high temperatures"
  },
  {
-  "n": 313,
+  "n": 234,
   "title": null,
   "body": [
    "Pharm Fact",
@@ -11527,12 +8660,12 @@ window.PHARM62 = [
    "pain, rash",
    "dimethyl fumarate",
    "flushing, abdominal pain, diarrhea",
-   "(Tecfidera)"
+   "(Tecfidera)",
   ],
-  "section": "7.4 Multiple Sclerosis and Drug Treatments"
+  "section": "Pharm Fact"
  },
  {
-  "n": 314,
+  "n": 235,
   "title": null,
   "body": [
    "Generic (Brand) Side Effect",
@@ -11566,12 +8699,12 @@ window.PHARM62 = [
    "minimization strategies beyond professional labeling to ensure that the benefits of certain drugs",
    "outweigh the risks) to receive natalizumab. It is given as an IV infusion every four weeks.",
    "Side Effects",
-   "See Table 7.11."
+   "See Table 7.11.",
   ],
-  "section": "7.4 Multiple Sclerosis and Drug Treatments"
+  "section": "Generic (Brand) Side Effect"
  },
  {
-  "n": 315,
+  "n": 236,
   "title": null,
   "body": [
    "Contraindications",
@@ -11606,12 +8739,12 @@ window.PHARM62 = [
    "• Glatiramer acetate, cladribine, natalizumab, and teriflunomide may enhance the adverse effects",
    "of immunosuppressants.",
    "• Mitoxantrone may decrease levels of digoxin and hydantoins.",
-   "Last modified: Tuesday, 16 June 2026, 3:55 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:55 PM",
   ],
-  "section": "7.4 Multiple Sclerosis and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 316,
+  "n": 237,
   "title": "7.5 Alzheimer’s Disease and Drug Treatments",
   "body": [
    "7.5 Alzheimer’s Disease and Drug Treatments",
@@ -11648,12 +8781,12 @@ window.PHARM62 = [
    "ER)",
    "riv-a-STIG- capsule, oral liquid, 3–12 mg a",
    "rivastigmine (Exelon) Rx",
-   "meen transdermal patch day"
+   "meen transdermal patch day",
   ],
   "section": "7.5 Alzheimer’s Disease and Drug Treatments"
  },
  {
-  "n": 317,
+  "n": 238,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -11685,12 +8818,12 @@ window.PHARM62 = [
    "lower dose.",
    "Side Effects",
    "Common side effects include nausea, vomiting, agitation, rash, loss of appetite, weight loss, and",
-   "confusion. These effects can be significant, so doses must be started low and increased slowly. If"
+   "confusion. These effects can be significant, so doses must be started low and increased slowly. If",
   ],
-  "section": "7.5 Alzheimer’s Disease and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 318,
+  "n": 239,
   "title": null,
   "body": [
    "these effects do not ease with time or are particularly bothersome, the drug should be discontinued.",
@@ -11722,12 +8855,12 @@ window.PHARM62 = [
    "Side Effects",
    "Common side effects include dizziness, headache, drowsiness, constipation, vomiting, confusion,",
    "high blood pressure, and rash. Patients who experience difficulty breathing should seek medical care",
-   "immediately."
+   "immediately.",
   ],
-  "section": "7.5 Alzheimer’s Disease and Drug Treatments"
+  "section": "these effects do not ease with time or are particularly bothersome, the drug should be discontinued."
  },
  {
-  "n": 319,
+  "n": 240,
   "title": null,
   "body": [
    "Contraindications",
@@ -11737,12 +8870,12 @@ window.PHARM62 = [
    "enhance the adverse effects of memantine.",
    "Drug Interactions",
    "It has very few interactions that necessitate changes to therapy.",
-   "Last modified: Tuesday, 16 June 2026, 3:55 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:55 PM",
   ],
-  "section": "7.5 Alzheimer’s Disease and Drug Treatments"
+  "section": "Contraindications"
  },
  {
-  "n": 320,
+  "n": 241,
   "title": "7.6 Attention Deficit Hyperactivity Disorder and Drug",
   "body": [
    "7.6 Attention Deficit Hyperactivity Disorder and Drug",
@@ -11780,12 +8913,12 @@ window.PHARM62 = [
    "am-FET-a-meen Rx C-II",
    "Dyanavel, Evekeo) disintegrating",
    "tablet,",
-   "suspension"
+   "suspension",
   ],
   "section": "7.6 Attention Deficit Hyperactivity Disorder and Drug"
  },
  {
-  "n": 321,
+  "n": 242,
   "title": null,
   "body": [
    "Controlled",
@@ -11825,12 +8958,12 @@ window.PHARM62 = [
    "Common therapy for children and adults with ADHD includes a CNS stimulant, a drug that affects the",
    "levels of certain chemicals in the brain, temporarily boosting mental and physical processes. These",
    "agents work best when used with behavioral therapy. They include methylphenidate,",
-   "dexmethylphenidate, amphetamine, dextroamphetamine / amphetamine, and lisdexamfetamine."
+   "dexmethylphenidate, amphetamine, dextroamphetamine / amphetamine, and lisdexamfetamine.",
   ],
-  "section": "7.6 Attention Deficit Hyperactivity Disorder and Drug"
+  "section": "Controlled"
  },
  {
-  "n": 322,
+  "n": 243,
   "title": null,
   "body": [
    "Safety Alert",
@@ -11864,12 +8997,12 @@ window.PHARM62 = [
    "history of drug abuse. Contraindications to dexmethylphenidate include high levels of anxiety, tension,",
    "and agitation; glaucoma; and motor tics or a diagnosis of Tourette’s syndrome.",
    "Cautions and Considerations",
-   "The CNS stimulants for ADHD have boxed warnings for potential drug dependence."
+   "The CNS stimulants for ADHD have boxed warnings for potential drug dependence.",
   ],
-  "section": "7.6 Attention Deficit Hyperactivity Disorder and Drug"
+  "section": "Safety Alert"
  },
  {
-  "n": 323,
+  "n": 244,
   "title": null,
   "body": [
    "Dextroamphetamine / amphetamine also carries a boxed warning for associated cardiovascular",
@@ -11899,12 +9032,12 @@ window.PHARM62 = [
    "with ADHD, such as anxiety, tics, and insomnia. These drugs include clonidine (Catapres,",
    "Kapvay) and guanfacine (Intuniv, Tenex), which were originally developed as antihypertensive",
    "medications.",
-   "Dosage Forms and Administration"
+   "Dosage Forms and Administration",
   ],
-  "section": "7.6 Attention Deficit Hyperactivity Disorder and Drug"
+  "section": "Dextroamphetamine / amphetamine also carries a boxed warning for associated cardiovascular"
  },
  {
-  "n": 324,
+  "n": 245,
   "title": null,
   "body": [
    "It is available as a capsule and does not have potential for abuse.",
@@ -11919,12 +9052,12 @@ window.PHARM62 = [
    "adolescents should be monitored closely. Patients with depression may not be good candidates.",
    "Drug Interaction",
    "It may prolong the QT interval or enhance the effects of other medications used for heart arrhythmias.",
-   "Last modified: Tuesday, 16 June 2026, 3:55 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:55 PM",
   ],
-  "section": "7.6 Attention Deficit Hyperactivity Disorder and Drug"
+  "section": "It is available as a capsule and does not have potential for abuse."
  },
  {
-  "n": 325,
+  "n": 246,
   "title": "7.7 Other CNS Disorders and Drug Treatments",
   "body": [
    "7.7 Other CNS Disorders and Drug Treatments",
@@ -11951,12 +9084,12 @@ window.PHARM62 = [
    "alkylating agents, disease-modifying antirheumatic drugs (DMARDs), and immunomodulators.",
    "Acetylcholinesterase inhibitors (commonly pyridostigmine) can be used to treat symptoms. These can",
    "produce clinical improvement in all forms of myasthenia gravis. They allow ACh to remain in the",
-   "neuromuscular junction longer and may be used with corticosteroids. Although drug therapy does not"
+   "neuromuscular junction longer and may be used with corticosteroids. Although drug therapy does not",
   ],
   "section": "7.7 Other CNS Disorders and Drug Treatments"
  },
  {
-  "n": 326,
+  "n": 247,
   "title": null,
   "body": [
    "inhibit or reverse the basic immunologic flaw, it does enable the ACh remaining in the junctions to",
@@ -11993,12 +9126,12 @@ window.PHARM62 = [
    "lowering of leukocytes, erythrocytes, and platelets), infection, GI irritation, and abnormal liver function",
    "tests.",
    "Cystitis (inflammation of the urinary bladder) is a frequent side effect of cyclophosphamide, even",
-   "months after therapy has been discontinued. Other urinary tract effects may include bladder fibrosis,"
+   "months after therapy has been discontinued. Other urinary tract effects may include bladder fibrosis,",
   ],
-  "section": "7.7 Other CNS Disorders and Drug Treatments"
+  "section": "inhibit or reverse the basic immunologic flaw, it does enable the ACh remaining in the junctions to"
  },
  {
-  "n": 327,
+  "n": 248,
   "title": null,
   "body": [
    "hematuria (blood or blood cells in urine), and renal tubular necrosis. Alopecia (hair loss) is also a side",
@@ -12028,12 +9161,12 @@ window.PHARM62 = [
    "Side Effects",
    "It is generally well tolerated. Common side effects can include nausea, diarrhea, drowsiness,",
    "dizziness, weakness, stomach pain, headache, and runny nose.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "7.7 Other CNS Disorders and Drug Treatments"
+  "section": "hematuria (blood or blood cells in urine), and renal tubular necrosis. Alopecia (hair loss) is also a side"
  },
  {
-  "n": 328,
+  "n": 249,
   "title": null,
   "body": [
    "Patients who are pregnant should not take riluzole.",
@@ -12062,12 +9195,12 @@ window.PHARM62 = [
    "Contraindications",
    "It is contraindicated in patients with liver disease or active suicidal ideation.",
    "Cautions and Considerations",
-   "It must be used with caution in patients with depression, heart arrythmias, or PD. It has a boxed"
+   "It must be used with caution in patients with depression, heart arrythmias, or PD. It has a boxed",
   ],
-  "section": "7.7 Other CNS Disorders and Drug Treatments"
+  "section": "Patients who are pregnant should not take riluzole."
  },
  {
-  "n": 329,
+  "n": 250,
   "title": null,
   "body": [
    "warning about depression because it can increase risk of suicide.",
@@ -12097,12 +9230,12 @@ window.PHARM62 = [
    "fitness regimen, light massage, and relaxation techniques. Again, no consensus exists on proper",
    "treatment, but prescribers may try an antidepressant, such as duloxetine (Cymbalta), discussed in",
    "Chapter 8, or an anticonvulsant, such as pregabalin (Lyrica, Lyrica CR).",
-   "Last modified: Tuesday, 16 June 2026, 3:57 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:57 PM",
   ],
-  "section": "7.7 Other CNS Disorders and Drug Treatments"
+  "section": "warning about depression because it can increase risk of suicide."
  },
  {
-  "n": 330,
+  "n": 251,
   "title": "7.8 Complementary and Alternative Therapies",
   "body": [
    "7.8 Complementary and Alternative Therapies",
@@ -12125,24 +9258,24 @@ window.PHARM62 = [
    "it without medical supervision. It also interacts with several other prescription medications,",
    "particularly anticonvulsants, so patients on other prescription medications should discuss ginkgo",
    "biloba with their prescribers and pharmacists in advance.",
-   "Last modified: Tuesday, 16 June 2026, 3:58 PM"
+   "Last modified: Tuesday, 16 June 2026, 3:58 PM",
   ],
   "section": "7.8 Complementary and Alternative Therapies"
  },
  {
-  "n": 331,
+  "n": 252,
   "title": "8.1 Anatomy and Physiology of the Nervous System",
   "body": [
    "8.1 Anatomy and Physiology of the Nervous System",
    "Chapter 7 contains the Anatomy and Physiology of the Nervous System. Refer to Chapter 7 for a",
    "review of neurons, neurotransmitters, and the function of the CNS.",
-   "Last modified: Wednesday, 17 June 2026, 8:30 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:30 AM",
   ],
   "section": "8.1 Anatomy and Physiology of the Nervous System"
  },
  {
-  "n": 332,
-  "title": null,
+  "n": 253,
+  "title": "8.2 Depression, Mood Disorders, and Drug Treatments",
   "body": [
    "8.2 Depression, Mood Disorders, and Drug Treatments",
    "Depression is one of the most common serious mental health conditions. It is characterized by",
@@ -12169,12 +9302,12 @@ window.PHARM62 = [
    "month or disturbs work or personal life, the disorder may benefit from treatment. Finally, SAD is a form",
    "of major depression that occurs in the fall and winter and remits (goes into remission) in the spring",
    "and summer.",
-   "Pharm Fact"
+   "Pharm Fact",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "8.2 Depression, Mood Disorders, and Drug Treatments"
  },
  {
-  "n": 333,
+  "n": 254,
   "title": null,
   "body": [
    "PTSD was first recognized in World War I combat veterans. At that time, it was called shell shock.",
@@ -12213,12 +9346,12 @@ window.PHARM62 = [
    "capsule, oral 10–60 mg a",
    "Paxil, Paxil CR, pa-ROX-e-teen Rx",
    "solution, tablet day",
-   "Pexeva)"
+   "Pexeva)",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "PTSD was first recognized in World War I combat veterans. At that time, it was called shell shock."
  },
  {
-  "n": 334,
+  "n": 255,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -12253,12 +9386,12 @@ window.PHARM62 = [
    "Tricyclic Antidepressants (TCAs)",
    "a-mee-TRIP-ti- 30–300 mg a",
    "amitriptyline tablet Rx",
-   "leen day"
+   "leen day",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Common Dispensing"
  },
  {
-  "n": 335,
+  "n": 256,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -12303,12 +9436,12 @@ window.PHARM62 = [
    "transdermal",
    "6-12 mg/24",
    "patch",
-   "patch"
+   "patch",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Common Dispensing"
  },
  {
-  "n": 336,
+  "n": 257,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -12346,12 +9479,12 @@ window.PHARM62 = [
    "capsule 42 mg a day Rx",
    "(Caplyta) one",
    "MOAI = monoamine oxidase inhibitor; Rx = prescription; SNRI = serotonin-norepinephrine reuptake",
-   "inhibitors; SSRI = selective serotonin reuptake inhibitor; TCA = tricyclic antidepressant"
+   "inhibitors; SSRI = selective serotonin reuptake inhibitor; TCA = tricyclic antidepressant",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Common Dispensing"
  },
  {
-  "n": 337,
+  "n": 258,
   "title": null,
   "body": [
    "Selective Serotonin Reuptake Inhibitors",
@@ -12386,12 +9519,12 @@ window.PHARM62 = [
    "dysfunction, including decreased libido, inability to achieve orgasm, or impaired ejaculation; this is a",
    "frequent reason why patients stop therapy. SSRIs can also cause weight changes and fatigue. Abrupt",
    "discontinuation may lead to withdrawal symptoms such as flu‑like feelings, irritability, insomnia, and",
-   "dizziness, especially with short‑acting agents like paroxetine. Pharmacy staff should advise patients"
+   "dizziness, especially with short‑acting agents like paroxetine. Pharmacy staff should advise patients",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Selective Serotonin Reuptake Inhibitors"
  },
  {
-  "n": 338,
+  "n": 259,
   "title": null,
   "body": [
    "to report severe side effects, mood changes, or signs of serotonin syndrome and to avoid stopping",
@@ -12429,12 +9562,12 @@ window.PHARM62 = [
    "Selective serotonin reuptake inhibitors (SSRIs) are associated with several clinically significant drug",
    "interactions related to serotonergic activity, central nervous system effects, bleeding risk, and hepatic",
    "metabolism. SSRIs may increase the sedating effects of alcohol and benzodiazepines, which can lead",
-   "to impaired coordination, drowsiness, and increased risk of accidents. SSRIs may also enhance the"
+   "to impaired coordination, drowsiness, and increased risk of accidents. SSRIs may also enhance the",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "to report severe side effects, mood changes, or signs of serotonin syndrome and to avoid stopping"
  },
  {
-  "n": 339,
+  "n": 260,
   "title": null,
   "body": [
    "anticoagulant effect of warfarin, increasing the risk of bleeding; patients receiving both agents should",
@@ -12473,12 +9606,12 @@ window.PHARM62 = [
    "(Savella), and venlafaxine (Effexor, Effexor XR). Table 8.1 lists the most common SNRIs for",
    "depression.",
    "Safety Alert",
-   "Zoloft (sertraline) and Zocor (simvastatin, a blood cholesterol reducer) have been mistakenly"
+   "Zoloft (sertraline) and Zocor (simvastatin, a blood cholesterol reducer) have been mistakenly",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "anticoagulant effect of warfarin, increasing the risk of bleeding; patients receiving both agents should"
  },
  {
-  "n": 340,
+  "n": 261,
   "title": null,
   "body": [
    "dispensed for each other.",
@@ -12518,12 +9651,12 @@ window.PHARM62 = [
    "bipolar disorder, and screening is recommended prior to initiation. Abrupt discontinuation should be",
    "avoided, as SNRIs are associated with discontinuation symptoms such as dizziness, nausea,",
    "irritability, and headache; gradual tapering is recommended. Caution is also warranted when SNRIs are",
-   "used with other serotonergic medications, due to the risk of serotonin syndrome."
+   "used with other serotonergic medications, due to the risk of serotonin syndrome.",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "dispensed for each other."
  },
  {
-  "n": 341,
+  "n": 262,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -12552,12 +9685,12 @@ window.PHARM62 = [
    "efficacy while potentially affecting tolerability, cognition, and sexual side effect profiles. Details",
    "regarding serotonin modulators can be found in Table 8.1.",
    "Dosage Forms and Administration",
-   "Vilazodone and vortioxetine are administered orally and are available as tablets. Vilazodone is"
+   "Vilazodone and vortioxetine are administered orally and are available as tablets. Vilazodone is",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Drug Interactions"
  },
  {
-  "n": 342,
+  "n": 263,
   "title": null,
   "body": [
    "taken once daily with food, as food significantly improves absorption; it is typically started at a low",
@@ -12592,12 +9725,12 @@ window.PHARM62 = [
    "Cyclic Antidepressants",
    "The cyclic antidepressants include those with three fused rings (categorized as tricyclic) and four",
    "fused rings (categorized as tetracyclic) of carbon atoms. A tricyclic antidepressant (TCA) is a",
-   "member of a class of antidepressants that was developed earlier than the SSRIs and SNRIs. Like"
+   "member of a class of antidepressants that was developed earlier than the SSRIs and SNRIs. Like",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "taken once daily with food, as food significantly improves absorption; it is typically started at a low"
  },
  {
-  "n": 343,
+  "n": 264,
   "title": null,
   "body": [
    "SSRIs and SNRIs, TCAs prevent neuron reuptake of norepinephrine, serotonin, or both. Usually, a",
@@ -12636,12 +9769,12 @@ window.PHARM62 = [
    "to take these drugs at bedtime. Sexual dysfunction, tremor, and cardiac effects are common side",
    "effects. Dry mouth, blurred vision, constipation, and urinary retention (an anticholinergic effect) may",
    "all resolve within a few weeks. Patients also need to avoid prolonged sun exposure.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "SSRIs and SNRIs, TCAs prevent neuron reuptake of norepinephrine, serotonin, or both. Usually, a"
  },
  {
-  "n": 344,
+  "n": 265,
   "title": null,
   "body": [
    "TCAs should not be used with MAOIs because serotonin syndrome could develop. If a TCA is not",
@@ -12684,12 +9817,12 @@ window.PHARM62 = [
    "may reduce efficacy. Additionally, TCAs can antagonize antihypertensive agents like clonidine and",
    "guanethidine, reducing blood pressure control.",
    "Tetracyclic Antidepressants",
-   "Mirtazapine (Remeron) is a tetracyclic antidepressant used to treat mild to severe depression. It may"
+   "Mirtazapine (Remeron) is a tetracyclic antidepressant used to treat mild to severe depression. It may",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "TCAs should not be used with MAOIs because serotonin syndrome could develop. If a TCA is not"
  },
  {
-  "n": 345,
+  "n": 266,
   "title": null,
   "body": [
    "be useful for patients who suffer from nausea. Like other antidepressants, it increases levels of",
@@ -12712,12 +9845,12 @@ window.PHARM62 = [
    "effects of mirtazapine.",
    "Linezolid, MAOIs, and IV methylene blue may enhance the serotonergic effects of mirtazapine.",
    "Pimozide concentrations may be increased by mirtazapine.",
-   "Monoamine Oxidase Inhibitors"
+   "Monoamine Oxidase Inhibitors",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "be useful for patients who suffer from nausea. Like other antidepressants, it increases levels of"
  },
  {
-  "n": 346,
+  "n": 267,
   "title": null,
   "body": [
    "Tyramine-rich foods—such as aged cheese, concentrated yeast extracts, pickled",
@@ -12758,12 +9891,12 @@ window.PHARM62 = [
    "Cautions and Considerations",
    "MAOIs have boxed warnings. MAOIs interact with tyramine, a substance found in aged and pickled",
    "foods. This interaction causes serotonin syndrome, a life-threatening condition involving a rapid heart",
-   "rate, high blood pressure, headache, and fever. Patients who take MAOIs should avoid consuming"
+   "rate, high blood pressure, headache, and fever. Patients who take MAOIs should avoid consuming",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Tyramine-rich foods—such as aged cheese, concentrated yeast extracts, pickled"
  },
  {
-  "n": 347,
+  "n": 268,
   "title": null,
   "body": [
    "foods and beverages containing tyramine, such as aged cheeses, beer, wine, sauerkraut, and other",
@@ -12801,12 +9934,12 @@ window.PHARM62 = [
    "stimulation leading to impairment of cognitive skills, nausea and vomiting, dry mouth, constipation,",
    "seizures, weight loss, and impotence. It may cause less erectile dysfunction than other",
    "antidepressants.",
-   "Contraindications"
+   "Contraindications",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "foods and beverages containing tyramine, such as aged cheeses, beer, wine, sauerkraut, and other"
  },
  {
-  "n": 348,
+  "n": 269,
   "title": null,
   "body": [
    "Bupropion contraindications include seizure disorder; history of anorexia nervosa or bulimia; abrupt",
@@ -12835,12 +9968,12 @@ window.PHARM62 = [
    "Cautions and Considerations",
    "Trazodone has a boxed warning for risk of suicidal thoughts and behavior in children, adolescents,",
    "and young adults. However, patients of all ages should be closely monitored for this issue. It must be",
-   "dispensed with a Medication Guide."
+   "dispensed with a Medication Guide.",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "Bupropion contraindications include seizure disorder; history of anorexia nervosa or bulimia; abrupt"
  },
  {
-  "n": 349,
+  "n": 270,
   "title": null,
   "body": [
    "If combined with other antidepressants, such as SNRIs, SSRIs, TCAs, or MAOIs, the patient should be",
@@ -12864,12 +9997,12 @@ window.PHARM62 = [
    "Esketamine (Spravato) is available as a nasal spray.",
    "Shutterstock AI/Shutterstock.com",
    "Lumateperone (Caplyta) is used as adjunctive therapy in those with uncontrolled MDD. It comes in",
-   "tablet form with a recommended dose of 42 mg daily unless the patient has severe hepatic"
+   "tablet form with a recommended dose of 42 mg daily unless the patient has severe hepatic",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "If combined with other antidepressants, such as SNRIs, SSRIs, TCAs, or MAOIs, the patient should be"
  },
  {
-  "n": 350,
+  "n": 271,
   "title": null,
   "body": [
    "impairment, when the dose should be reduced to 21 mg. It interacts with strong and moderate",
@@ -12896,12 +10029,12 @@ window.PHARM62 = [
    "concern is QT prolongation and activation of mania in patients with bipolar.",
    "Brexpiprazole (Rexulti) is a mixed serotonin-dopamine agonist and antagonist. It is used to treat MDD",
    "and schizophrenia. This drug is described in more detail with the atypical antipsychotics.",
-   "Last modified: Wednesday, 17 June 2026, 8:32 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:32 AM",
   ],
-  "section": "8.1 Anatomy and Physiology of the Nervous System"
+  "section": "impairment, when the dose should be reduced to 21 mg. It interacts with strong and moderate"
  },
  {
-  "n": 351,
+  "n": 272,
   "title": "8.3 Anxiety and Drug Treatments",
   "body": [
    "8.3 Anxiety and Drug Treatments",
@@ -12932,12 +10065,12 @@ window.PHARM62 = [
    "duloxetine",
    "doo-LOX-a-teen capsule 120 mg a Rx Rx",
    "(Cymbalta)",
-   "day"
+   "day",
   ],
   "section": "8.3 Anxiety and Drug Treatments"
  },
  {
-  "n": 352,
+  "n": 273,
   "title": null,
   "body": [
    "Generic Dosage Common Dispensing Control",
@@ -12977,12 +10110,12 @@ window.PHARM62 = [
    "clorazepate",
    "klor-AZ-e-pate tablet 60 mg a Rx C-IV",
    "(Tranxene)",
-   "day"
+   "day",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Generic Dosage Common Dispensing Control"
  },
  {
-  "n": 353,
+  "n": 274,
   "title": null,
   "body": [
    "Generic Dosage Common Dispensing Control",
@@ -13031,12 +10164,12 @@ window.PHARM62 = [
    "relapse (recurrence of anxiety symptoms). Antianxiety drugs must be tapered (slowly decreased in",
    "dose over time) before discontinuation to avoid withdrawal reactions.",
    "Panic disorder is characterized by a form of intense, overwhelming, and uncontrollable anxiety. It is",
-   "not a voluntary, controllable emotion, nor can it be avoided by ignoring it or wishing it away."
+   "not a voluntary, controllable emotion, nor can it be avoided by ignoring it or wishing it away.",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Generic Dosage Common Dispensing Control"
  },
  {
-  "n": 354,
+  "n": 275,
   "title": null,
   "body": [
    "Panic attacks have a definite onset and end spontaneously. They are characterized by intense fear or",
@@ -13072,12 +10205,12 @@ window.PHARM62 = [
    "Dosage Forms and Administration",
    "They are available in a variety of dosage forms. See Table 8.2 for details.",
    "Side Effects",
-   "Common side effects include muscle weakness, impaired reflexes, and constipation. Patients may"
+   "Common side effects include muscle weakness, impaired reflexes, and constipation. Patients may",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Panic attacks have a definite onset and end spontaneously. They are characterized by intense fear or"
  },
  {
-  "n": 355,
+  "n": 276,
   "title": null,
   "body": [
    "also have difficulty waking up in the morning and residual drowsiness the following day. Pharmacy",
@@ -13116,12 +10249,12 @@ window.PHARM62 = [
    "concentrations may be increased by benzodiazepines. TCA levels may increase when used with",
    "benzodiazepines.",
    "Other Antianxiety Agents",
-   "Additional antianxiety medications are available. Diphenhydramine, hydroxyzine, and other"
+   "Additional antianxiety medications are available. Diphenhydramine, hydroxyzine, and other",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "also have difficulty waking up in the morning and residual drowsiness the following day. Pharmacy"
  },
  {
-  "n": 356,
+  "n": 277,
   "title": null,
   "body": [
    "antihistamines are sometimes prescribed, especially for older adults. TCAs have also proven to be",
@@ -13149,12 +10282,12 @@ window.PHARM62 = [
    "Hydroxyzine",
    "Hydroxyzine (Vistaril), used for some anxious patients, is a sedative and is widely used as a",
    "preoperative sedative and sleeping pill. It is thought to depress subcortical areas of the CNS.",
-   "Hydroxyzine chloride (Atarax) is used for itching."
+   "Hydroxyzine chloride (Atarax) is used for itching.",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "antihistamines are sometimes prescribed, especially for older adults. TCAs have also proven to be"
  },
  {
-  "n": 357,
+  "n": 278,
   "title": null,
   "body": [
    "Dosage Forms and Administration",
@@ -13183,13 +10316,13 @@ window.PHARM62 = [
    "other sedating medications. Concomitant use with other drugs that prolong the QT interval may",
    "increase the risk of arrhythmias. Additive anticholinergic effects may occur when used with other",
    "anticholinergic agents.",
-   "Last modified: Wednesday, 17 June 2026, 8:35 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:35 AM",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Dosage Forms and Administration"
  },
  {
-  "n": 358,
-  "title": null,
+  "n": 279,
+  "title": "8.4 Schizophrenia, Psychosis, and Drug Treatments",
   "body": [
    "8.4 Schizophrenia, Psychosis, and Drug Treatments",
    "Schizophrenia is a chronic mental health condition that affects how a person thinks, feels, and",
@@ -13213,12 +10346,12 @@ window.PHARM62 = [
    "mitochondrial defects in the pathogenesis of schizophrenia.",
    "From “The interplay of dopamine metabolism abnormalities and mitochondrial",
    "defects in the pathogenesis of schizophrenia” by Haiyun Xu & Fan Yang. © 2022,",
-   "https://www.nature.com/articles/s41398-022-02233-0. CC BY 4.0"
+   "https://www.nature.com/articles/s41398-022-02233-0. CC BY 4.0",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "8.4 Schizophrenia, Psychosis, and Drug Treatments"
  },
  {
-  "n": 359,
+  "n": 280,
   "title": null,
   "body": [
    "▸ View long description",
@@ -13258,12 +10391,12 @@ window.PHARM62 = [
    "Rx",
    "azeen tablet",
    "(Compro) suppository:",
-   "40 mg a day"
+   "40 mg a day",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "▸ View long description"
  },
  {
-  "n": 360,
+  "n": 281,
   "title": null,
   "body": [
    "Dosage Common Dispensing",
@@ -13305,12 +10438,12 @@ window.PHARM62 = [
    "Versacloz) tablet",
    "eye-loe-PER-i- 1–12 mg twice a",
    "iloperidone (Fanapt) tablet Rx",
-   "done day"
+   "done day",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Dosage Common Dispensing"
  },
  {
-  "n": 361,
+  "n": 282,
   "title": null,
   "body": [
    "Dosage Common Dispensing",
@@ -13351,12 +10484,12 @@ window.PHARM62 = [
    "40 mg) PO: 40–",
    "160 mg a day",
    "IM = intramuscular; ODT = oral disintegrating tablet; PO = per os (by mouth)",
-   "Typical Antipsychotics"
+   "Typical Antipsychotics",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Dosage Common Dispensing"
  },
  {
-  "n": 362,
+  "n": 283,
   "title": null,
   "body": [
    "Typical antipsychotics (or first‑generation antipsychotics) work mainly by blocking dopamine",
@@ -13399,12 +10532,12 @@ window.PHARM62 = [
    "of patients, with early-onset symptoms developing within the first four weeks.",
    "The following muscle coordination conditions may develop as early-onset side effects from the",
    "cholinergic and dopaminergic imbalance:",
-   "• Akathisia Motor restlessness. Patients may complain that they are unable to sit or stand still and"
+   "• Akathisia Motor restlessness. Patients may complain that they are unable to sit or stand still and",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Typical antipsychotics (or first‑generation antipsychotics) work mainly by blocking dopamine"
  },
  {
-  "n": 363,
+  "n": 284,
   "title": null,
   "body": [
    "feel a compulsion to pace. Feelings of apprehension, irritability, and uneasiness may also appear.",
@@ -13447,12 +10580,12 @@ window.PHARM62 = [
    "severe cardiac abnormalities, history of seizure disorder, narrow angle glaucoma, and tardive",
    "dyskinesia.",
    "Cautions and Considerations",
-   "Typical antipsychotics have boxed warnings for increased all-cause mortality in older adult patients"
+   "Typical antipsychotics have boxed warnings for increased all-cause mortality in older adult patients",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "feel a compulsion to pace. Feelings of apprehension, irritability, and uneasiness may also appear."
  },
  {
-  "n": 364,
+  "n": 285,
   "title": null,
   "body": [
    "with dementia-related psychosis.",
@@ -13490,12 +10623,12 @@ window.PHARM62 = [
    "include drowsiness, headache, constipation, dry mouth, urinary retention or incontinence, rash,",
    "agitation, and, less commonly, hiccups. Taking these medications at bedtime may help reduce",
    "drowsiness, which often diminishes with continued use. Atypical antipsychotics can still",
-   "cause extrapyramidal symptoms (EPS), but the risk is significantly lower than with typical"
+   "cause extrapyramidal symptoms (EPS), but the risk is significantly lower than with typical",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "with dementia-related psychosis."
  },
  {
-  "n": 365,
+  "n": 286,
   "title": null,
   "body": [
    "antipsychotic agents.",
@@ -13535,12 +10668,12 @@ window.PHARM62 = [
    "Both typical and atypical antipsychotics may increase the CNS effects of azelastine and thalidomide.",
    "Metoclopramide may increase the adverse effects of all antipsychotics. Atypical antipsychotics can",
    "enhance the CNS depressant effects of other drugs and affect and be affected by many other drugs.",
-   "Close attention to drug interactions is needed to evaluate use in individual patients."
+   "Close attention to drug interactions is needed to evaluate use in individual patients.",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "antipsychotic agents."
  },
  {
-  "n": 366,
+  "n": 287,
   "title": null,
   "body": [
    "Atypical antipsychotics, such as olanzapine (Zyprexa), can be used to treat",
@@ -13549,12 +10682,12 @@ window.PHARM62 = [
    "Safety Alert",
    "Zyprexa looks and sounds like Zyrtec (antiallergy medication); technicians should be careful in",
    "dispensing.",
-   "Last modified: Wednesday, 17 June 2026, 8:36 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:36 AM",
   ],
-  "section": "8.3 Anxiety and Drug Treatments"
+  "section": "Atypical antipsychotics, such as olanzapine (Zyprexa), can be used to treat"
  },
  {
-  "n": 367,
+  "n": 288,
   "title": "8.5 Bipolar Disorder and Drug Treatments",
   "body": [
    "8.5 Bipolar Disorder and Drug Treatments",
@@ -13584,12 +10717,12 @@ window.PHARM62 = [
    "and improve long‑term functioning. Table 8.6 summarizes medications commonly used in the",
    "treatment of bipolar disorder.",
    "Counseling and cognitive behavioral therapy are key components in managing",
-   "bipolar disorder."
+   "bipolar disorder.",
   ],
   "section": "8.5 Bipolar Disorder and Drug Treatments"
  },
  {
-  "n": 368,
+  "n": 289,
   "title": null,
   "body": [
    "loreanto/Shutterstock.com",
@@ -13633,12 +10766,12 @@ window.PHARM62 = [
    "liquid, injection day",
    "300–800 mg/",
    "quetiapine (Seroquel) kwe-TYE-a-peen tablet Rx",
-   "day"
+   "day",
   ],
-  "section": "8.5 Bipolar Disorder and Drug Treatments"
+  "section": "loreanto/Shutterstock.com"
  },
  {
-  "n": 369,
+  "n": 290,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -13673,12 +10806,12 @@ window.PHARM62 = [
    "should seek medical attention right away.",
    "Contraindications",
    "Contraindications include severe cardiovascular or kidney disease, dehydration, and sodium depletion.",
-   "Cautions and Considerations"
+   "Cautions and Considerations",
   ],
-  "section": "8.5 Bipolar Disorder and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 370,
+  "n": 291,
   "title": null,
   "body": [
    "Lithium can become toxic, even in doses at the upper end of the normal range; therefore, regular",
@@ -13717,12 +10850,12 @@ window.PHARM62 = [
    "immediately without chewing.",
    "Side Effects",
    "Carbamazepine and oxcarbazepine often cause sleepiness, dizziness, unsteady walking, and double",
-   "vision, especially when starting the medication or with dose increases. They may also cause nausea"
+   "vision, especially when starting the medication or with dose increases. They may also cause nausea",
   ],
-  "section": "8.5 Bipolar Disorder and Drug Treatments"
+  "section": "Lithium can become toxic, even in doses at the upper end of the normal range; therefore, regular"
  },
  {
-  "n": 371,
+  "n": 292,
   "title": null,
   "body": [
    "or vomiting, and both can lower sodium levels in the blood, which can lead to confusion, weakness, or",
@@ -13764,12 +10897,12 @@ window.PHARM62 = [
    "three medications, patients should be counseled on signs of serious reactions and the importance of",
    "taking medications exactly as prescribed.",
    "Drug Interactions",
-   "Carbamazepine and oxcarbazepine are notable for drug interactions, especially carbamazepine, which"
+   "Carbamazepine and oxcarbazepine are notable for drug interactions, especially carbamazepine, which",
   ],
-  "section": "8.5 Bipolar Disorder and Drug Treatments"
+  "section": "or vomiting, and both can lower sodium levels in the blood, which can lead to confusion, weakness, or"
  },
  {
-  "n": 372,
+  "n": 293,
   "title": null,
   "body": [
    "strongly induces liver enzymes and can lower the effectiveness of many medications, including oral",
@@ -13786,12 +10919,12 @@ window.PHARM62 = [
    "Atypical Antipsychotics",
    "Atypical antipsychotics are often used as adjunctive therapy in patients with uncontrolled bipolar.",
    "These agents are discussed in detail in section 8.3 (Schizophrenia).",
-   "Last modified: Wednesday, 17 June 2026, 8:37 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:37 AM",
   ],
-  "section": "8.5 Bipolar Disorder and Drug Treatments"
+  "section": "strongly induces liver enzymes and can lower the effectiveness of many medications, including oral"
  },
  {
-  "n": 373,
+  "n": 294,
   "title": "8.6 Sleep Disorders and Drug Treatments",
   "body": [
    "8.6 Sleep Disorders and Drug Treatments",
@@ -13829,12 +10962,12 @@ window.PHARM62 = [
    "triazolam",
    "trye-AY-zoe-lam tablet 0.25 mg at Rx C-IV",
    "(Halcion)",
-   "bedtime"
+   "bedtime",
   ],
   "section": "8.6 Sleep Disorders and Drug Treatments"
  },
  {
-  "n": 374,
+  "n": 295,
   "title": null,
   "body": [
    "Generic Dosage Common Dispensing Control",
@@ -13875,12 +11008,12 @@ window.PHARM62 = [
    "(Nuvigil) nil daily",
    "modafinil",
    "moe-DAF-i-nil tablet 200 mg daily Rx C-IV",
-   "(Provigil)"
+   "(Provigil)",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "Generic Dosage Common Dispensing Control"
  },
  {
-  "n": 375,
+  "n": 296,
   "title": null,
   "body": [
    "Generic Dosage Common Dispensing Control",
@@ -13923,12 +11056,12 @@ window.PHARM62 = [
    "• Avoiding alcohol as a sleep aid",
    "• Limiting total sleep time to approximately 7–8 hours per day",
    "• Reducing caffeine and nicotine intake",
-   "• Eliminating medications (such as certain decongestants) that may interfere with sleep"
+   "• Eliminating medications (such as certain decongestants) that may interfere with sleep",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "Generic Dosage Common Dispensing Control"
  },
  {
-  "n": 376,
+  "n": 297,
   "title": null,
   "body": [
    "Individuals experiencing insomnia related to a clearly defined external stressor (such as grief or acute",
@@ -13955,12 +11088,12 @@ window.PHARM62 = [
    "behaviors (such as sleepwalking, sleep driving, sleep eating, and engaging in activities while not fully",
    "awake with or without memory).",
    "Contraindications",
-   "Z-drugs should not be used with alcohol or liver impairment."
+   "Z-drugs should not be used with alcohol or liver impairment.",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "Individuals experiencing insomnia related to a clearly defined external stressor (such as grief or acute"
  },
  {
-  "n": 377,
+  "n": 298,
   "title": null,
   "body": [
    "Cautions and Consideration",
@@ -13989,12 +11122,12 @@ window.PHARM62 = [
    "Contraindications",
    "Ramelteon contraindications include a history of angioedema with previous ramelteon therapy and",
    "concurrent use of fluvoxamine. Tasimelteon has no contraindications.",
-   "Cautions and Considerations"
+   "Cautions and Considerations",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "Cautions and Consideration"
  },
  {
-  "n": 378,
+  "n": 299,
   "title": null,
   "body": [
    "CNS depression may result, including impaired physical and mental capabilities. Patients should be",
@@ -14021,12 +11154,12 @@ window.PHARM62 = [
    "finds that, for a brief period, they cannot. Fourth, the patient has vivid hallucinations at the onset of",
    "sleep.",
    "Narcolepsy may make driving or operating heavy machinery unsafe.",
-   "iStock.com/Vadko80"
+   "iStock.com/Vadko80",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "CNS depression may result, including impaired physical and mental capabilities. Patients should be"
  },
  {
-  "n": 379,
+  "n": 300,
   "title": null,
   "body": [
    "Because of sudden sleep episodes and impaired alertness, narcolepsy can make activities such",
@@ -14064,12 +11197,12 @@ window.PHARM62 = [
    "stomachache.",
    "The most serious side effect of armodafinil is a skin rash. If a rash appears, the patient should",
    "immediately stop taking armodafinil.",
-   "Side effects or pitolisant include headache, insomnia, anxiety, irritability, nausea, stomach pain,"
+   "Side effects or pitolisant include headache, insomnia, anxiety, irritability, nausea, stomach pain,",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "Because of sudden sleep episodes and impaired alertness, narcolepsy can make activities such"
  },
  {
-  "n": 380,
+  "n": 301,
   "title": null,
   "body": [
    "muscle pain, and increased upper respiratory tract infections.",
@@ -14104,12 +11237,12 @@ window.PHARM62 = [
    "Pitolisant may reduce the effectiveness of hormonal contraceptives. Patients should use alternative",
    "birth control during treatment with pitolisant and for 21 days after the last dose. Antihistamines and",
    "some antidepressants (such as TCAs and mirtazapine) can reduce the effectiveness of pitolisant.",
-   "Last modified: Wednesday, 17 June 2026, 8:38 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:38 AM",
   ],
-  "section": "8.6 Sleep Disorders and Drug Treatments"
+  "section": "muscle pain, and increased upper respiratory tract infections."
  },
  {
-  "n": 381,
+  "n": 302,
   "title": "8.7 Alcohol Use Disorder",
   "body": [
    "8.7 Alcohol Use Disorder",
@@ -14150,12 +11283,12 @@ window.PHARM62 = [
    "benzodiazepines, antidepressants, or beta‑blockers—and does not necessarily involve compulsive use",
    "or harmful behavior. Individuals may experience alcohol dependence without obvious outward signs,",
    "and severity exists on a spectrum. Common features of alcohol dependence are summarized in Table",
-   "8.8."
+   "8.8.",
   ],
   "section": "8.7 Alcohol Use Disorder"
  },
  {
-  "n": 382,
+  "n": 303,
   "title": null,
   "body": [
    "TABLE 8.7 Alcohol Dependence Symptoms",
@@ -14180,12 +11313,12 @@ window.PHARM62 = [
    "Convulsions Restlessness",
    "Delirium tremens Sweating",
    "Digestive disorders Temporary suppression of REM sleep",
-   "Disorientation Tremors"
+   "Disorientation Tremors",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "TABLE 8.7 Alcohol Dependence Symptoms"
  },
  {
-  "n": 383,
+  "n": 304,
   "title": null,
   "body": [
    "Agitation Mental disturbances",
@@ -14217,12 +11350,12 @@ window.PHARM62 = [
    "(Campral) sate day",
    "disulfiram",
    "dye-SUL-fi-ram tablet 125–500 mg daily Rx",
-   "(Antabuse)"
+   "(Antabuse)",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "Agitation Mental disturbances"
  },
  {
-  "n": 384,
+  "n": 305,
   "title": null,
   "body": [
    "Dosage Common Dispensing",
@@ -14253,12 +11386,12 @@ window.PHARM62 = [
    "Acamprosate has no known drug interactions.",
    "Disulfiram",
    "Disulfiram (Antabuse) inhibits the enzyme alcohol dehydrogenase, which allow the chemical",
-   "acetaldehyde to accumulate in the body. Acetaldehyde is toxic to the body and leads to unpleasant"
+   "acetaldehyde to accumulate in the body. Acetaldehyde is toxic to the body and leads to unpleasant",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "Dosage Common Dispensing"
  },
  {
-  "n": 385,
+  "n": 306,
   "title": null,
   "body": [
    "and potentially dangerous reactions. The reaction typically begins within minutes of alcohol ingestion",
@@ -14296,12 +11429,12 @@ window.PHARM62 = [
    "Disulfiram has an FDA boxed warning. It should never be administered during a state of ethanol",
    "intoxication, within 12 hours of consuming alcohol, or without patient knowledge.",
    "Liver dysfunction is associated with disulfiram use. Consequently, liver function should be monitored.",
-   "Drug Interactions"
+   "Drug Interactions",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "and potentially dangerous reactions. The reaction typically begins within minutes of alcohol ingestion"
  },
  {
-  "n": 386,
+  "n": 307,
   "title": null,
   "body": [
    "Disulfiram potentiates the adverse effects of alcohol, including alcohol present in medications and",
@@ -14338,23 +11471,23 @@ window.PHARM62 = [
    "Cautions and Considerations",
    "Patients receiving naltrexone are at increased risk for opioid overdose if they attempt to overcome",
    "opioid blockade by using large doses of opioids or if they relapse after discontinuing naltrexone, when",
-   "opioid tolerance has decreased."
+   "opioid tolerance has decreased.",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "Disulfiram potentiates the adverse effects of alcohol, including alcohol present in medications and"
  },
  {
-  "n": 387,
+  "n": 308,
   "title": null,
   "body": [
    "Use naltrexone with caution in patients with liver impairment.",
    "Drug Interactions",
    "Naltrexone may enhance the adverse effects of methylnaltrexone and naloxegol.",
-   "Last modified: Wednesday, 17 June 2026, 8:40 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:40 AM",
   ],
-  "section": "8.7 Alcohol Use Disorder"
+  "section": "Use naltrexone with caution in patients with liver impairment."
  },
  {
-  "n": 388,
+  "n": 309,
   "title": "8.8 Complementary and Alternative Therapies",
   "body": [
    "8.8 Complementary and Alternative Therapies",
@@ -14389,12 +11522,12 @@ window.PHARM62 = [
    "Wort",
    "Severe Interactions",
    "alfentanil (Alfenta) fluoxetine (Prozac) ondansetron (Zofran)",
-   "alprazolam (Xanax) glucocorticoids oxycodone (Oxycontin)"
+   "alprazolam (Xanax) glucocorticoids oxycodone (Oxycontin)",
   ],
   "section": "8.8 Complementary and Alternative Therapies"
  },
  {
-  "n": 389,
+  "n": 310,
   "title": null,
   "body": [
    "Severe Interactions",
@@ -14422,12 +11555,12 @@ window.PHARM62 = [
    "bupropion (Wellbutrin) imipramine (Tofranil) zolmitriptan (Zomig)",
    "clopidogrel (Plavix) mexiletine (Mexitil) dexamethasone (Decadron)",
    "clozapine (Clozaril) olanzapine (Zyprexa) amitriptyline (Elavil)",
-   "cyclobenzaprine (Flexeril) propranolol (Inderal) carisoprodol (Soma)"
+   "cyclobenzaprine (Flexeril) propranolol (Inderal) carisoprodol (Soma)",
   ],
-  "section": "8.8 Complementary and Alternative Therapies"
+  "section": "Severe Interactions"
  },
  {
-  "n": 390,
+  "n": 311,
   "title": null,
   "body": [
    "Severe Interactions",
@@ -14439,12 +11572,12 @@ window.PHARM62 = [
    "depression or insomnia. Patients who display symptoms of mental illness should be evaluated by a",
    "physician and not be self-treated. Pharmacy technicians should encourage patients to communicate",
    "with their healthcare practitioners.",
-   "Last modified: Wednesday, 17 June 2026, 8:41 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:41 AM",
   ],
-  "section": "8.8 Complementary and Alternative Therapies"
+  "section": "Severe Interactions"
  },
  {
-  "n": 391,
+  "n": 312,
   "title": "9.1 Anatomy and Physiology of the Eyes",
   "body": [
    "9.1 Anatomy and Physiology of the Eyes",
@@ -14475,12 +11608,12 @@ window.PHARM62 = [
    "(short-term) treatment. For example, glaucoma and chronic dry eye are managed primarily with",
    "repeated or chronic use of medications. Conversely, conjunctivitis requires acute treatment to resolve",
    "the eye infection. Most eye disorders are treated with topical ophthalmic agents, either eye drops or",
-   "eye ointment."
+   "eye ointment.",
   ],
   "section": "9.1 Anatomy and Physiology of the Eyes"
  },
  {
-  "n": 392,
+  "n": 313,
   "title": null,
   "body": [
    "The external eye",
@@ -14489,12 +11622,12 @@ window.PHARM62 = [
    "▸ View long description",
    "FIGURE 9.1 The Structures of the Eye",
    "© Paradigm Education Solutions",
-   "Last modified: Wednesday, 17 June 2026, 8:49 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:49 AM",
   ],
-  "section": "9.1 Anatomy and Physiology of the Eyes"
+  "section": "The external eye"
  },
  {
-  "n": 393,
+  "n": 314,
   "title": "9.2 Glaucoma and Drug Treatments",
   "body": [
    "9.2 Glaucoma and Drug Treatments",
@@ -14530,12 +11663,12 @@ window.PHARM62 = [
    "isopropyl (Omlonti) EYE-soe-PROE-pil solution night",
    "ophthalmic 1 drop each",
    "tafluprost (Zioptan) TA-flu-prost Rx",
-   "solution night"
+   "solution night",
   ],
   "section": "9.2 Glaucoma and Drug Treatments"
  },
  {
-  "n": 394,
+  "n": 315,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -14574,12 +11707,12 @@ window.PHARM62 = [
    "(Alphagan P, Lumify, bri-MOE-ni-deen OTC, Rx",
    "solution day",
    "Qoliana)",
-   "Carbonic Anhydrase Inhibitors"
+   "Carbonic Anhydrase Inhibitors",
   ],
-  "section": "9.2 Glaucoma and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 395,
+  "n": 316,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -14622,12 +11755,12 @@ window.PHARM62 = [
    "pupil slightly by contracting the ciliary muscle, which enhances aqueous humor outflow. Beta-",
    "blockers, alpha receptor agonists, and carbonic anhydrase inhibitors interfere with the production",
    "and/or secretion of aqueous humor. Prostaglandin analogs, rho kinase inhibitor, and miotic agents",
-   "help facilitate the outflow of the aqueous humor from the anterior chamber. See Table 9.1 for a list of"
+   "help facilitate the outflow of the aqueous humor from the anterior chamber. See Table 9.1 for a list of",
   ],
-  "section": "9.2 Glaucoma and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 396,
+  "n": 317,
   "title": null,
   "body": [
    "common agents to treat glaucoma.",
@@ -14661,12 +11794,12 @@ window.PHARM62 = [
    "Eye drops are typically solutions, but a few are suspensions that should be shaken well before",
    "use. Pharmacy technicians should place auxiliary labels on suspensions reminding patients to",
    "shake well.",
-   "Side Effects"
+   "Side Effects",
   ],
-  "section": "9.2 Glaucoma and Drug Treatments"
+  "section": "common agents to treat glaucoma."
  },
  {
-  "n": 397,
+  "n": 318,
   "title": null,
   "body": [
    "Glaucoma agents are usually well tolerated. Side effects include mild stinging, tearing, itchiness,",
@@ -14703,12 +11836,12 @@ window.PHARM62 = [
    "blockers can affect heart and thyroid conditions and interfere with the drug therapies used to treat",
    "them.",
    "Alpha receptor agonists should be used with caution in patients with cardiovascular disease, impaired",
-   "kidney function, cerebrovascular disease, diabetes, or depression."
+   "kidney function, cerebrovascular disease, diabetes, or depression.",
   ],
-  "section": "9.2 Glaucoma and Drug Treatments"
+  "section": "Glaucoma agents are usually well tolerated. Side effects include mild stinging, tearing, itchiness,"
  },
  {
-  "n": 398,
+  "n": 319,
   "title": null,
   "body": [
    "Drug Interactions",
@@ -14720,12 +11853,12 @@ window.PHARM62 = [
    "medications (see Chapter 10), but only when systemically absorbed. Administering the drops only at",
    "bedtime or pinching the tear duct closed during administration and holding it closed for a few minutes",
    "afterward can reduce such absorption.",
-   "Last modified: Wednesday, 17 June 2026, 8:50 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:50 AM",
   ],
-  "section": "9.2 Glaucoma and Drug Treatments"
+  "section": "Drug Interactions"
  },
  {
-  "n": 399,
+  "n": 320,
   "title": "9.3 Chronic Dry Eye and Drug Treatments",
   "body": [
    "9.3 Chronic Dry Eye and Drug Treatments",
@@ -14749,12 +11882,12 @@ window.PHARM62 = [
    "diphenhydramine",
    "fexofenadine",
    "loratadine",
-   "anti-Parkinson benzotropine"
+   "anti-Parkinson benzotropine",
   ],
   "section": "9.3 Chronic Dry Eye and Drug Treatments"
  },
  {
-  "n": 400,
+  "n": 321,
   "title": null,
   "body": [
    "Drug Class Drug Example",
@@ -14778,12 +11911,12 @@ window.PHARM62 = [
    "meperidine",
    "morphine",
    "oxycodone",
-   "oxymorphone"
+   "oxymorphone",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "Drug Class Drug Example"
  },
  {
-  "n": 401,
+  "n": 322,
   "title": null,
   "body": [
    "Drug Class Drug Example",
@@ -14819,12 +11952,12 @@ window.PHARM62 = [
    "flor-oh-METH- ophthalmic 1–2 drops 2–4",
    "(Flarex, FML Forte, Rx",
    "oh-lone suspension times a day",
-   "FML Liquifilm)"
+   "FML Liquifilm)",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "Drug Class Drug Example"
  },
  {
-  "n": 402,
+  "n": 323,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -14866,12 +11999,12 @@ window.PHARM62 = [
    "day",
    "To instill eye drops, patients should lie down or tilt their head back, pull the lower eyelid downward,",
    "and gently squeeze the container to allow the required number of drops to fall into the eye without",
-   "touching the tip of the applicator to the eye, eyelid, eyelashes, or fingers (see Figure 9.2)."
+   "touching the tip of the applicator to the eye, eyelid, eyelashes, or fingers (see Figure 9.2).",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 403,
+  "n": 324,
   "title": null,
   "body": [
    "FIGURE 9.2 Instilling Eye Drops",
@@ -14901,12 +12034,12 @@ window.PHARM62 = [
    "cover the cost. If cost is a concern, the other agents used for dry eye may be considered.",
    "Varenicline is another therapy used for dry eyes, administered as a nasal spray. It increases tear",
    "production. It is also available as a tablet, but the oral dosage form is not used for dry eyes.",
-   "Dosage Forms and Administration"
+   "Dosage Forms and Administration",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "FIGURE 9.2 Instilling Eye Drops"
  },
  {
-  "n": 404,
+  "n": 325,
   "title": null,
   "body": [
    "Contacts must be removed before application of eye drops and left out for at least 15 minutes",
@@ -14941,12 +12074,12 @@ window.PHARM62 = [
    "absorbed. Patients may use dry-eye products in combination with other drugs, but they should not use",
    "other ophthalmic products at the same time as corticosteroids, cyclosporine, or lifitegrast without",
    "consulting their eye care specialist.",
-   "Drug Interactions"
+   "Drug Interactions",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "Contacts must be removed before application of eye drops and left out for at least 15 minutes"
  },
  {
-  "n": 405,
+  "n": 326,
   "title": null,
   "body": [
    "Artificial tears, ophthalmic cyclosporine, lifitegrast, and nasal varenicline do not interact with other",
@@ -14954,12 +12087,12 @@ window.PHARM62 = [
    "these effects and reduce use of NSAIDs, if possible, when necessary.",
    "Pharm Fact",
    "Drug interactions are rare with dry eye medications, because they aren’t systemically absorbed.",
-   "Last modified: Friday, 10 July 2026, 11:30 AM"
+   "Last modified: Friday, 10 July 2026, 11:30 AM",
   ],
-  "section": "9.3 Chronic Dry Eye and Drug Treatments"
+  "section": "Artificial tears, ophthalmic cyclosporine, lifitegrast, and nasal varenicline do not interact with other"
  },
  {
-  "n": 406,
+  "n": 327,
   "title": "9.4 Conjunctivitis and Drug Treatments",
   "body": [
    "9.4 Conjunctivitis and Drug Treatments",
@@ -14999,12 +12132,12 @@ window.PHARM62 = [
    "azithromycin az-ith-roe-MYE- ophthalmic",
    "day for 2 days, Rx",
    "(AzaSite) sin solution",
-   "then 1 drop daily"
+   "then 1 drop daily",
   ],
   "section": "9.4 Conjunctivitis and Drug Treatments"
  },
  {
-  "n": 407,
+  "n": 328,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -15042,12 +12175,12 @@ window.PHARM62 = [
    "ophthalmic 1–2 drops 2–4",
    "ofloxacin (Ocuflox) oh-FLOX-a-sin Rx",
    "solution times a day",
-   "Sulfonamide"
+   "Sulfonamide",
   ],
-  "section": "9.4 Conjunctivitis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 408,
+  "n": 329,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -15090,12 +12223,12 @@ window.PHARM62 = [
    "polymyxin B hours (max: 6 Rx",
    "pol-i-MIX-in-bee solution",
    "(generic) doses a day)",
-   "Anti-infective/Corticosteroid Combinations"
+   "Anti-infective/Corticosteroid Combinations",
   ],
-  "section": "9.4 Conjunctivitis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 409,
+  "n": 330,
   "title": null,
   "body": [
    "Common Dispensing",
@@ -15140,12 +12273,12 @@ window.PHARM62 = [
    "patients to learn a specific administration technique, which is similar to instilling eye drops and",
    "requires the same care in keeping the product sterile. Instead of a drop of liquid, the patient squeezes",
    "a continuous ribbon of ointment (roughly half an inch long) along the space between the eyeball and",
-   "lower lid (see Figure 9.3) and closes the eye for a few minutes to allow it to liquefy and dissipate."
+   "lower lid (see Figure 9.3) and closes the eye for a few minutes to allow it to liquefy and dissipate.",
   ],
-  "section": "9.4 Conjunctivitis and Drug Treatments"
+  "section": "Common Dispensing"
  },
  {
-  "n": 410,
+  "n": 331,
   "title": null,
   "body": [
    "FIGURE 9.3 Applying Eye Ointment",
@@ -15173,12 +12306,12 @@ window.PHARM62 = [
    "each patient about their allergies and document them in the patient’s record. Even topical anti-",
    "infective agents can cause serious allergic reactions, so updated allergy information is important for",
    "patient safety.",
-   "Drug Interactions"
+   "Drug Interactions",
   ],
-  "section": "9.4 Conjunctivitis and Drug Treatments"
+  "section": "FIGURE 9.3 Applying Eye Ointment"
  },
  {
-  "n": 411,
+  "n": 332,
   "title": null,
   "body": [
    "In general, ophthalmic anti-infectives do not have significant drug interactions.",
@@ -15200,12 +12333,12 @@ window.PHARM62 = [
    "the refrigerator and should receive auxiliary labels with that information. Technicians",
    "should pay close attention when dispensing these products to ensure that all necessary",
    "auxiliary labels are affixed to the packaging and easy to read.",
-   "Last modified: Thursday, 16 July 2026, 9:13 AM"
+   "Last modified: Thursday, 16 July 2026, 9:13 AM",
   ],
-  "section": "9.4 Conjunctivitis and Drug Treatments"
+  "section": "In general, ophthalmic anti-infectives do not have significant drug interactions."
  },
  {
-  "n": 412,
+  "n": 333,
   "title": "9.5 Anatomy and Physiology of the Ears",
   "body": [
    "9.5 Anatomy and Physiology of the Ears",
@@ -15231,12 +12364,12 @@ window.PHARM62 = [
    "Fluid in the semicircular canals maintains the body’s balance and orientation. Gravity pulls the fluid",
    "downward. The vestibular nerves detect this fluid movement and send signals to the brain about body",
    "position. Vertigo is a malfunction of the semicircular canals, resulting in balance problems and",
-   "dizziness."
+   "dizziness.",
   ],
   "section": "9.5 Anatomy and Physiology of the Ears"
  },
  {
-  "n": 413,
+  "n": 334,
   "title": null,
   "body": [
    "FIGURE 9.4 The Structural Components of the Ear",
@@ -15247,13 +12380,13 @@ window.PHARM62 = [
    "ear infections (see Chapter 16). Antibiotic eardrops applied to the external ear will not effectively treat",
    "these because they will not reach the intended site of action unless the tympanic membrane is",
    "ruptured.",
-   "Last modified: Wednesday, 17 June 2026, 8:54 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:54 AM",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "FIGURE 9.4 The Structural Components of the Ear"
  },
  {
-  "n": 414,
-  "title": null,
+  "n": 335,
+  "title": "9.6 Otitis (Media and Externa) and Drug Treatments",
   "body": [
    "9.6 Otitis (Media and Externa) and Drug Treatments",
    "Middle ear infection (otitis media) is most common in children. Because the eustachian tube is more",
@@ -15290,12 +12423,12 @@ window.PHARM62 = [
    "10 drops 1–",
    "ofloxacin (generic) oh-FLOX-a-sin otic solution 2 times a Rx",
    "day",
-   "Drying Agents"
+   "Drying Agents",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "9.6 Otitis (Media and Externa) and Drug Treatments"
  },
  {
-  "n": 415,
+  "n": 336,
   "title": null,
   "body": [
    "Dosage Common Dispensing",
@@ -15341,12 +12474,12 @@ window.PHARM62 = [
    "(generic) droe-KOR-ti-sone suspension",
    "Oral and Otic Antibiotics",
    "To treat otitis media, healthcare practitioners prescribe oral antibiotics (see Chapter 16) to eradicate",
-   "the infection and analgesics to relieve the pain. Analgesics may be oral (such as acetaminophen or"
+   "the infection and analgesics to relieve the pain. Analgesics may be oral (such as acetaminophen or",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "Dosage Common Dispensing"
  },
  {
-  "n": 416,
+  "n": 337,
   "title": null,
   "body": [
    "ibuprofen) or topical (such as lidocaine eardrops). To reduce antibiotic resistance, practitioners are",
@@ -15379,12 +12512,12 @@ window.PHARM62 = [
    "Drug Interactions",
    "In general, otic antibiotics do not have significant drug interactions.",
    "Topical Otic Preparations",
-   "Treating external ear infections calls for removing moisture, wax, and any bacteria or fungi from the"
+   "Treating external ear infections calls for removing moisture, wax, and any bacteria or fungi from the",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "ibuprofen) or topical (such as lidocaine eardrops). To reduce antibiotic resistance, practitioners are"
  },
  {
-  "n": 417,
+  "n": 338,
   "title": null,
   "body": [
    "ear canal. Topical otic preparations are necessary, as oral administration would not reach the desired",
@@ -15415,12 +12548,12 @@ window.PHARM62 = [
    "Special instructions should be given to patients who have tubes in their ears. They should only",
    "use suspensions and be extra careful to keep otic preparations sterile to prevent introducing",
    "infection in the ears.",
-   "Side Effects"
+   "Side Effects",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "ear canal. Topical otic preparations are necessary, as oral administration would not reach the desired"
  },
  {
-  "n": 418,
+  "n": 339,
   "title": null,
   "body": [
    "Side effects from the instillation of otic drying agents and earwax removers are rare.",
@@ -15435,12 +12568,12 @@ window.PHARM62 = [
    "removers.",
    "• In general, otic drying agents and earwax removers do not have significant drug interactions.",
    "• Lidocaine drops should not be used in children younger than two.",
-   "Last modified: Wednesday, 17 June 2026, 8:56 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:56 AM",
   ],
-  "section": "9.5 Anatomy and Physiology of the Ears"
+  "section": "Side effects from the instillation of otic drying agents and earwax removers are rare."
  },
  {
-  "n": 419,
+  "n": 340,
   "title": "9.7 Complementary and Alternative Therapies",
   "body": [
    "9.7 Complementary and Alternative Therapies",
@@ -15457,8 +12590,2875 @@ window.PHARM62 = [
    "Olive oil is an ingredient in some natural otic products used to soften earwax to help remove it from",
    "the ears. Docusate sodium, a common stool softener, is combined with olive oil as a base and applied",
    "in the ear to soften earwax.",
-   "Last modified: Wednesday, 17 June 2026, 8:56 AM"
+   "Last modified: Wednesday, 17 June 2026, 8:56 AM",
   ],
   "section": "9.7 Complementary and Alternative Therapies"
- }
+ },
+ {
+  "n": 341,
+  "title": "10.1 Anatomy and Physiology of the Cardiovascular System",
+  "body": [
+   "10.1 Anatomy and Physiology of the Cardiovascular System",
+   "The cardiovascular system circulates blood throughout the body (see Figure 10.1) and is responsible",
+   "for bringing oxygen and nutrients to tissues and carrying away carbon dioxide and toxic by-products.",
+   "Also known as the circulatory system, it is composed of the heart and blood vessels (arteries, veins,",
+   "and capillaries). Without a properly functioning cardiovascular system, human life is not sustainable.",
+   "The heart pumps blood to the body through arteries and veins. An artery carries blood away from the",
+   "heart to the body. A vein carries blood from tissues back to the heart.",
+   "FIGURE 10.1 Overview of the Cardiovascular System",
+   "The cardiovascular system includes the heart, arteries, veins, and",
+   "capillaries.",
+   "Olga Bolbot/Shutterstock.com",
+   "The path that the blood takes through the body ensures that it carries deoxygenated blood to the",
+   "lungs, where gas exchange occurs, and that the freshly oxygenated blood is then delivered to other",
+   "tissues in the body (see Figure 10.2). A capillary is a tiny blood vessel that exchanges critical fluids,",
+   "gases, and nutrients between the blood and body tissues. For additional information on gas exchange,",
+   "see Chapter 11.",
+  ],
+  "section": "10.1 Anatomy and Physiology of the Cardiovascular System"
+ },
+ {
+  "n": 342,
+  "title": null,
+  "body": [
+   "FIGURE 10.2 Blood Flow through the Cardiovascular System",
+   "Oxygenated blood is depicted in red; blood returning from the body, in",
+   "need of oxygen, is shown in blue.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "The heart is a hollow organ that has three functional parts: the cardiac muscle (also called the",
+   "myocardium or heart muscle), which contracts to pump blood out of the heart and maintain blood flow",
+   "through the body; the conduction system, which consists of cardiac muscle cells and conducting",
+   "fibers that coordinate contraction; and blood supply, which is pumped in and out of each chamber.",
+   "The heart is divided into four chambers. These chambers, each named for its location within the heart,",
+   "are the right atrium, left atrium, right ventricle, and left ventricle (see Figure 10.3). The atria receive the",
+   "blood that is brought to the heart from the veins, and the ventricles pump the blood out through the",
+   "arteries. The arteries direct blood to the lungs or other body tissues.",
+   "The heart both contracts (effectively pumping blood) and relaxes (fills with blood). Systole refers to",
+   "the period during which the heart is contracting and actively pumping blood. Diastole describes the",
+   "period when the cardiac muscle relaxes, allowing blood to passively flow into the heart and fill its",
+   "chambers. Valves within the heart prevent blood from flowing in the wrong direction.",
+  ],
+  "section": "FIGURE 10.2 Blood Flow through the Cardiovascular System"
+ },
+ {
+  "n": 343,
+  "title": null,
+  "body": [
+   "FIGURE 10.3 Internal Structures of the Heart",
+   "The heart is an organ with four chambers: the upper chambers are the",
+   "right atrium and left atrium, and the lower chambers are the right",
+   "ventricle and left ventricle.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "Cardiac Contractility",
+   "A normal heartbeat happens because the heart has a built‑in electrical system called the cardiac",
+   "conduction system. Each beat starts in the sinoatrial (SA) node, the heart’s natural pacemaker. The",
+   "cells in the SA node are normally polarized, meaning the inside of the cell is more negative than the",
+   "outside.",
+   "A heartbeat begins when ion channels open and let sodium and calcium ions into the cell, making the",
+   "inside more positive (depolarization). Then other channels open to let potassium leave the cell,",
+   "returning the inside to negative (repolarization).",
+   "Name Exchange",
+   "Nexterone and Pacerone are brand names for the generic drug amiodarone, which treats heart",
+   "arrhythmias; it works by blocking potassium channels.",
+   "This change in charge creates an action potential, the electrical signal that causes the heart muscle to",
+   "contract. The signal moves through the conduction system and into the heart muscle cells, called",
+   "myocardial contractile cells. These cells also start out polarized. When the signal reaches them, they",
+   "quickly depolarize as sodium enters, then stay slightly positive for a short time as calcium enters.",
+   "They repolarize when potassium leaves.",
+   "If these ion flows were the only things happening, the cells would collect too much sodium and",
+   "calcium and lose potassium. To keep the balance, pumps in the cell membrane constantly use energy",
+   "to move sodium and calcium out of the cell and potassium back in.",
+   "From the SA node, the electrical signal spreads through the atria and then to the atrioventricular (AV)",
+   "node. After a short delay—allowing the atria to contract first—the signal moves through the bundle of",
+   "His, down the right and left bundle branches, and into the Purkinje fibers. These fibers carry the signal",
+   "up through the ventricles, causing the lower chambers of the heart to contract; see Figure 10.4.",
+  ],
+  "section": "FIGURE 10.3 Internal Structures of the Heart"
+ },
+ {
+  "n": 344,
+  "title": null,
+  "body": [
+   "At rest, the SA node sends out 60–100 signals per minute, which determines the heart rate (HR),",
+   "measured in beats per minute (BPM). HR is often checked by taking a pulse at the carotid artery in the",
+   "neck or the radial artery at the wrist.",
+   "FIGURE 10.4 Conduction System of the Heart",
+   "Heartbeat is regulated by the conduction system, which initiates",
+   "impulses and conducts them throughout the heart. The numbers",
+   "represent the order in which the electrical signals travel through the",
+   "heart.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "Blood Pressure",
+   "Blood pressure (BP) describes the force of blood in the circulatory system and is maintained by",
+   "various feedback mechanisms. It is a function of capacitance, cardiac output, peripheral vascular",
+   "resistance, and the renin-angiotensin system:",
+   "• Capacitance: the amount of blood held in the veins and venules (small veins that collect blood",
+   "from capillaries)",
+   "• Cardiac output (CO): the force and volume of blood coming from the heart",
+   "• Peripheral vascular resistance (PVR): the degree to which the blood vessels, particularly small",
+   "vessels (arterioles), are constricted or relaxed",
+   "• Renin-angiotensin aldosterone system: the feedback mechanism that is regulated primarily by",
+   "the kidneys and balances fluid volume and vessel constriction",
+   "Practice Tip",
+  ],
+  "section": "At rest, the SA node sends out 60–100 signals per minute, which determines the heart rate (HR),"
+ },
+ {
+  "n": 345,
+  "title": null,
+  "body": [
+   "BP is a commonly used abbreviation for blood pressure.",
+   "The sympathetic nervous system, part of the central nervous system, also plays a role in BP regulation",
+   "by influencing PVR and the renin-angiotensin system. Figure 10.5 illustrates the complex feedback",
+   "mechanisms that work together to balance BP.",
+   "FIGURE 10.5 Maintaining Blood Pressure",
+   "Blood pressure is maintained by a variety of mechanisms.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "If blood vessels are constricted, causing increased PVR, the heart has to work harder to maintain the",
+   "same CO to keep BP stable. Therefore, constriction (narrowing) or dilation (widening) of blood",
+   "vessels raises or lowers BP, respectively. High BP is often caused by elevated PVR. Stress on the heart",
+   "from high BP may cause cardiac disease. High BP also affects vital organs and can result in kidney",
+   "failure and stroke. Sympathetic nerves in the autonomic nervous system regulate that multifaceted",
+   "system. Alterations in any one of the compensatory checks and balances in the feedback",
+   "mechanisms that maintain BP can cause hypertension. Losing large amounts of blood lowers BP to",
+   "dangerous levels. If BP falls low enough, the patient may go into shock, when vital organs are not",
+   "supplied with blood and begin to shut down.",
+   "BP is expressed as the systolic BP reading, which measures the pressure when the heart contracts",
+   "and ejects blood (systole), and the diastolic BP reading, which measures the pressure when the heart",
+   "relaxes and fills (diastole). CO is the major determinant of systolic pressure, which is the product of",
+   "CO and PVR. Diastolic pressure is related to the volume of venous blood return. Both readings are in",
+   "millimeters of mercury (abbreviated mm Hg)—that is, the height of a mercury column whose weight",
+   "offsets the pressure. The reading is stated as systolic over diastolic pressure; measurements of 120",
+   "mm Hg systolic and 80 mm Hg diastolic are written 120/80 and read as 120 over 80. A BP of 120/80 is",
+   "often considered normal.",
+   "Last modified: Wednesday, 17 June 2026, 9:09 AM",
+  ],
+  "section": "BP is a commonly used abbreviation for blood pressure."
+ },
+ {
+  "n": 346,
+  "title": "10.2 Hypertension and Drug Treatments",
+  "body": [
+   "10.2 Hypertension and Drug Treatments",
+   "Hypertension, defined as elevated BP, affects nearly half of all US adults (approximately 120 million",
+   "people) according to the CDC. Because it usually causes no noticeable symptoms, damage to vital",
+   "organs, such as the heart, kidneys, eyes, and brain, can occur silently. Hypertension greatly increases",
+   "the risk of heart disease, stroke, heart failure (HF), and kidney disease and remains a major",
+   "contributor to cardiovascular mortality—one reason it continues to be known as the “silent killer.”",
+   "Practice Tip",
+   "Hypertension may be abbreviated on prescriptions and in medical records as HTN.",
+   "The underlying basis of most hypertension cases is unknown, although family history, cigarette",
+   "smoking, and diet and lifestyle choices are definite factors. This type, of unknown cause, is known as",
+   "primary or essential hypertension. Other factors that may contribute to hypertension include kidney",
+   "disease; obesity; adrenal tumors; sleep apnea; and medications, such as oral contraceptives,",
+   "corticosteroids, nonsteroidal anti-inflammatory drugs (NSAIDs), decongestants, and appetite",
+   "suppressants. When the source, or cause, of the hypertension is identified, it is known as secondary",
+   "hypertension.",
+   "Hypertension is diagnosed when systolic, diastolic, or both BP values are elevated. According to the",
+   "2025 joint American College of Cardiology and American Heart Association hypertension guideline,",
+   "the following BP categories exist:",
+   "• Normal: <120/<80 mm Hg",
+   "• Elevated: 120–129/<80 mm Hg",
+   "• Stage 1 hypertension: 130–139/80–89 mm Hg",
+   "• Stage 2 hypertension: ≥140/≥90 mm Hg",
+   "These guidelines emphasize lifestyle changes (including a heart‑healthy diet, physical activity, sodium",
+   "reduction, and complete abstinence from alcohol), early detection, and individualized treatment a",
+   "cardiovascular risk calculator. Medication therapy is recommended for patients who meet certain",
+   "treatment thresholds. Key changes in the 2025 guideline include the following:",
+   "• Patients with a history of cardiovascular events (e.g., myocardial infarction) should receive",
+   "treatment when BP is ≥130/≥80 mm Hg.",
+   "• Patients without cardiovascular disease should receive medication when their 10‑year",
+   "cardiovascular disease risk is ≥7.5% (revised from 10% in 2017) and BP is ≥130/≥80 mm Hg.",
+   "Managing hypertension typically requires more than one medication. Common drug classes include",
+   "angiotensin-converting enzyme (ACE) inhibitors, angiotensin receptor blockers (ARBs), calcium",
+   "channel blockers, and thiazide diuretics. Less common therapies include beta-blockers,",
+   "alpha‑blockers, and direct renin inhibitors. See Table 10.1 for a list of agents in each of these classes",
+   "that are used to treat hypertension. Newer therapies—such as GLP‑1 receptor agonists for patients",
+   "who also have overweight or obesity—may be added in select cases (see Chapter 13).",
+  ],
+  "section": "10.2 Hypertension and Drug Treatments"
+ },
+ {
+  "n": 347,
+  "title": null,
+  "body": [
+   "TABLE 10.1 Common Agents for Hypertension",
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosage Status",
+   "ACE Inhibitors",
+   "benazepril (Lotensin) ben-AZ-eh-pril tablet 5–40 mg a day Rx",
+   "captopril KAP-toe-pril tablet 25–100 mg a day Rx",
+   "enalapril (Epaned, e-NAL-a-pril oral solution, 5–20 mg a day Rx",
+   "Vasotec) tablet",
+   "enalaprilat e-NAL-a-pril-at injection 1.25 mg every 6 Rx",
+   "hr",
+   "fosinopril foe-SIN-oh-pril tablet 10–40 mg a day Rx",
+   "lisinopril (Prinivil, lyse-IN-oh-pril oral solution, 5–40 mg a day Rx",
+   "Qbrelis, Zestril) tablet",
+   "perindopril (Aceon) per-IN-doe-pril tablet 4–16 mg a day Rx",
+   "quinapril (Accupril) KWIN-a-pril tablet 10–80 mg a day Rx",
+   "ramipril (Altace) RA-mi-pril capsule 2.5–20 mg a day Rx",
+   "trandolapril (Mavik) tran-DOE-la-pril tablet 1–4 mg a day Rx",
+   "Angiotensin Receptor Blockers (ARBs)",
+   "azilsartan (Edarbi) ay-zil-SAR-tan tablet 40–80 mg a day Rx",
+   "candesartan kan-de-SAR-tan tablet 8–32 mg 1–2 Rx",
+   "(Atacand) times a day",
+   "irbesartan (Avapro) ir-be-SAR-tan tablet 75–300 mg a day Rx",
+   "losartan (Cozaar) loe-SAR-tan tablet 25–100 mg a day Rx",
+   "olmesartan (Benicar) ohl-me-SAR-tan tablet 20–40 mg a day Rx",
+   "telmisartan tel-me-SAR-tan tablet 20–80 mg a day Rx",
+   "(Micardis)",
+   "valsartan (Diovan) val-SAR-tan tablet 80–320 mg a day Rx",
+   "Calcium Channel Blockers",
+   "Dihydropyridine Agents",
+  ],
+  "section": "TABLE 10.1 Common Agents for Hypertension"
+ },
+ {
+  "n": 348,
+  "title": null,
+  "body": [
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosage Status",
+   "amlodipine (Katerzia, am-LOE-di-peen oral 5–10 mg a day Rx",
+   "Norvasc) suspension,",
+   "tablet",
+   "felodipine (Plendil) fe-LOE-di-peen tablet 2.5–10 mg a day Rx",
+   "isradipine iz-RAD-i-peen capsule 5–20 mg a day Rx",
+   "nicardipine (Cardene) nye-KAR-di- capsule, IV: 0.5–2.2 mg/hr Rx",
+   "peen injection continuous",
+   "infusion",
+   "PO: 20–40 mg 3",
+   "times a day",
+   "nifedipine (Adalat CC, nye-FED-i-peen capsule, 30–120 mg a day Rx",
+   "Afeditab, Afeditab CR, tablet",
+   "Nifediac, Procardia,",
+   "Procardia XL)",
+   "nisoldipine (Sular) nye-SOLE-di- tablet 8.5–34 mg a day Rx",
+   "peen",
+   "Nondihydropyridine Agents",
+   "diltiazem (Cardizem, dil-TYE-a-zem capsule, IV: 20–25 mg Rx",
+   "Cardizem CD, injection, infused over 2",
+   "Cardizem LA, Cartia tablet min or 5–10 mg/",
+   "XT, Dilt-XR, Dilacor hr continuous",
+   "XR, Matzim LA, Tatzia infusion for 24 hr",
+   "XT, Tiadylt ER, Tiazac) PO: 180–240 mg",
+   "a day",
+   "verapamil (Calan, ver-AP-a-mil capsule, IV: 5–10 mg Rx",
+   "Verelan) injection, infused over 2–3",
+   "tablet min",
+   "PO: 240–320 mg",
+   "a day",
+   "Beta-Blockers",
+   "Cardioselective Beta-Blockers",
+   "acebutolol (Sectral) a-se-BYOO-toe- capsule 400–800 mg a Rx",
+   "lawl day",
+   "atenolol (Tenormin) a-TEN-oh-lawl tablet 50–100 mg a day Rx",
+   "betaxolol be-TAX-oh-lawl tablet 10–20 mg a day Rx",
+  ],
+  "section": "Dosage Common Dispensing"
+ },
+ {
+  "n": 349,
+  "title": null,
+  "body": [
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosage Status",
+   "bisoprolol (Zebeta) bis-OH-proe- tablet 5–20 mg a day Rx",
+   "lawl",
+   "esmolol (Brevibloc) ES-moe-lawl injection weight based Rx",
+   "metoprolol me-TOE-proe- injection, oral IV: 2.5–15 mg a Rx",
+   "(Kaspargo, Lopressor, lawl solution, day",
+   "Toprol-XL) sprinkle, PO IR (tartrate):",
+   "tablet 100–450 mg a",
+   "day",
+   "PO XR",
+   "(succinate): 50–",
+   "100 mg a day",
+   "nebivolol (Bystolic) neh-BIV-oh-lawl tablet 5–20 mg a day Rx",
+   "Nonselective Beta-Blockers",
+   "carvedilol (Coreg, KAR-ve-dil-ole capsule, 6.25–80 mg a Rx",
+   "Coreg CR) tablet day",
+   "labetalol la-BET-a-lawl injection, IV: 50–200 mg a Rx",
+   "tablet day",
+   "PO: 100–400 mg",
+   "2 times a day",
+   "nadolol (Corgard) naye-DOE-lawl tablet 40–320 mg a day Rx",
+   "propranolol (Inderal proe-PRAN-oh- capsule, dose and Rx",
+   "LA, Inderal XL, lawl injection, oral frequency vary",
+   "InnoPran XL) solution, depending on",
+   "tablet indication and",
+   "use",
+   "sotalol (Betapace, SOE-ta-lawl oral solution, 80–160 mg 2 Rx",
+   "Sorine, Sotylize) tablet times a day",
+   "timolol TYE-moe-lawl tablet 10–40 mg 2 Rx",
+   "times a day",
+   "Direct Renin Inhibitor",
+   "aliskiren (Tekturna) a-lis-KYE-ren tablet 150–300 mg a Rx",
+   "day",
+   "Alpha-Blockers (discussed in Chapter 15)",
+   "Thiazide Diuretics (discussed in Chapter 15)",
+  ],
+  "section": "Dosage Common Dispensing"
+ },
+ {
+  "n": 350,
+  "title": null,
+  "body": [
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosage Status",
+   "Vasodilators",
+   "hydralazine high-DRAL-uh- injection, PO: 100–200 mg Rx",
+   "zeen tablet a day divided in",
+   "3–4 doses IM/IV:",
+   "10–20 mg every",
+   "4 to 6 hr PRN",
+   "Angiotensin-Converting Enzyme (ACE) Inhibitors",
+   "An ACE inhibitor is a drug class that regulates BP through the renin-angiotensin system. Renin is an",
+   "enzyme produced in the kidneys that is converted in the bloodstream to angiotensin I, which ACE",
+   "converts to angiotensin II. Angiotensin II is a potent vasoconstrictor (agent that narrows blood",
+   "vessels) in the body. By blocking the conversion to angiotensin II, ACE inhibitors result in blood vessel",
+   "relaxation. This, in turn, lowers vascular resistance and overall BP.",
+   "Safety Alert",
+   "The brand name Accupril (an ACE inhibitor) can be easily confused with AcipHex, a drug used",
+   "for heartburn. Technicians should exercise caution when selecting the correct medication.",
+   "In addition to hypertension, ACE inhibitors are used for angina (sudden attacks of chest pain),",
+   "myocardial infarction (MI; a heart attack), HF, and kidney disease. They are typically used long term.",
+   "Dosage Forms and Administration",
+   "They come in oral tablets and capsules. Enalaprilat is available in an injectable form and administered",
+   "intravenously. It should be infused over five minutes.",
+   "Side Effects",
+   "A persistent cough is one of the most common side effects. It is believed that ACE inhibitors cause it",
+   "by impeding the breakdown of bradykinin (a hormone that acts in the vasodilation of small arterioles).",
+   "The resulting dry and unproductive cough can be extremely annoying. As a result, adherence may be",
+   "poor. The most dangerous side effect is angioedema. It most commonly presents as swelling of the",
+   "face and tongue, which may begin a few hours after beginning therapy or not occur for several years.",
+   "ACE inhibitors may cause dizziness, especially during the first few days. The patient should be told to",
+   "stand up slowly to prevent orthostatic hypotension (lowering of BP upon standing). Potassium levels",
+   "are increased, and patients are usually instructed to avoid salt substitutes, which often contain",
+   "potassium. Protein in the urine, taste changes, and low white blood cell (WBC) count (leukopenia) are",
+   "other adverse effects.",
+   "Put Down Roots",
+  ],
+  "section": "Dosage Common Dispensing"
+ },
+ {
+  "n": 351,
+  "title": null,
+  "body": [
+   "ACE inhibitors are identified by the drug stem -pril in the generic name. The mnemonic device",
+   "CAPTOPRIL, also a generic name for an ACE inhibitor, can help you remember adverse effects of",
+   "the drug class.",
+   "C = Cough (side effect)",
+   "A = Angioedema (side effect)",
+   "P = Proteinuria (side effect)",
+   "T = Taste changes (side effect)",
+   "O = Orthostatic hypotension (side effect)",
+   "P = Pregnancy (contraindication)",
+   "R = Renal failure (contraindication)",
+   "I = Increased potassium (side effect)",
+   "L = Leukopenia (side effect)",
+   "Contraindications",
+   "They should not be used in patients who have experienced angioedema with previous use. Other",
+   "contraindications include idiopathic (of unknown origin) or hereditary angioedema and concomitant",
+   "use with aliskiren in patients with diabetes mellitus.",
+   "Pregnant patients should not take ACE inhibitors, because they can cause severe birth defects. ACE",
+   "inhibitors carry a boxed warning for this contraindication. Patients with a kidney condition called",
+   "bilateral renal artery stenosis also should not take ACE inhibitors, because the kidneys could shut",
+   "down.",
+   "Cautions and Considerations",
+   "They carry boxed warnings for injury and death to a developing fetus and should not be used by",
+   "patients who are or trying to become pregnant. In rare instances, hypotension, or low BP, can occur; it",
+   "can happen dramatically, sometimes on the first dose. Careful monitoring is necessary when a patient",
+   "starts taking an ACE inhibitor. In some cases, the first dose may be given in the prescriber’s office, so",
+   "the patient’s BP can be monitored for drastic drops.",
+   "Safety Alert",
+   "ACE inhibitors are contraindicated in pregnancy and carry boxed warnings for the risk injury or",
+   "death to a developing fetus.",
+   "Hyperkalemia, or an elevated potassium level, is another rare but serious side effect. It tends to occur",
+   "when patients are also taking potassium-sparing diuretics, such as spironolactone. Periodic blood",
+   "tests for potassium levels should be conducted.",
+  ],
+  "section": "ACE inhibitors are identified by the drug stem -pril in the generic name. The mnemonic device"
+ },
+ {
+  "n": 352,
+  "title": null,
+  "body": [
+   "Patients who take also diuretics should be warned against taking potassium supplements.",
+   "Patients who have kidney problems (other than bilateral renal artery stenosis) can take ACE inhibitors,",
+   "but doses are adjusted downward.",
+   "Drug Interactions",
+   "Drugs with hypotensive effects should be used cautiously. Other drugs that have hyperkalemic side",
+   "effects (such as spironolactone) may enhance similar side effects from ACE inhibitors. ACE inhibitors",
+   "should not be used with ARBs because of possible increased adverse effects and be given with",
+   "caution to patients taking lithium.",
+   "Angiotensin Receptor Blockers (ARBs)",
+   "An angiotensin receptor blocker (ARB) is a type of agent used to treat hypertension and may be an",
+   "acceptable alternative for patients who cannot tolerate ACE inhibitors.",
+   "Put Down Roots",
+   "ARBs are identified by the drug stem -sartan in the generic name.",
+   "ARBs work by binding to the same receptors to which angiotensin II binds. Instead of stimulating",
+   "vasoconstriction, as angiotensin II does, ARBs block these receptors, thereby preventing constriction",
+   "and causing blood vessels to relax, which lowers BP. ARBs do not cause bradykinin buildup, as ACE",
+   "inhibitors do, so coughing is not a typical side effect.",
+   "ARBs are used for hypertension and other indications. However, not all ARBs have the same",
+   "indications. Table 10.2 identifies indications for common ARBs.",
+   "TABLE 10.2 Common ARBs and Their Indications",
+   "Generic (Brand) Indications",
+   "azilsartan (Edarbi) hypertension",
+   "candesartan (Atacand) hypertension, heart failure",
+   "irbesartan (Avapro) hypertension, diabetic nephropathy",
+   "losartan (Cozaar) hypertension, diabetic nephropathy, stroke risk reduction",
+   "olmesartan (Benicar) hypertension",
+   "telmisartan (Micardis) hypertension, cardiovascular risk reduction",
+   "valsartan (Diovan) hypertension, HF, post-MI",
+  ],
+  "section": "Patients who take also diuretics should be warned against taking potassium supplements."
+ },
+ {
+  "n": 353,
+  "title": null,
+  "body": [
+   "Dosage Forms and Administration",
+   "ARBs are available in tablet dosage forms for oral consumption. ARBs with special dosing and",
+   "administration needs are noted here.",
+   "Azilsartan (Edarbi) is sensitive to moisture and light and must be dispensed and stored in the original",
+   "bottle. Candesartan (Atacand) is only available as a tablet. However, an oral suspension using tablets",
+   "can be extemporaneously compounded for children or patients unable to swallow solids. Olmesartan",
+   "(Benicar) is a selective ARB. It is a prodrug that is converted to its active form during absorption in the",
+   "GI tract. Telmisartan (Micardis) has the longest half-life of all the ARBs. It is sensitive to moisture and",
+   "provided by the manufacturer in a foil blister pack. Because of this sensitivity, the tablet cannot be cut",
+   "in half. Pharmacy technicians should be aware that telmisartan will lose potency when the pack is",
+   "opened.",
+   "Side Effects",
+   "Common side effects include headache, dizziness, fatigue, and mild diarrhea. Dizziness occurs most",
+   "frequently in patients who also have HF. Patients may experience hypotension, decreased WBCs, and",
+   "hepatitis.",
+   "Contraindications",
+   "ARBs are contraindicated in patients with diabetes mellitus who are taking aliskiren.",
+   "Pregnant patients should not take ARBs, because they can cause severe birth defects; they have a",
+   "boxed warning for this contraindication.",
+   "Cautions and Considerations",
+   "ARBs should not be used during pregnancy. If pregnancy is detected, ARBs should be discontinued as",
+   "soon as possible. They have a boxed warning for causing injury or death to the developing fetus.",
+   "Patients taking diuretics along with ARBs may experience hypotension. Patients should be careful not",
+   "to get up too quickly from a sitting or lying position until they know how these drugs affect them.",
+   "Dizziness, fainting, and falling down may be signs of hypotension. Patients with kidney or liver",
+   "impairment may need special dosing and monitoring if they are to take these medications.",
+   "Drug Interactions",
+   "Drugs with hypotensive effects may enhance the hypotensive effects of ARBs. ARBs may enhance the",
+   "adverse effects of ACE inhibitors. Potassium supplements and potassium-sparing diuretics",
+   "(spironolactone) may cause hyperkalemia when combined with ARBs. Pimozide concentrations may",
+   "be increased by irbesartan and losartan. Telmisartan may enhance the adverse effects of ramipril.",
+  ],
+  "section": "Dosage Forms and Administration"
+ },
+ {
+  "n": 354,
+  "title": null,
+  "body": [
+   "Name Exchange",
+   "Boxed warnings are also referred to as black box warnings.",
+   "Calcium Channel Blockers",
+   "The calcium channel blocker drug class treats hypertension alone or in combination with other drugs",
+   "and may also be used for other cardiac conditions, such as HF and arrhythmias (any deviation from",
+   "normal sinus rhythm).",
+   "Safety Alert",
+   "Cardene can look (or sound) like Cardizem (diltiazem) or codeine.",
+   "A calcium channel blocker prevents calcium from entering the cells of the heart and arteries; calcium",
+   "normally causes the heart to contract more strongly, so the result is decreased heart contractility.",
+   "Blocking the entrance of calcium to vasculature cells also results in the relaxation of blood vessels,",
+   "increasing blood flow, which increases oxygen delivery throughout the body. The combination of these",
+   "effects decreases the oxygen demands of heart muscle tissue and increases the supply of oxygen.",
+   "Put Down Roots",
+   "Generic calcium channel blockers in the subclass of dihydropyridine can be identified with the",
+   "drug stem -dipine.",
+   "Calcium channel blockers are categorized as dihydropyridine or nondihydropyridine. Dihydropyridine",
+   "ones are first-line therapy for hypertension. A dihydropyridine calcium channel blocker reduces BP by",
+   "dilating the arterioles, which decreases energy consumption, oxygen requirements, and PVR to blood",
+   "flow.",
+   "Nondihydropyridine calcium channel blockers are commonly used to treat arrhythmias, particularly",
+   "supraventricular tachyarrhythmias (rapid, irregular beats). They slow conduction through the AV node,",
+   "slow SA node action, and relax coronary artery smooth muscle. They are used to control fast",
+   "ventricular rates in patients with atrial flutter or atrial fibrillation, two types of abnormal heart rhythms.",
+   "Dosage Forms and Administration",
+   "Calcium channel blockers are available in oral and injectable dosage forms. Some come in extended-",
+   "release (ER) forms that need to be taken just once a day. These products should be swallowed whole,",
+   "not crushed or chewed, which alters the release mechanism and could result in drastically lowered BP",
+   "because the entire large dose could be released at once.",
+   "Patients should be warned that some of the ER dosage forms (such as some oral forms of verapamil)",
+   "work by releasing the drug from a capsule or tablet called a ghost pill while in the digestive system.",
+  ],
+  "section": "Name Exchange"
+ },
+ {
+  "n": 355,
+  "title": null,
+  "body": [
+   "The ghost pill casing then moves through the GI tract and appears in patients’ stool. Patients should",
+   "be assured that although they may see the casing in their stool, the medication was absorbed by the",
+   "body.",
+   "Side Effects",
+   "Side effects include bradycardia (slowed HR), hypotension, heart block, cardiac failure, nausea,",
+   "constipation, headache, dizziness, and fatigue, all of which lead to poor adherence. Many patients feel",
+   "worse initially, especially with symptoms such as dizziness, fatigue, or constipation, and may",
+   "misinterpret these effects as the medication “not helping.” The most common side effect is",
+   "constipation. Some patients experience drowsiness when they begin therapy. Some of these drugs",
+   "should be taken with food, and caffeine should be limited.",
+   "Contraindications",
+   "Felodipine and nisoldipine should not be used in patients with a hypersensitivity to other calcium",
+   "channel blockers. Nicardipine should not be used in patients with aortic stenosis. Nifedipine is",
+   "contraindicated in patients with cardiogenic shock or acute MI.",
+   "Contraindications to diltiazem include sick sinus syndrome, second- or third-degree atrioventricular",
+   "(AV) block, severe hypotension, acute MI, and pulmonary congestion. Contraindications to verapamil",
+   "include severe left ventricular dysfunction, hypotension, cardiogenic shock, sick sinus syndrome,",
+   "second- or third-degree AV block, Wolff-Parkinson-White syndrome, and Lown-Ganong-Levine",
+   "syndrome. The IV form of verapamil is also contraindicated with concurrent use of beta-blockers and",
+   "in patients with ventricular tachycardia.",
+   "Amlodipine and isradipine do not have contraindications.",
+   "Cautions and Considerations",
+   "Some cause fluid retention (edema) and heart palpitations. To balance the positive and negative",
+   "effects on the heart, healthcare practitioners closely monitor patients.",
+   "Safety Alert",
+   "Cardura (doxazosin, an alpha-blocker) and Cardene (nicardipine, a calcium channel blocker) can",
+   "also be misread for each other.",
+   "Drug Interactions",
+   "Additive or increased adverse effects occur when calcium channel blockers are used concurrently",
+   "with beta-blockers. Calcium channel blockers may increase digoxin levels.",
+   "Azole antifungals may increase concentrations of amlodipine, felodipine, isradipine, and nifedipine.",
+   "Diltiazem and verapamil may result in altered drug levels and increased toxicity in lithium-using",
+   "patients. Diltiazem, when used with amiodarone, may result in cardiotoxicity. Nafcillin decreases the",
+   "effectiveness of nifedipine. Verapamil may increase tolvaptan concentrations.",
+  ],
+  "section": "The ghost pill casing then moves through the GI tract and appears in patients’ stool. Patients should"
+ },
+ {
+  "n": 356,
+  "title": null,
+  "body": [
+   "Beta-Blockers",
+   "In response to increased anxiety, physical activity, or emotional stress, the sympathetic nervous",
+   "system causes the release of catecholamines (the class of neurotransmitters that includes",
+   "epinephrine and norepinephrine). These stimulate specific receptors (such as alpha receptors and",
+   "beta receptors), which have different effects throughout the body. For example, beta-1 receptors (see",
+   "Chapter 7) increase HR and contractile force. A beta-blocker is a drug that competes with",
+   "catecholamines for beta receptor binding sites. By preventing catecholamines from binding to the",
+   "receptors, beta-blockers inhibit normal sympathetic effects. If a beta-blocker prevented",
+   "catecholamine binding to beta-1 receptors, the outcome would be reduced HR and contractile force.",
+   "Put Down Roots",
+   "Beta-blockers are identified by the drug stem -olol in the generic name.",
+   "Beta-blockers typically exert action on two types of beta receptors: beta-1 and beta-2 (see Chapter 7).",
+   "Beta-1 receptors are found primarily in the heart and kidneys. Activation of beta-1 receptors in the",
+   "heart ultimately lead to increased HR and contractility. Beta-1 receptor activation in the kidneys leads",
+   "to the release of renin, which increases BP. Beta-2 receptors are found primarily in the lungs.",
+   "Activation on beta-2 receptors in the lungs leads to relaxation. In choosing a drug for the heart, a drug",
+   "with more beta-1 than beta-2 receptor blockage may be preferred because beta-1 receptors are",
+   "associated with cardiovascular function. Beta-blockers that are more selective for beta-1 than beta-2",
+   "receptors are referred to as cardioselective beta-blockers. Drugs that block beta-2 receptors can",
+   "adversely affect respiration in patients with asthma, chronic obstructive pulmonary disease (COPD), or",
+   "other respiratory problems.",
+   "Practice Tip",
+   "Metoprolol comes in various oral dosage forms. The tartrate form is an immediate-release (IR)",
+   "tablet that is best taken with food. The succinate form is an ER tablet to be taken with or without",
+   "food. The two forms cannot be interchanged without prescriber approval.",
+   "Beta-blockers may be used to treat hypertension, but they are also used for angina (chest pain or",
+   "discomfort). Angina, atrial fibrillation, HF, tachycardia associated with operations, MI, and arrhythmias",
+   "are cardiac-related indications for specific beta-blockers. Noncardiac indications for beta-blockers",
+   "include migraine prevention, glaucoma, hyperthyroidism, and essential tremors.",
+   "Dosage Forms and Administration",
+   "Most beta-blockers are available in oral formulations. Injectable beta-blockers are typically reserved",
+   "for emergent situations (such as arrhythmias and intraoperative tachycardia). Esmolol (Brevibloc) is a",
+   "beta-1 selective beta-blocker available in an intravenous (IV) dosage form only. Metoprolol (Kaspargo,",
+   "Lopressor, Toprol-XL), propranolol (Inderal LA, Inderal XL, InnoPran XL), and labetalol are available in",
+   "oral and IV forms. Pharmacy technicians should be aware that an IV dose of metoprolol is much",
+   "smaller than an oral dose.",
+   "Doses are typically titrated (meaning they begin low and are slowly increased). This decreases the risk",
+  ],
+  "section": "Beta-Blockers"
+ },
+ {
+  "n": 357,
+  "title": null,
+  "body": [
+   "of adverse effects, especially orthostatic hypotension.",
+   "Atenolol (Tenormin), metoprolol, nadolol (Corgard), propranolol, and timolol should not be",
+   "discontinued abruptly. Doses should be decreased gradually to prevent the risk of worsening cardiac",
+   "symptoms.",
+   "Oral metoprolol comes in IR and ER forms. These tablets may be divided in half; however, they should",
+   "not be crushed or chewed. IR tablets should be taken with meals.",
+   "Oral propranolol includes IR and long-acting forms. IR forms should be taken on an empty stomach;",
+   "long-acting forms can be taken without regard to meals but should be taken consistently. Long-acting",
+   "forms should not be crushed or chewed. As with metoprolol, the IV dose is much lower than the oral",
+   "dose.",
+   "Side Effects",
+   "Most adverse events are mild and transient and rarely require withdrawal of therapy. The most",
+   "common is fatigue. The primary side effect is bradycardia.",
+   "Contraindications",
+   "They are contraindicated in bradycardia, cardiogenic shock, and heart block. Specific beta-blockers",
+   "may have additional contraindications. Atenolol should not be used in patients with pulmonary edema",
+   "or who are pregnant. Carvedilol (Coreg), labetalol, pindolol, propranolol, sotalol (Betapace, Sorine,",
+   "Sotylize), and timolol in lung disorders, such as asthma and COPD. Nebivolol should not be used in",
+   "patients with liver impairment. Sotalol should be avoided in patients with long QT syndrome, kidney",
+   "dysfunction, or low potassium levels.",
+   "Cautions and Considerations",
+   "Atenolol, metoprolol, nadolol, propranolol, and timolol have boxed warnings for increased cardiac",
+   "symptoms (including worsening of angina and MI) with abrupt discontinuation. Gradual dose",
+   "reduction is recommended over several weeks, and physical activity should be limited. Sotalol has a",
+   "boxed warning for increased risk of life-threatening arrhythmias.",
+   "Safety Alert",
+   "Beta-blockers carry boxed warnings for increased risk of cardiac symptoms.",
+   "Nonselective beta-blockers should be used with caution in patients with bronchospastic disease,",
+   "because these drugs may inhibit the bronchodilating effects of endogenous catecholamines. Blocking",
+   "beta-2 receptors constricts airways in the lungs in addition to lowering BP. This can be harmful to",
+   "patients with impaired respiratory function, and care must be taken to choose drugs that selectively",
+   "block beta-1 receptors only. Beta-blockers that may be used by patients with asthma or COPD include",
+   "acebutolol (Sectral), atenolol, betaxolol, bisoprolol (Zebeta), esmolol, metoprolol, and nebivolol",
+   "(Bystolic).",
+   "Abrupt withdrawal can cause severe cardiac problems, such as an MI, angina, or arrhythmia. Thus,",
+   "patients should not stop taking a beta-blocker suddenly. If a change in medication is made, the dose",
+  ],
+  "section": "of adverse effects, especially orthostatic hypotension."
+ },
+ {
+  "n": 358,
+  "title": null,
+  "body": [
+   "must be decreased slowly until it is discontinued.",
+   "Patients with diabetes should use beta-blockers with caution. They can mask the usual signs and",
+   "symptoms of low blood glucose, such as increased HR, shakiness, anxiety, and confusion. The",
+   "pharmacist should counsel patients with diabetes who are taking beta-blockers.",
+   "Safety Alert",
+   "Beta-blockers should not be withdrawn abruptly. Dosage should be reduced gradually over 1–2",
+   "weeks.",
+   "Drug Interactions",
+   "Interactions most often involve drugs that slow the heart or alter their metabolism. Certain",
+   "antidepressants—especially SSRIs and SNRIs—can raise beta‑blocker levels, increasing the risk of",
+   "bradycardia and excessive blood‑pressure lowering. Beta-blockers can also interact with other",
+   "heart‑affecting medications, such as digoxin, amiodarone, or calcium channel blockers, which may",
+   "further slow HR. Stimulants and vasoconstrictors, such as pseudoephedrine, NSAIDs, caffeine, and",
+   "Adderall, may counteract beta‑blockers by raising BP or HR.",
+   "Sotalol should not be combined with other drugs that cause QT prolongation.",
+   "Direct Renin Inhibitors",
+   "Several drug classes used for hypertension involve the renin-angiotensin aldosterone system. This",
+   "chapter discussed two such drug classes, ACE inhibitors and ARBs. A newer class is the direct renin",
+   "inhibitors.",
+   "Renin is an enzyme made by the kidneys that starts the process of forming angiotensin II, a powerful",
+   "substance that tightens blood vessels. Direct renin inhibitors block renin, which lowers the production",
+   "of both angiotensin I and II. With less angiotensin II, blood vessels relax, lowering vascular resistance",
+   "and BP. Aliskiren (Tekturna) is the only direct renin inhibitor available in the United States.",
+   "Dosage Forms and Administration",
+   "Aliskiren is available in oral dosage forms. It may be taken with or without meals; however, consistent",
+   "administration is recommended. High-fat meals increase absorption.",
+   "Side Effects",
+   "Common side effects include diarrhea, skin rash, increased serum creatinine, and cough.",
+   "Contraindications",
+   "Contraindications include hypersensitivity to it or any component of the formulation and concomitant",
+   "use with an ACE inhibitor or ARB in patients with diabetes. It is contraindicated in children younger",
+   "than two years of age.",
+  ],
+  "section": "must be decreased slowly until it is discontinued."
+ },
+ {
+  "n": 359,
+  "title": null,
+  "body": [
+   "Cautions and Considerations",
+   "Aliskiren has a boxed warning related to pregnancy. Injury and death to a developing fetus may occur.",
+   "Safety Alert",
+   "Aliskiren (Tekturna), a direct renin inhibitor, has a boxed warning for the risk of injury or death to",
+   "a developing fetus. The other drugs related to the renin-angiotensin aldosterone system",
+   "discussed in this chapters (ACE inhibitors and ARBs) share this boxed warning.",
+   "Drug Interactions",
+   "Aliskiren may increase the risk of hyperkalemia. The risk is higher in patients with kidney impairment",
+   "or diabetes and those using other medications that increase potassium (such as NSAIDs and",
+   "potassium-sparing diuretics). Angioedema and anaphylaxis have occurred. Use with caution in",
+   "patients with a history of angioedema. Kidney function may worsen. This risk is higher in patients with",
+   "diabetes. It should be used with caution in patients with renal impairment.",
+   "It may enhance the hypotensive effects of drugs that lower BP and the potassium-raising effects of",
+   "other drugs (such as ACE inhibitors, ARBs, NSAIDs, and potassium supplements).",
+   "Its levels may be increased by atorvastatin, cyclosporine, and itraconazole.",
+   "Alpha-Blockers",
+   "Catecholamines naturally produced in the body can stimulate alpha receptors, which leads to",
+   "constriction of blood vessels and increased BP. Alpha-blockers are a class of drugs used to treat",
+   "patients with hypertension by preventing this stimulation. This relaxes the blood vessels and",
+   "decreases BP. It also delays bladder emptying, which is why this class may be used to treat benign",
+   "prostatic hyperplasia, a condition in which the prostate enlarges with age. More information can be",
+   "found in Chapter 15.",
+   "Thiazide Diuretics",
+   "Thiazide diuretics are common to treat hypertension. They work by eliminating sodium and water",
+   "from the body, which contributes to lowering BP. Chapter 15 addresses this drug class in detail.",
+   "Vasodilators",
+   "Hydralazine decreases BP by directly causing vasodilation. It primarily acts as an arteriolar vasodilator",
+   "with little effect on the venous circulation. It is FDA indicated to treat hypertensive emergency.",
+   "Dosage Forms and Administration",
+   "Oral tablets may be administered with or without food, but consistent administration is recommended.",
+  ],
+  "section": "Cautions and Considerations"
+ },
+ {
+  "n": 360,
+  "title": null,
+  "body": [
+   "Injected hydralazine may be undiluted.",
+   "Side Effects",
+   "Side effects include headache, loss of appetite, dizziness, and anxiety.",
+   "Contraindications",
+   "Coronary artery disease and mitral valve rheumatic heart disease contraindicate use.",
+   "Cautions and Considerations",
+   "Hydralazine should be used with caution in patients with stroke and suspected heart disease due to",
+   "the risk of angina and other cardiac abnormalities. It may cause a lupus-like syndrome (patients",
+   "exhibit symptoms of lupus) and reduce red blood cells and WBCs. Some dosage forms contain",
+   "propylene glycol or tartrazine.",
+   "Drug Interactions",
+   "Hydralazine may enhance the BP-lowering effects of other antihypertensives.",
+   "Last modified: Wednesday, 17 June 2026, 9:10 AM",
+  ],
+  "section": "Injected hydralazine may be undiluted."
+ },
+ {
+  "n": 361,
+  "title": "10.3 Cardiac Arrhythmias and Drug Treatments",
+  "body": [
+   "10.3 Cardiac Arrhythmias and Drug Treatments",
+   "Normal heart rhythm is called sinus rhythm because it originates in the SA node in the right atrium. In",
+   "adults at rest, it typically generates impulses at 60–100 BPM, which is considered the normal range.",
+   "Any deviation from normal sinus rhythm is an arrhythmia. Abnormalities of HR, rhythm, or both occur",
+   "when the HR is too slow or fast or the contractions of the ventricles and atria are not properly",
+   "coordinated.",
+   "An electrocardiogram (ECG or EKG) records and documents (in a graphical representation) the signals",
+   "sent through the conduction system of the heart, as shown in Figure 10.6. The spikes and dips on an",
+   "ECG are referred to as waves. Different waves and segments correspond to electrical activity in",
+   "various portions of the heart.",
+   "• P wave: activity in the atria (depolarization)",
+   "• PR interval: when electrical activity moves from the atria, through the bundle of His, and to the",
+   "ventricles",
+   "• QRS complex: ventricular activity (depolarization)",
+   "• ST segment: corresponds to ventricular contraction",
+   "• T wave: when the lower portion of the heart is repolarizing and preparing to contract again",
+   "▸ View long description",
+  ],
+  "section": "10.3 Cardiac Arrhythmias and Drug Treatments"
+ },
+ {
+  "n": 362,
+  "title": null,
+  "body": [
+   "▸ View long description",
+   "FIGURE 10.6 ECG Recording of Normal Electrical Heart Activity",
+   "ECG's show spikes and dips called waves. The color-coded waves",
+   "correspond to electrical activity in various parts of the heart.",
+   "© Paradigm Education Solutions",
+   "Tachycardia refers to an increased HR, and bradycardia is a decreased HR. Other terms, such as flutter",
+   "and fibrillation, refer to the ways certain parts of the heart beat out of sync with each other. Flutter",
+   "occurs when select portions of the heart (the atria, for example) are slightly out of sync. It is not",
+   "necessarily life threatening. Fibrillation occurs when large portions of the heart beat out of sequence.",
+   "Atrial fibrillation is not necessarily life threatening. Ventricular fibrillation, however, is an emergency",
+   "situation; no blood flows through the heart, so an electronic defibrillator is necessary to shock the",
+   "heart components back into sequence.",
+   "Table 10.3 shows abnormal heart rhythms and rates and their ECG tracings. They may be caused by",
+   "ischemia (deficient supply of blood to part of the body), MI, or alteration of pacemaking cells. Their",
+   "symptoms include palpitations, syncope (loss of consciousness), lightheadedness, visual",
+   "disturbances, pallor (paleness), cyanosis (bluish skin discoloration), weakness, sweating, chest pain,",
+   "and hypotension.",
+   "TABLE 10.3 Abnormal Heart Rhythms",
+   "Arrhythmia Beats per Minute Electrocardiogram",
+   "Tachycardia >100",
+   "© Paradigm Education Solutions",
+   "Bradycardia <60",
+   "© Paradigm Education Solutions",
+  ],
+  "section": "▸ View long description"
+ },
+ {
+  "n": 363,
+  "title": null,
+  "body": [
+   "Arrhythmia Beats per Minute Electrocardiogram",
+   "atrial flutter 200–350",
+   "© Paradigm Education Solutions",
+   "atrial fibrillation 100–175",
+   "© Paradigm Education Solutions",
+   "premature atrial contraction variable",
+   "© Paradigm Education Solutions",
+   "premature ventricular contraction variable",
+   "© Paradigm Education Solutions",
+   "ventricular fibrillation variable",
+   "© Paradigm Education Solutions",
+   "Medication therapy for arrhythmias aims to restore and maintain normal sinus rhythm or control HR.",
+   "Antiarrhythmic drugs act by modifying the electrophysiologic properties of cardiac cells, often by",
+   "affecting ion channels in cell membranes:",
+   "• Sodium (Na+) and calcium (Ca2+) channels influence SA node automaticity and atrial/ventricular",
+   "depolarization.",
+   "• Potassium (K+) channels influence repolarization and action potential duration.",
+   "Ion channels are protein structures that function like gates, opening or closing in response to",
+   "electrical or chemical conditions. Drugs may open or block these channels to adjust electrical",
+   "conduction and stabilize rhythm (see Figure 10.7).",
+  ],
+  "section": "Arrhythmia Beats per Minute Electrocardiogram"
+ },
+ {
+  "n": 364,
+  "title": null,
+  "body": [
+   "FIGURE 10.7 Gatekeeper Role of Cardiovascular Drugs",
+   "Drugs may act to close ion channels, allowing fewer ions to penetrate",
+   "cell membranes, or open ion channels, allowing more ions to",
+   "penetrate.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "Table 10.4 lists common antiarrhythmic agents, which are organized into classes based on their",
+   "mechanism of action. These classes include membrane-stabilizing agents or sodium channel",
+   "blockers (class I antiarrhythmics) and potassium channel blockers (class III antiarrhythmics). Beta-",
+   "blockers (class II antiarrhythmics) and calcium channel blockers (class IV antiarrhythmics) were",
+   "discussed earlier in the Hypertension and Drug Treatments section.",
+   "TABLE 10.4 Common Antiarrhythmic Agents",
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosages Status",
+   "Membrane-Stabilizing Agents/Sodium Channel Blockers (Class I)",
+   "disopyramide dye-soe-PEER-a- capsule varies Rx",
+   "(Norpace) mide",
+   "flecainide FLEK-a-nide tablet 50–200 mg 2 Rx",
+   "(Tambocor) times a day",
+   "lidocaine LYE-doe-kane injection 50–100 mg for 1 Rx",
+   "(Xylocaine) or 2 doses",
+   "mexiletine (Mexitil) mex-IL-a-teen capsule 150–300 mg every Rx",
+   "8–12 hr",
+   "procainamide proe-KANE-a- injection 2–6 mg/min Rx",
+   "mide",
+   "propafenone proe-PAF-e-none capsule, 150–300 mg 3 Rx",
+   "(Rythmol) tablet times a day",
+   "quinidine KWIN-i-deen injection, varies Rx",
+   "tablet",
+   "Beta-Blockers (Class II), see Table 10.1",
+   "Potassium Channel Blockers (Class III)",
+   "amiodarone am-ee-OH-da- injection, varies Rx",
+   "(Cordarone, rone tablet",
+   "Nexterone,",
+   "Pacerone)",
+  ],
+  "section": "FIGURE 10.7 Gatekeeper Role of Cardiovascular Drugs"
+ },
+ {
+  "n": 365,
+  "title": null,
+  "body": [
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosages Status",
+   "dofetilide (Tikosyn) doe-FET-il-ide capsule 500 mcg 2 times a Rx",
+   "day",
+   "dronedarone droe-NE-da-rone tablet 400 mg 2 times a Rx",
+   "(Multaq) day",
+   "Calcium Channel Blockers (Class IV), see Table 10.1",
+   "Miscellaneous Antiarrhythmic Agents",
+   "adenosine ah-DEN-oh-seen injection 6 mg rapid once; Rx",
+   "may repeat with",
+   "12 mg × 1–2",
+   "doses",
+   "atropine AT-roe-peen injection, varies Rx",
+   "tablet",
+   "digoxin (Digitek, di-JOX-in injection, varies Rx",
+   "Digox, Lanoxin) oral solution,",
+   "tablet",
+   "isoproterenol eye-soe-proe- injection 2–10 mcg/min Rx",
+   "TER-e-nawl",
+   "ivabradine eye-VAB-ra-deen tablet 2.5–7.5 mg twice Rx",
+   "(Corlanor) daily",
+   "Antidote for Digoxin Toxicity",
+   "digoxin immune di-JOX-in i-MYUN injection varies Rx",
+   "Fab (DigiFab) fab",
+   "Membrane-Stabilizing Agents/Sodium Channel Blockers (Class I",
+   "Antiarrhythmics)",
+   "A membrane-stabilizing agent slows the movement of sodium ions into myocardial cells, which is",
+   "why this class of antiarrhythmics is also known as sodium channel blockers. As a result, the cells",
+   "require a stronger signal to trigger an action potential, which dampens potential abnormal rhythms",
+   "and HRs. Common agents used to treat life-threatening ventricular arrhythmias include disopyramide",
+   "(Norpace), flecainide (Tambocor), lidocaine, mexiletine, and propafenone (Rythmol). Procainamide is",
+   "used for life-threatening atrial arrhythmias. See Tables 10.5 and 10.6 for additional information.",
+  ],
+  "section": "Dosage Common Dispensing"
+ },
+ {
+  "n": 366,
+  "title": null,
+  "body": [
+   "Safety Alert",
+   "Norpace (disopyramide, a membrane-stabilizing agent) and Norvasc (amlodipine, a calcium",
+   "channel blocker) could be confused.",
+   "Dosage Forms and Administration",
+   "See Table 10.4.",
+   "Side Effects",
+   "See Table 10.5.",
+   "TABLE 10.5 Membrane-Stabilizing Agents (Class I",
+   "Antiarrhythmics) Side Effects, Cautions and Considerations, and",
+   "Drug Interactions",
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "disopyramide hypotension, avoid use in HF due to HR clarithromycin,",
+   "(Norpace) anticholinergic reduction erythromycin,",
+   "effects, headache, fluoroquinolones",
+   "gas, muscle aches",
+   "and pains",
+   "flecainide dizziness, shortness avoid use in HF due to HR cisapride, ritonavir",
+   "(Tambocor) of breath, headache, reduction",
+   "nausea, fatigue,",
+   "palpitations, tremor,",
+   "angina",
+   "lidocaine bradycardia, often used to treat acute MI anticonvulsants",
+   "hypotension,",
+   "dizziness, drowsiness,",
+   "blurred vision,",
+   "confusion",
+   "mexiletine palpitations, chest can cause leukopenia (low caffeine, cimetidine,",
+   "pain, dizziness, number of WBCs) and rifampin, theophylline",
+   "tremor, nervousness, agranulocytosis (a severe",
+   "insomnia, nausea, blood condition)",
+   "vomiting, blurred",
+   "vision, headache,",
+   "shortness of breath",
+  ],
+  "section": "Safety Alert"
+ },
+ {
+  "n": 367,
+  "title": null,
+  "body": [
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "procainamide anorexia, nausea, can cause HF in patients amiodarone,",
+   "vomiting, diarrhea, with ventricular dysfunction antiarrhythmics,",
+   "lupus-like syndrome can cause leukopenia (low cimetidine,",
+   "number of WBCs) and fluoroquinolones,",
+   "agranulocytosis (a severe ranitidine,",
+   "blood condition) thioridazine,",
+   "ziprasidone",
+   "propafenone new arrhythmias, may worsen HF and cimetidine, digoxin,",
+   "(Rythmol) dizziness, nausea, interfere with pacemakers; ritonavir, selective",
+   "vomiting patients should be serotonin reuptake",
+   "connected to a cardiac inhibitors,",
+   "monitor at the beginning of theophylline",
+   "therapy or with any increase",
+   "in dosage",
+   "quinidine cinchonism, gluconate, polygluconate, amiodarone, antacids,",
+   "hypotension, and sulfate salts of cimetidine",
+   "anticholinergic quinidine contain varying",
+   "effects, headache, amounts of active drug and",
+   "tinnitus, confusion, are not interchangeable;",
+   "nausea can cause",
+   "thrombocytopenia (low",
+   "platelets)",
+   "Contraindications",
+   "Disopyramide is contraindicated in patients with cardiogenic shock, preexisting second- or third-",
+   "degree AV block, long QT syndrome, or sick sinus syndrome.",
+   "Contraindications to flecainide include preexisting second- or third-degree AV block, cardiogenic",
+   "shock, coronary artery disease, or concurrent use of ritonavir or amprenavir.",
+   "Systemic lidocaine should be avoided in patients with Stokes-Adams syndrome; Wolff-Parkinson-",
+   "White syndrome; or severe degrees of SA, AV, or intraventricular heart block. Some commercially",
+   "available premixed lidocaine for injection may include corn-derived products and should be avoided in",
+   "patients with corn hypersensitivity. Mexiletine is contraindicated in patients with cardiogenic shock or",
+   "second- or third-degree AV block. Procainamide should not be used in patients with complete heart",
+   "block, second-degree AV block, or an abnormal heart rhythm called torsades de pointes.",
+   "Contraindications to propafenone include SA, AV, and intraventricular disorders; Brugada syndrome;",
+   "sinus bradycardia; cardiogenic shock; uncompensated cardiac failure; marked hypotension;",
+   "bronchospastic disorders; severe pulmonary disease; and uncorrected electrolyte abnormalities.",
+   "Quinidine should not be used in patients with thrombocytopenia (low platelet count),",
+   "thrombocytopenic purpura, myasthenia gravis, heart block greater than first degree, or idiopathic",
+   "conduction delays or with concurrent use of quinolone antibiotics, cisapride, amprenavir, or ritonavir.",
+   "Cautions and Considerations",
+  ],
+  "section": "Generic Cautions and Significant Drug"
+ },
+ {
+  "n": 368,
+  "title": null,
+  "body": [
+   "Disopyramide, flecainide, mexiletine, procainamide, propafenone, and quinidine carry boxed warnings",
+   "stating they should be reserved for patients with life-threatening ventricular arrhythmias.",
+   "Procainamide carries additional boxed warnings for the risk of drug-induced lupus-like syndrome and",
+   "hematologic disorders. Table 10.5 presents other cautions and considerations unique to specific",
+   "membrane-stabilizing agents. These agents should be used cautiously in patients with HF due to",
+   "potential overreduction of HR.",
+   "Drug Interactions",
+   "See Table 10.6.",
+   "TABLE 10.6 Potassium Channel Blockers (Class III",
+   "Antiarrhythmics) Side Effects, Cautions and Considerations, and",
+   "Drug Interactions",
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "amiodarone blue skin discoloration, takes days to months azole antifungals,",
+   "(Nexterone, thyroid toxicity, lung for full effects cimetidine, fentanyl,",
+   "Pacerone) issues, liver toxicity, must use glass bottle fluoroquinolones,",
+   "fatigue, tremor, for IV solution loratadine, macrolide",
+   "photosensitivity, anorexia, can cause fatal antibiotics, other",
+   "constipation, nausea, toxicities to lungs, antiarrhythmics, statins,",
+   "vomiting, blurred vision liver, and heart—use warfarin",
+   "with caution contains",
+   "iodine",
+   "dofetilide new arrhythmias, used in cardioversion cimetidine, ketoconazole,",
+   "(Tikosyn) headache, chest pain, procedures to restore trimethoprim, verapamil",
+   "dizziness, shortness of normal rhythm",
+   "breath, nausea",
+   "dronedarone dermatitis, fatigue, similar to azole antifungals,",
+   "(Multaq) hypokalemia, kidney amiodarone, but cimetidine, fentanyl,",
+   "dysfunction, liver without the iodine. fluoroquinolones,",
+   "dysfunction, skin rash may increase risk of loratadine, macrolide",
+   "death in patients with antibiotics, other",
+   "symptomatic HF antiarrhythmics, statins,",
+   "may increase risk of warfarin",
+   "death and stroke in",
+   "patients with",
+   "permanent atrial",
+   "fibrillation",
+   "Beta-Blockers (Class II Antiarrhythmics)",
+   "Beta-blockers are commonly used to treat cardiac arrhythmias. Information on beta-blockers can be",
+   "found in the Hypertension and Drug Treatments section of this chapter and Table 10.1.",
+  ],
+  "section": "Disopyramide, flecainide, mexiletine, procainamide, propafenone, and quinidine carry boxed warnings"
+ },
+ {
+  "n": 369,
+  "title": null,
+  "body": [
+   "Potassium Channel Blockers (Class III Antiarrhythmics)",
+   "As their name suggests, potassium channel blockers (class III antiarrhythmics) block potassium",
+   "channels in cardiac muscle cells. Similar to class I antiarrhythmic drugs, they slow the influx of a",
+   "positively charged ion. This makes the cell membrane more stable and lowers its ability to depolarize,",
+   "so the electrical charge must be stronger to make the heart beat. This effect regulates heart rhythm",
+   "because it decreases the incidence of abnormal beats. See Table 10.6 for details on side effects,",
+   "cautions and considerations, and drug interactions.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "Dosage Forms and Administration",
+   "Amiodarone (Nexterone, Pacerone) has an unusually long half-life. This means establishing control",
+   "over the arrythmia may take several days to several weeks with the IV form and 1–4 weeks with the",
+   "oral dose. Dofetilide (Tikosyn) must be initiated or reinitiated in a hospital setting. The patient",
+   "requires a facility that can provide monitoring and resuscitation for three days. Dronedarone (Multaq)",
+   "should be taken with the morning and evening meals. Grapefruit should be avoided.",
+   "Side Effects",
+   "Potassium channel blockers are known to cause a variety of unique and sometimes serious and fatal",
+   "side effects; see Table 10.6.",
+   "Contraindications",
+   "Amiodarone is contraindicated in patients with hypersensitivity to iodine, severe sinus node",
+   "dysfunction, second- or third-degree AV block, bradycardia, or cardiogenic shock.",
+   "Dofetilide is contraindicated in patients with a long QT interval or severe kidney impairment.",
+   "Concurrent use of cimetidine, dolutegravir, hydrochlorothiazide, itraconazole, ketoconazole, megestrol,",
+   "prochlorperazine, trimethoprim, or verapamil contraindicates the administration of dofetilide.",
+   "Dronedarone should not be used in patients with permanent atrial fibrillation, symptomatic HF, liver or",
+   "lung toxicity from amiodarone use, second- or third-degree AV block, bradycardia (heart rates below",
+   "60 BPM), or severe liver impairment or patients who are pregnant or breast-feeding. Agents that",
+  ],
+  "section": "Potassium Channel Blockers (Class III Antiarrhythmics)"
+ },
+ {
+  "n": 370,
+  "title": null,
+  "body": [
+   "prolong the QT interval should not be used with dronedarone.",
+   "Safety Alert",
+   "The potassium channel blockers amiodarone, dofetilide, and dronedarone all carry boxed",
+   "warnings.",
+   "Cautions and Considerations",
+   "Amiodarone has several boxed warnings. One states that it should be used only in patients who have",
+   "life-threatening arrhythmias. Three others warn of the risks of severe liver toxicity, exacerbation of",
+   "arrhythmias, and pulmonary toxicity.",
+   "Dofetilide has a boxed warning stating that it must be initiated in a setting with clinical monitoring due",
+   "to a risk of arrhythmias. It should be used cautiously in patients with renal impairment.",
+   "Dronedarone also has boxed warnings: It may increase the risk of death (and should not be used for)",
+   "in patients with symptomatic HF or permanent atrial fibrillation.",
+   "Amiodarone, dofetilide, and dronedarone must all be dispensed with FDA Medication Guides.",
+   "Other cautions and considerations for potassium channel blockers can be found in Table 10.6.",
+   "Drug Interactions",
+   "See Table 10.6.",
+   "Calcium Channel Blockers (Class IV Antiarrhythmics)",
+   "The calcium channel blockers diltiazem and verapamil (nondihydropyridines) may be used to treat",
+   "cardiac arrhythmias. Information on these drugs can be found in the Hypertension and Drug",
+   "Treatments section of this chapter and Table 10.1.",
+   "Other Agents Used to Treat Arrhythmias",
+   "In addition to the class I–IV antiarrhythmics, other agents are used to treat cardiac arrhythmias,",
+   "including adenosine, atropine, digoxin, isoproterenol, and ivabradine. Each has a different mechanism",
+   "of action.",
+   "Adenosine is a fast‑acting IV medication used to quickly stop episodes of paroxysmal",
+   "supraventricular tachycardia. It briefly blocks conduction through the AV node to interrupt the",
+   "abnormal rhythm and restore normal sinus rhythm. Because it has a very short half‑life—only a few",
+   "seconds—its effects start and end almost immediately, making it especially useful in emergency",
+   "situations.",
+   "Atropine is an anticholinergic agent that increases HR and CO. It is used to treat bradycardia. Low",
+   "doses may worsen bradycardia; high doses may cause the HR to increase too much, which increases",
+   "oxygen demand, which can result in ischemia and lead to arrhythmias. Atropine is also used as a",
+  ],
+  "section": "prolong the QT interval should not be used with dronedarone."
+ },
+ {
+  "n": 371,
+  "title": null,
+  "body": [
+   "preoperative medication to inhibit salivation and secretions during surgery.",
+   "Digoxin (Digitek, Digox, Lanoxin) may be used to manage atrial flutter and fibrillation. It is also often",
+   "used to treat symptoms of HF. It works by inhibiting sodium-potassium adenosine triphosphatase, an",
+   "enzyme that regulates the influx of ions into cardiac muscle cells. It also alters SA node conductivity,",
+   "conduction velocity through the heart, and rest time between beats. Digoxin increases the force of",
+   "velocity of muscle contraction, making the heart pump more efficiently.",
+   "Safety Alert",
+   "Digoxin (Digitek, Digox, Lanoxin) is considered a narrow therapeutic index drug. This means the",
+   "difference between its therapeutic dose and toxic dose is small.",
+   "Isoproterenol (Isuprel) dilates coronary vessels. It is used parenterally to treat ventricular arrhythmias",
+   "due to AV block and in bradyarrhythmias (slow, irregular heartbeats). It may be temporarily treat third-",
+   "degree AV block until pacemaker insertion is performed. It increases HR and contractility.",
+   "Ivabradine (Corlanor) is a heart rate–lowering medication that works by inhibiting specific sodium",
+   "channels (called funny channels) in the SA node. This slows the pacemaker current and reduces heart",
+   "rate without affecting contractility or BP. It is used for stable chronic heart failure and inappropriate",
+   "sinus tachycardia when beta‑blockers are ineffective or not tolerated.",
+   "Dosage Forms and Administration",
+   "Table 10.4 lists dosage form information for atropine, digoxin, and isoproterenol.",
+   "Side Effects",
+   "Table 10.7 lists side effect information for adenosine, atropine, digoxin, and isoproterenol.",
+   "Contraindications",
+   "Adenosine is contraindicated in second- or third-degree AV block (unless the patient has a functioning",
+   "pacemaker), sick sinus syndrome without a pacemaker, symptomatic bradycardia, and active",
+   "bronchospastic disease (e.g., severe asthma) when alternatives exist.",
+   "Atropine has no contraindications.",
+   "Patients who have hypersensitivity to digitalis or digoxin or a diagnosis of ventricular fibrillation",
+   "should not use digoxin.",
+   "Isoproterenol is contraindicated in patients with angina, preexisting ventricular arrhythmias,",
+   "tachyarrhythmias, or cardiac glycoside intoxication.",
+   "Ivabradine is contraindicated in patients with acute decompensated HF; BP below 90/50 mmHg; sick",
+   "sinus syndrome or AV block unless paced; a resting HR under 60 bpm before treatment; severe",
+   "hepatic impairment; pacemaker dependence; concurrent use of strong CYP3A4 inhibitors, such as",
+   "ketoconazole or clarithromycin and in pregnancy due to the risk of fetal toxicity.",
+  ],
+  "section": "preoperative medication to inhibit salivation and secretions during surgery."
+ },
+ {
+  "n": 372,
+  "title": null,
+  "body": [
+   "Cautions and Considerations",
+   "Table 10.7 lists general cautions and considerations for adenosine, atropine, digoxin, and",
+   "isoproterenol.",
+   "Digoxin should be used with caution because of the possibility of systemic accumulation. Patients",
+   "who take it commonly experience digitalis toxicity, commonly referred to as dig (pronounced didge)",
+   "toxicity. This effect is especially common among older adults. The three primary signs are nausea,",
+   "vomiting, and arrhythmias. Patients may also experience vertigo or general weakness or see yellow-",
+   "green halos around objects. If any of these signs or symptoms occur, the drug should be withdrawn",
+   "immediately. Digoxin immune Fab (DigiFab) is an antidote for digitalis toxicity. It is an antibody",
+   "fragment that binds to digoxin, inactivating the drug, which is then excreted by the kidneys.",
+   "Pharm Fact",
+   "Digoxin was originally derived from the foxglove plant.",
+   "Drug Interactions",
+   "See Table 10.7.",
+   "TABLE 10.7 Miscellaneous Antiarrhythmic Agents Side Effects,",
+   "Cautions and Considerations, and Drug Interactions",
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "adenosine flushing, chest Reactive airway disease methylxanthines",
+   "pressure or chest pain, (adenosine can trigger (caffeine, theophylline)",
+   "dyspnea (shortness of bronchospasm); may decrease effectiveness,",
+   "breath), sense of cause transient asystole dipyridamole increases",
+   "impending doom, (flat line on an ECG); effect and requires",
+   "lightheadedness, doses must be adjusted lower doses,",
+   "hypotension, transient in patients taking carbamazepine",
+   "arrhythmias (PVCs, dipyridamole or after enhances AV block, AV",
+   "brief asystole, sinus heart transplant due to nodal blocking drugs",
+   "pause), nausea, increased sensitivity; (beta‑blockers, non‑DHP",
+   "headache, metallic caffeine and theophylline calcium channel",
+   "taste antagonize effects, so blockers) increase risk",
+   "higher doses may be of bradycardia or",
+   "needed. asystole",
+  ],
+  "section": "Cautions and Considerations"
+ },
+ {
+  "n": 373,
+  "title": null,
+  "body": [
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "atropine dry mouth, dry skin, Anaphylaxis other agents that",
+   "blurred vision, urinary Risk of hyperthermia in increase HR,",
+   "retention, tachycardia, high environmental ipratropium, potassium",
+   "constipation temperature citrate, tiotropium,",
+   "Psychosis in sensitive umeclidinium",
+   "individuals",
+   "Use with caution in",
+   "patients with HF,",
+   "tachyarrhythmia, or",
+   "hypertension",
+   "Avoid use in patients at",
+   "risk of GI obstruction,",
+   "obstructive uropathy, or",
+   "other conditions resulting",
+   "in urinary retention",
+   "Renal and hepatic",
+   "impairment may prolong",
+   "the effects",
+   "digoxin dizziness, confusion, Avoid switching between amiodarone,",
+   "(Digitek, nausea, gynecomastia brand and generic atorvastatin,",
+   "Digox, (breast enlargement), versions dronedarone,",
+   "Lanoxin) anorexia, mental Narrow therapeutic index; itraconazole,",
+   "disturbances, heart blood levels should be metronidazole,",
+   "block monitored; patients ombitasvir / paritaprevir",
+   "should be monitored for / ritonavir, quinidine,",
+   "signs and symptoms of ritonavir, siponimod,",
+   "toxicity; use with caution sucralfate, thyroid",
+   "in patients with renal hormones",
+   "impairment (dosage",
+   "adjustment needed) and",
+   "patients with",
+   "hypothyroidism",
+   "isoproterenol headache, Use with caution in inhaled anesthetics,",
+   "(Isuprel) nervousness, patients with diabetes linezolid, theophylline",
+   "restlessness, (may increase glucose",
+   "hypokalemia, tremor, levels) and",
+   "blurred vision, hyperthyroidism;",
+   "pulmonary edema contains sulfites and may",
+   "cause allergic reaction in",
+   "susceptible patients",
+   "May cause ischemia",
+  ],
+  "section": "Generic Cautions and Significant Drug"
+ },
+ {
+  "n": 374,
+  "title": null,
+  "body": [
+   "Generic Cautions and Significant Drug",
+   "Side Effects",
+   "(Brand) Considerations Interactions",
+   "ivabradine bradycardia, brief Avoid in patients with strong CYP3A4",
+   "(Corlanor) episodes of enhanced very low resting HRs, inhibitors (e.g.,",
+   "brightness in the visual disturbances may ketoconazole,",
+   "visual field, affect driving at night, clarithromycin, ritonavir)",
+   "hypertension, atrial titrate dose based on should not be used;",
+   "fibrillation, resting HR after 2 weeks CYP3A4 inducers, such",
+   "palpitations, fatigue, as rifampin,",
+   "headache, visual carbamazepine, and St.",
+   "disturbances in John’s wort, reduce",
+   "low‑light settings. effectiveness; drugs that",
+   "slow HR, including",
+   "beta‑blockers, digoxin,",
+   "and amiodarone, can",
+   "have additive",
+   "bradycardic effects",
+   "Last modified: Wednesday, 17 June 2026, 9:11 AM",
+  ],
+  "section": "Generic Cautions and Significant Drug"
+ },
+ {
+  "n": 375,
+  "title": "10.4 Angina, MI, and Corresponding Drug Treatments",
+  "body": [
+   "10.4 Angina, MI, and Corresponding Drug Treatments",
+   "Ischemia, inadequate blood supply to an organ, usually occurs as a result of blockage in the coronary",
+   "arteries that supply the heart with blood. Angina pectoris (often referred to simply as angina) is chest",
+   "pain caused by myocardial ischemia. Tissue damage is not extensive enough to be considered a MI",
+   "but does cause recurring chest pain episodes.",
+   "Common types of angina include the following:",
+   "Stable angina is characterized by effort-induced pain from physical activity or emotional stress. It is",
+   "relieved by rest and usually predictable and reproducible. It is the most common form of angina.",
+   "Unstable angina is characterized by pain that occurs with increasing frequency, diminishes the ability",
+   "to work, and has a decreasing response to treatment. It may be a warning sign of an impending MI.",
+   "Variant angina is characterized by pain due to a coronary artery spasm. It may occur at certain times",
+   "of day and is often induced by cold weather, stress, medications that constrict blood vessels, or",
+   "smoking.",
+   "The characteristic symptom of angina is severe chest discomfort, which may be described as",
+   "heaviness, pressure, tightness, choking, a squeezing sensation, or a combination of these. Other",
+   "symptoms may include sweating, dizziness, or dyspnea (shortness of breath). Diagnosis is made from",
+   "physical examination, EKGs, a coronary angiogram, and a radioisotope study. Risk factors include the",
+   "following:",
+   "• advanced age",
+   "• coronary artery disease",
+   "• hypertension",
+   "• increased serum glucose levels (diabetes)",
+   "• increased serum lipoprotein levels",
+   "• obesity",
+   "• smoking",
+   "• stress",
+   "Angina is typically treated with beta-blockers, calcium channel blockers, and nitrates. Ranolazine may",
+   "also be used.",
+  ],
+  "section": "10.4 Angina, MI, and Corresponding Drug Treatments"
+ },
+ {
+  "n": 376,
+  "title": null,
+  "body": [
+   "A MI may cause pain in the chest that radiates down the left arm.",
+   "pics five/Shutterstock.com",
+   "When one or more coronary arteries become significantly blocked (usually 70+%), the heart muscle is",
+   "reduced, leading to ischemia and tissue damage. When it is deprived of oxygen long enough, cells die",
+   "(infarct), and the result is an MI, signaled by the following symptoms:",
+   "• tightness, heaviness, or a squeezing sensation in the chest",
+   "• chest, neck, or jaw pain",
+   "• chest pain that radiates down the left arm",
+   "• indigestion or nausea",
+   "• a sense of impending doom",
+   "• weakness or fatigue",
+   "• sweating",
+   "Factors that increase the risk of an MI include a history of angina, cigarette smoking, atherosclerosis,",
+   "hypertension, diabetes, hyperlipidemia, obesity, physical inactivity, older age, and family history of",
+   "early heart disease. Additional contributors may include excessive alcohol use and reduced",
+   "pulmonary function. Approximately one million US people experience an MI each year, and early",
+   "medical intervention is essential to reduce mortality.",
+   "Lifestyle modifications may be recommended to reduce the risk of an MI, such as the following:",
+   "• smoking cessation",
+   "• controlling BP",
+   "• regular physical activity",
+   "• healthy eating patterns",
+   "• maintaining a healthy weight",
+   "• using preventive medications when appropriate (such as aspirin and statins for high-risk",
+   "individuals)",
+   "• managing diabetes",
+   "Acute MI is considered a medical emergency. Initial treatment focuses on restoring blood",
+   "flow, controlling BP, reducing myocardial workload, and preventing lethal arrhythmias. Early",
+   "management may include oxygen, nitroglycerin, aspirin, and reperfusion therapy. Long‑term treatment",
+   "may involve beta‑blockers, ACE inhibitors or ARBs, statins, antiplatelets, and anticoagulants when",
+   "indicated. Calcium channel blockers or nitrates may also be used in patients with ongoing ischemia.",
+   "See Table 10.8 for common treatments for angina and MI.",
+   "TABLE 10.8 Common Agents for Angina and Myocardial Infarction",
+   "Common Dispensing",
+   "Generic (Brand) Pronunciation Dosage Form",
+   "Dosage Status",
+   "ACE Inhibitors, see Table 10.1",
+   "Anticoagulants, see Table 10.11",
+   "Antihyperlipidemics, see Table 10.10",
+  ],
+  "section": "A MI may cause pain in the chest that radiates down the left arm."
+ },
+ {
+  "n": 377,
+  "title": null,
+  "body": [
+   "Common Dispensing",
+   "Generic (Brand) Pronunciation Dosage Form",
+   "Dosage Status",
+   "Beta-Blockers, see Table 10.1",
+   "Calcium Channel Blockers, see Table 10.1",
+   "Nitrates",
+   "Short-Acting Nitrates",
+   "nitroglycerin nye-troe-GLISS- capsule, injection, varies Rx",
+   "(GoNitro, Minitran, er-in rectal ointment,",
+   "Nitro-Bid, Nitro-Dur, sublingual tablet,",
+   "Nitro-Time, transdermal",
+   "Nitrolingual, ointment,",
+   "NitroMist, transdermal patch,",
+   "Nitrostat, Rectiv) translingual solution,",
+   "translingual spray",
+   "Long-Acting Nitrates",
+   "isosorbide dinitrate eye-soe-SOR-bide capsule, sublingual ER: 40– Rx",
+   "(Dilatrate-SR, dye-NYE-trate tablet, tablet 160 mg a",
+   "Isordil) day",
+   "IR: 10–",
+   "40 mg 2 or",
+   "3 times a",
+   "day",
+   "isosorbide eye-soe-SOR-bide sublingual tablet, ER: 60– Rx",
+   "mononitrate mon-oh-NYE- tablet 120 mg 1",
+   "trate time a day",
+   "IR: 20 mg 2",
+   "times a day",
+   "Metabolic Modifier",
+   "ranolazine ra-NOE-la-zeen tablet 500– Rx",
+   "(Ranexa) 1,000 mg 2",
+   "times a day",
+   "Nitrates",
+   "Vasodilators are drugs that relax smooth muscle and dilate blood vessels. The most frequently used",
+   "vasodilators belong to a drug class called nitrates. A nitrate dilates coronary vessels, allowing more",
+   "oxygen and nutrients to reach cardiac muscle cells. These actions relieve chest pain and ischemia.",
+   "Put Down Roots",
+  ],
+  "section": "Common Dispensing"
+ },
+ {
+  "n": 378,
+  "title": null,
+  "body": [
+   "The drug stem nitr- in the generic name identifies a nitrate.",
+   "Nitrates can be categorized as short acting (typically used for angina attacks and acute MI) or long",
+   "acting (used to prevent frequent angina attacks). See Table 10.9 for more details on nitrates.",
+   "Dosage Forms and Administration",
+   "Nitroglycerin (GoNitro, Minitran, Nitro-Bid, Nitro-Dur, Nitro-Time, Nitrolingual, NitroMist, Nitrostat) is",
+   "used for angina and acute MI. The IV form is also indicated for HF and hypertensive emergency.",
+   "Nitroglycerin (Rectiv) is an ointment applied rectally and also used for chronic anal fissures. Dosing",
+   "instructions depend on the form and indication.",
+   "Only the sublingual and translingual (absorption through the tongue into systemic circulation) routes",
+   "of nitroglycerin should be used for acute angina attacks. These include the sublingual tablet",
+   "(Nitrostat), sublingual packet (GoNitro), translingual solution (Nitrolingual), and sublingual/",
+   "translingual spray (Nitromist). The sublingual and translingual dosage forms are applied under the",
+   "tongue. For an acute angina attack, a patient should place one tablet or apply 1–2 sprays every 3–5",
+   "minutes, with a maximum of three doses in a 15-minute period. If pain does not subside within 5",
+   "minutes after taking one dose, the patient should call 911. When nitroglycerin is used for angina",
+   "prophylaxis, it should be taken a few minutes before the activity or stress that might cause an anginal",
+   "attack.",
+   "Nitroglycerin patches (Nitro-Dur) should not be allowed to remain on the skin for 24 hours. A drug-free",
+   "time is necessary, usually when sleeping, or tolerance will develop. The label should instruct the",
+   "patient in this procedure. Nitroglycerin topical ointment (Nitro-Bid) also requires a drug-free interval.",
+   "In capsule and sublingual tablet dosage forms, nitroglycerin is dispensed in its original amber glass",
+   "container. Pharmacy staff must not repackage it, because it adheres to soft plastic, causing it to lose",
+   "its effectiveness. The patient should replenish the sublingual tablets every six months, even if unused,",
+   "and dispose of the remaining tablets.",
+   "The rectal ointment should be dispensed in the original box because it includes dosing markings.",
+   "Isosorbide dinitrate (Dilatrate-SR, Isordil) is used for the same purposes as nitroglycerin: to prevent",
+   "angina and HF.",
+   "Safety Alert",
+   "Dilatrate-SR (a nitrate) and Dilacor XR (a calcium channel blocker) are often confused.",
+   "Isosorbide mononitrate is a nitrate used to treat angina. It is available as IR and ER tablets. The IR",
+   "form is dosed twice a day, seven hours apart. ER tablets are dosed once a day and scored for splitting.",
+   "Side Effects",
+   "Nitroglycerin can cause severe headaches when a patient first takes it; aspirin or acetaminophen may",
+   "provide relief. To prevent headaches, the dose can be reduced; for a patch or ointment, it can be",
+   "placed lower on the body and gradually moved to the chest as the patient acclimates to the",
+   "medication. Nitroglycerin can also cause orthostatic hypotension when first used, so patients should",
+  ],
+  "section": "The drug stem nitr- in the generic name identifies a nitrate."
+ },
+ {
+  "n": 379,
+  "title": null,
+  "body": [
+   "be advised to move slowly, especially when changing from a sitting or lying position. It can also cause",
+   "flushing. When it must be discontinued, the drug should be tapered and not stopped abruptly.",
+   "Both nitroglycerin tablets and the spray may produce a stinging sensation under the tongue.",
+   "Contraindications",
+   "Patients should not take erectile dysfunction (ED) drugs, such as avanafil (Stendra), sildenafil (Viagra),",
+   "vardenafil (Levitra, Staxyn), and tadalafil (Adcirca, Alyq, Cialis). These also cause vasodilation, and",
+   "additive effects between these drug classes could lower BP to dangerous levels, with a potentially",
+   "lethal outcome. Nitrates are contraindicated in patients with a hypersensitivity to organic nitrates.",
+   "Nitroglycerin is contraindicated in patients with increased intracranial pressure or severe anemia.",
+   "Safety Alert",
+   "Nitrates should never be used with the ED medications avanafil (Stendra), sildenafil (Viagra),",
+   "vardenafil (Levitra, Staxyn), and tadalafil (Adcirca, Alyq, Cialis) due to the risk of life-threatening",
+   "hypotension.",
+   "Cautions and Considerations",
+   "Because short-acting dosage forms are designed for immediate absorption, sublingual and buccal",
+   "(through the cheek) tablets should not be swallowed. Instead, they should be placed in the mouth and",
+   "allowed to dissolve. Long-acting oral forms are swallowed and should be taken on an empty stomach",
+   "with a full glass of water.",
+   "If a patient does not get relief from chest pain within 5 minutes of taking a dose of short-acting",
+   "nitroglycerin, emergency medical care (such as 911) should be called, and the patient should repeat",
+   "the dose. If this second dose is needed, the patient could be experiencing an MI and should be",
+   "medically evaluated immediately. Three doses can be used within a 15-minute period.",
+   "Sublingual tablets must be kept in their original, amber-colored container and protected from light,",
+   "heat, and moisture. They lose their effectiveness easily in warm and moist conditions. Once the bottle",
+   "is opened, the tablets expire in six months, and the date on which it was opened should be written on",
+   "the container. After six months have passed, the patient should properly dispose of any remaining",
+   "tablets.",
+   "Tolerance is an additional concern. This occurs after constant exposure, resulting in reduced",
+   "effectiveness. Therefore, a drug-free period of at least eight hours a day (usually overnight) is",
+   "necessary. For example, the transdermal nitrate patch should be removed before bedtime and left off",
+   "overnight. A new patch should be applied in the morning. The label should instruct the patient in this",
+   "procedure.",
+   "Drug Interactions",
+   "Nitrates may increase the vasodilatory effects of other vasodilators and heighten the hypotensive",
+   "effect of other drugs may be heightened. Phosphodiesterase-5 (PDE-5) inhibitors should never be",
+   "used with nitrates.",
+  ],
+  "section": "be advised to move slowly, especially when changing from a sitting or lying position. It can also cause"
+ },
+ {
+  "n": 380,
+  "title": null,
+  "body": [
+   "Ergot derivatives may decrease the effects of nitrates. Nitrates should not be combined with nitric",
+   "oxide due to increased risk of methemoglobinemia. Nitrates may enhance the adverse effects of",
+   "riociguat.",
+   "Metabolic Modifiers",
+   "Ranolazine (Ranexa) is indicated to treat chronic angina. It inhibits sodium currents in cardiac cells,",
+   "improving myocardial relaxation and reducing oxygen demand, and is used as an adjunct therapy for",
+   "patients for whom other antianginal drugs do not work. It must be used in combination with other",
+   "antianginal medications and not for acute angina attacks.",
+   "Dosage Forms and Administration",
+   "Ranolazine is produced as an ER tablet that cannot be cut or broken in half and must be swallowed",
+   "whole. It may be taken without regard to meals.",
+   "Side Effects",
+   "Cardiovascular side effects, such as hypotension, bradycardia, palpitations, QT prolongation, and",
+   "edema, may occur. Dizziness, headache, confusion, and syncope have also been reported. Excessive",
+   "sweating, constipation, tinnitus, and shortness of breath are also side effects.",
+   "Contraindications",
+   "Patients who have liver cirrhosis should not use ranolazine. Other contraindications are related to drug",
+   "interactions. Concurrent use of drugs that are strong inhibitors of the enzyme cytochrome P450 3A4",
+   "CYP3A4 (such as ketoconazole and clarithromycin) or strong inducers of CYP3A4 (such as rifampin,",
+   "phenobarbital, and St. John’s wort) is contraindicated.",
+   "Cautions and Considerations",
+   "Ranolazine may prolong the QT interval, increasing the risk of developing arrhythmia. Acute kidney",
+   "failure has occurred in patients who have kidney dysfunction. It should be used with caution in older",
+   "adults due to increased risk of adverse events.",
+   "Drug Interactions",
+   "Because it has many interactions, ranolazine is not used as a first-line therapy. It is contraindicated in",
+   "patients who currently use a strong inhibitor or inducer of CYP3A4. It should not be given with",
+   "simvastatin or digoxin, because it can drastically increase the concentrations of both drugs. It may",
+   "enhance the QT prolongation of other agents that prolong the QT interval.",
+   "ACE Inhibitors",
+   "ACE inhibitors are commonly used for patients with a history of MI or angina. They are addressed in",
+   "the Hypertension and Drug Treatments section of this chapter.",
+  ],
+  "section": "Ergot derivatives may decrease the effects of nitrates. Nitrates should not be combined with nitric"
+ },
+ {
+  "n": 381,
+  "title": null,
+  "body": [
+   "Anticoagulants",
+   "Anticoagulants may be used for patients with a history of MI or angina. They are addressed in the",
+   "Clotting Disorders section of this chapter.",
+   "Beta-Blockers",
+   "Beta-blockers are commonly used for patients with MI or angina. They are addressed in the",
+   "Hypertension and Drug Treatments section of this chapter.",
+   "Calcium Channel Blockers",
+   "Calcium channel blockers may be used for patients with a history of MI or angina. They are addressed",
+   "in the Hypertension and Drug Treatments section of this chapter.",
+   "Last modified: Wednesday, 17 June 2026, 9:16 AM",
+  ],
+  "section": "Anticoagulants"
+ },
+ {
+  "n": 382,
+  "title": "10.5 Heart Failure and Drug Treatments",
+  "body": [
+   "10.5 Heart Failure and Drug Treatments",
+   "HF is a chronic, progressive condition in which the heart is no longer able to pump enough blood to",
+   "meet the body’s needs. This may occur because the heart cannot contract effectively (HF with",
+   "reduced ejection fraction) or cannot relax and fill properly (HF with preserved ejection fraction).",
+   "Common symptoms include shortness of breath, fatigue, lower‑extremity edema, exercise intolerance,",
+   "and fluid retention.",
+   "The primary goals of therapy are to prolong survival, reduce hospitalizations, relieve symptoms,",
+   "improve quality of life, and slow disease progression. Most patients require combination therapy,",
+   "which typically includes the following:",
+   "• A medication that targets the renin‑angiotensin aldosterone system, such as",
+   "◦ an ACE inhibitor,",
+   "◦ an ARB, or",
+   "◦ an angiotensin receptor–neprilysin inhibitor (ARNI)",
+   "• A beta‑blocker proven to reduce mortality in hear failure (carvedilol, metoprolol succinate, or",
+   "bisoprolol)",
+   "• One or more diuretics (see Chapter 15)",
+   "• An SGLT2 inhibitor, such dapagliflozin or empagliflozin (discussed in Chapter 13)",
+   "• Hydralazine plus isosorbide dinitrate",
+   "• Digoxin may be added in patients with persistent symptoms despite optimal therapy or in those",
+   "with atrial fibrillation requiring rate control",
+   "Table 10.9 lists common agents used to treat heart failure.",
+   "TABLE 10.9 Common Agents for Heart Failure",
+   "Generic Dosage Dispensing",
+   "Pronunciation Common Dosage",
+   "(Brand) Form Status",
+   "ACE Inhibitors, see Table 10.1",
+   "Aldosterone Antagonists, see Table 15.5",
+   "ARBs, see Table 10.1",
+   "Angiotensin Receptor—Neprilysin Inhibitor",
+   "sacubitril / sak-UE-bi-tril val- tablet sacubitril 97 mg / Rx",
+   "valsartan SAR-tan valsartan 103 mg 2",
+   "(Entresto) times daily",
+   "Beta-Blockers, see Table 10.1",
+   "Digoxin, see Table 10.5",
+   "Loop Diuretics, see Table 15.5",
+  ],
+  "section": "10.5 Heart Failure and Drug Treatments"
+ },
+ {
+  "n": 383,
+  "title": null,
+  "body": [
+   "Generic Dosage Dispensing",
+   "Pronunciation Common Dosage",
+   "(Brand) Form Status",
+   "Nitrates, see Table 10.9",
+   "Combination Vasodilators",
+   "isosorbide eye-soe-SOR-bide tablet 20–40 mg isosorbide Rx",
+   "dinitrate / high-dral-uh-zeen dinitrate / 37.5–75 mg",
+   "hydralazine hydralazine 3 times a",
+   "(BiDil) day",
+   "ACE Inhibitors",
+   "ACE inhibitors are commonly used for patients with HF. They are addressed in the Hypertension and",
+   "Drug Treatments section of this chapter.",
+   "Angiotensin Receptor Blockers",
+   "ARBs may be used for patients with HF. They are addressed in the Hypertension and Drug Treatments",
+   "section of this chapter.",
+   "Angiotensin Receptor–Neprilysin Inhibitors",
+   "ARNIs are commonly used in HF. Sacubitril is sold as a combination product with the ARB valsartan.",
+   "Sacubitril is a prodrug that is converted to an active metabolite that inhibits the enzyme neprilysin,",
+   "which increases diuresis and causes blood vessel dilation. Sacubitril / valsartan (Entresto) is the only",
+   "combination ARNI / ARB available in the United States.",
+   "Pharm Fact",
+   "Sacubitril / valsartan is pronounced sak-UE-bi-tril val-SAR-tan.",
+   "Dosage Forms and Administration",
+   "Available as a prescription only, it is a tablet with several different dose combinations. Technicians",
+   "should be aware of the dose (sacubitril 24 mg and valsartan 26 mg, sacubitril 49 mg and valsartan",
+   "51 mg, and sacubitril 97 mg and valsartan 103 mg).",
+   "Patients who are using an ACE inhibitor and starting this therapy have special administration",
+   "instructions: Discontinue the ACE inhibitor and wait 36 hours or more before starting sacubitril /",
+   "valsartan.",
+   "Safety Alert",
+  ],
+  "section": "Generic Dosage Dispensing"
+ },
+ {
+  "n": 384,
+  "title": null,
+  "body": [
+   "Sacubitril / valsartan is a combination drug that comes in different strengths. Technicians",
+   "should exercise diligence in selecting the correct strength when working with this medication.",
+   "Side Effects",
+   "Hypotension and orthostatic hypotension are side effects. Other side effects include increased",
+   "potassium levels, increased serum creatinine, dizziness, falling, decreased hematocrit and",
+   "hemoglobin, angioedema, renal failure, and cough.",
+   "Contraindications",
+   "Sacubitril / valsartan has several contraindications, including hypersensitivity to either drug or any",
+   "component of the formulation. Patients with a history of angioedema should not use it. It should not",
+   "be used with (or taken within 36 hours of) an ACE inhibitor. Patients with diabetes should not use it in",
+   "combination with aliskiren.",
+   "Cautions and Considerations",
+   "Sacubitril / valsartan has a boxed warning for pregnancy. Use can cause injury and death to the",
+   "developing fetus. When pregnancy is detected, use should be discontinued as soon as possible.",
+   "Drug Interactions",
+   "Sacubitril / valsartan may increase the hyperkalemic effects of other medications that increase",
+   "potassium (such as potassium-sparing diuretics and potassium supplements). It may also increase",
+   "the hypotensive effects of other drugs that lower blood pressure.",
+   "ACE inhibitors should be avoided in patients using it due to increased risk of angioedema.",
+   "Lithium concentrations may be increased.",
+   "Safety Alert",
+   "Sacubitril / valsartan has a boxed warning for risk of injury and death to the developing fetus.",
+   "Beta-Blockers",
+   "Beta-blockers are commonly used to treat HF. They are addressed in the Hypertension and Drug",
+   "Treatments section of this chapter.",
+   "Loop Diuretics",
+   "Loop diuretics are commonly used to treat HF. This drug class works by inhibiting reabsorption of",
+   "sodium, chloride, and water in the kidneys, which ultimately results in fast and profound diuresis (urine",
+   "production). Loop diuretics are addressed in Chapter 15.",
+  ],
+  "section": "Sacubitril / valsartan is a combination drug that comes in different strengths. Technicians"
+ },
+ {
+  "n": 385,
+  "title": null,
+  "body": [
+   "Aldosterone Antagonists",
+   "Aldosterone antagonists are commonly used to treat HF. These agents work by inhibiting the hormone",
+   "aldosterone, which promotes sodium and water reabsorption in the kidneys. This inhibition ultimately",
+   "leads to diuresis. Aldosterone antagonists are addressed in Chapter 15.",
+   "Digoxin",
+   "Digoxin is used for HF and as an antiarrhythmic drug. Digoxin is addressed in the Cardiac Arrhythmias",
+   "and Drug Treatments section of this chapter.",
+   "Combination Vasodilators",
+   "The combination of hydralazine with a nitrate may be used in patients with HF. Both drugs cause",
+   "vasodilation. Isosorbide dinitrate / hydralazine (BiDil), has been shown to improve HF outcomes.",
+   "Dosage Forms and Administration",
+   "Isosorbide dinitrate / hydralazine is available as an oral tablet.",
+   "Side Effects",
+   "Side effects include headache, dizziness, chest pain, hypotension, and weakness.",
+   "Contraindications",
+   "Hypersensitivity to organic nitrates contraindicates use. Concomitant use with PDE-5 inhibitors and",
+   "riociguat is also contraindicated due to risk of life-threatening hypotension.",
+   "Cautions and Considerations",
+   "Severe hypotension may occur. Patients with coronary artery disease should be cautious due to the",
+   "risk of angina and other cardiac abnormalities. The hydralazine component may cause a lupus-like",
+   "syndrome.",
+   "Drug Interactions",
+   "It may enhance the BP-lowering effects of other antihypertensives. PDE-5 inhibitors should not be",
+   "used concurrently. Ergot derivatives may decrease the effects. The isosorbide dinitrate component",
+   "should not be combined with nitric oxide due to increased risk of methemoglobinemia; it may also",
+   "enhance the adverse effects of riociguat.",
+   "Last modified: Wednesday, 17 June 2026, 9:12 AM",
+  ],
+  "section": "Aldosterone Antagonists"
+ },
+ {
+  "n": 386,
+  "title": "10.6 Dyslipidemia, Hypercholesterolemia, Hyperlipidemia,",
+  "body": [
+   "10.6 Dyslipidemia, Hypercholesterolemia, Hyperlipidemia,",
+   "and Drug Treatments",
+   "Cholesterol is an odorless, white, waxlike lipid found in all animal‑derived foods but not plant‑based",
+   "foods. Although often discussed in the context of disease, cholesterol is essential for normal",
+   "physiology. It circulates in the bloodstream and is used by cells throughout the body. For example,",
+   "lymphocytes, adrenal cortical cells, muscle cells, and renal cells use it to make cell membranes and",
+   "steroid hormones, and the liver uses it to make bile acids.",
+   "Elevated blood cholesterol is an important risk factor for MI or a cerebrovascular accident (CVA),",
+   "otherwise known as a stroke. Consequently, drugs that can lower blood cholesterol levels have come",
+   "to play a key role in reducing cardiovascular risk. Dyslipidemia is a condition in which levels of",
+   "atherogenic lipoproteins (protein-lipid complexes that can form abnormal fatty deposits in the",
+   "arteries) are out of balance, having either increased or decreased. A related disease is hyperlipidemia,",
+   "in which the levels of one or more lipoprotein levels are elevated. Excessive cholesterol in the blood is",
+   "hypercholesterolemia.",
+   "The liver synthesizes cholesterol and processes cholesterol from food. It packages lipids—",
+   "primarily triglycerides, cholesterol, and proteins—into structures called lipoproteins, which transport",
+   "fats through the bloodstream. Lipoproteins contain a lipid core surrounded by phospholipids and",
+   "special proteins called apolipoproteins. Lipoproteins are categorized by density and function.",
+   "High-density lipoprotein (HDL) helps remove excess cholesterol from tissues and blood vessels and",
+   "carries it back to the liver for excretion. HDL is often referred to as good cholesterol because elevated",
+   "levels are associated with lower risk for heart disease and stroke.",
+   "Low-density lipoprotein (LDL) is the primary carrier of cholesterol in the body and often called “bad",
+   "cholesterol.” Elevated LDL contributes to the formation of atherosclerotic plaque, which narrows",
+   "arteries and increases the risk of coronary artery disease, MI, and stroke.",
+   "Triglycerides are the main form of stored fat in the body and a major component of lipoproteins. They",
+   "are synthesized from carbohydrates and stored in adipose tissue for energy use. As lipoproteins",
+   "circulate, tissues draw on triglycerides for fuel. Elevated triglyceride levels can contribute to",
+   "dyslipidemia and increase cardiovascular risk, particularly when associated with metabolic syndrome",
+   "or insulin resistance.",
+   "Total cholesterol reflects the combined contribution of LDL, HDL, and triglyceride‑rich lipoproteins.",
+   "Total blood cholesterol tends to rise with age and can amplify other cardiovascular risk factors.",
+   "When excess LDL circulates, it may deposit cholesterol along arterial walls. Over time, these deposits",
+   "form atherosclerotic plaques, a process known as atherosclerosis. Progressive plaque buildup",
+   "narrows the arteries, restricts blood flow, and increases the risk of heart attack or stroke (see Figure",
+   "10.8). Premature atherosclerosis is a common and serious complication of uncontrolled dyslipidemia.",
+  ],
+  "section": "10.6 Dyslipidemia, Hypercholesterolemia, Hyperlipidemia,"
+ },
+ {
+  "n": 387,
+  "title": null,
+  "body": [
+   "FIGURE 10.8 Cross Section of Arteries",
+   "© Custom Medical Stock",
+   "Lifestyle modifications are an important part of preventing and treating dyslipidemia. Most patients",
+   "can achieve an average cholesterol reduction of 10–15% through dietary interventions. The major",
+   "dietary recommendations are to reduce the amount of saturated fats in the diet and increase dietary",
+   "fiber intake. Physical activity is a lifestyle modification that can also be beneficial.",
+   "Cholesterol-lowering drugs are always used as an adjunct to lifestyle modifications. Table 10.10",
+   "presents common lipid-lowering agents. Some work better for decreasing LDLs, some for decreasing",
+   "triglycerides, and others for increasing HDLs.",
+   "TABLE 10.10 Common Antihyperlipidemic Drugs",
+   "Dosage Common Dispensing",
+   "Generic (Brand) Pronunciation",
+   "Form Dosage Status",
+   "HMG-CoA Reductase Inhibitors (Statins)",
+   "atorvastatin (Lipitor) a-tor-va-STAT-in tablet 10–80 mg a day Rx",
+   "fluvastatin (Lescol) floo-va-STAT-in capsule, tablet 20–80 mg a day Rx",
+   "lovastatin (Altoprev, loe-va-STAT-in tablet 20–80 mg a day Rx",
+   "Mevacor)",
+   "pitavastatin (Livalo, pi-TA-va-sta-tin tablet 1–4 mg a day Rx",
+   "Zypitamag)",
+   "pravastatin prav-a-STAT-in tablet 40–80 mg a day Rx",
+   "(Pravachol)",
+   "rosuvastatin roe-soo-va-STAT- capsule 5–40 mg a day Rx",
+   "(Crestor, Ezallor) in sprinkle, tablet",
+   "simvastatin sim-va-STAT-in oral 10–40 mg a day Rx",
+   "(Flolipid, Zocor) suspension,",
+   "tablet",
+   "Fibric Acid Derivatives",
+   "fenofibrate (Antara, fen-oh-FYE-brate capsule, tablet 130–200 mg a Rx",
+   "Lipofen, TriCor) day",
+   "fenofibric acid fen-oh-FYE-brik capsule 30–160 mg a Rx",
+   "(Fibricor, Trilipix) AS-id day",
+   "gemfibrozil (Lopid) jem-FYE-broe-zil tablet 600 mg 2 times Rx",
+   "a day",
+  ],
+  "section": "FIGURE 10.8 Cross Section of Arteries"
+ },
+ {
+  "n": 388,
+  "title": null,
+  "body": [
+   "Common Dispensing",
+   "Generic (Brand) Pronunciation Dosage Form",
+   "Dosage Status",
+   "Bile Acid Sequestrants",
+   "cholestyramine koe-les-TEER-a- packet, 4 g 1–2 times a Rx",
+   "(Prevalite, Questran, meen powder day",
+   "Questran Light)",
+   "colesevelam koe-le-SEV-a-lam packet, tablet 3.75 g a day Rx",
+   "(WelChol)",
+   "colestipol (Colestid) koe-LES-ti-pawl packet, 2–30 g a day Rx",
+   "powder, tablet",
+   "ACL Inhibitor",
+   "bempedoic acid BEM-pe-DOE-ik tablet 180 mg Rx",
+   "(Nexletol) AS-id",
+   "PCSK9 Inhibitors",
+   "alirocumab al-ee-ROK-ue-mab injection 75 mg SubQ Rx",
+   "(Praluent) (prefilled pen every 2 weeks",
+   "or syringe) or 300 mg",
+   "monthly",
+   "evolocumab ee-voe-LOK-ue- injection 40 mg SubQ Rx",
+   "(Repatha) mab (prefilled pen every 2 weeks",
+   "or syringe) or 420 mg",
+   "monthly",
+   "inclisiran (Leqvio) in-KLISS-ih-ran injection 284 mg SubQ Rx",
+   "on Day 1, Day",
+   "90, then every 6",
+   "months",
+   "Other Cholesterol-Lowering Agents",
+   "ezetimibe (Zetia) ee-ZET-e-mib tablet 10 mg a day Rx",
+   "omega-3 fatty acids oh-MEG-a-three capsule 1–4 g a day OTC, Rx",
+   "(Lovaza, Vascepa) FAT-tee AS-ids",
+   "Drugs from different classifications are often prescribed together because they may be synergistic.",
+   "Combination antihyperlipidemic drugs include the following:",
+   "• amlodipine / atorvastatin (Caduet)",
+   "• bempedoic acid / ezetimibe (Nexlizet)",
+   "• ezetimibe / simvastatin (Vytorin)",
+   "• pravastatin / buffered aspirin (Pravigard PAC)",
+   "Some drugs negatively affect cholesterol levels, such as by increasing total cholesterol, LDL, or",
+  ],
+  "section": "Common Dispensing"
+ },
+ {
+  "n": 389,
+  "title": null,
+  "body": [
+   "triglycerides or decreasing HDL. Patients who have hyperlipidemia should avoid these, but, as in other",
+   "situations, the advantages must be weighed against the disadvantages. Certain drugs may adversely",
+   "affect lipoproteins:",
+   "• amiodarone",
+   "• anabolic steroids",
+   "• beta-blockers",
+   "• corticosteroids",
+   "• cyclosporine",
+   "• estrogens",
+   "• loop diuretics",
+   "• progestins",
+   "• protease inhibitors",
+   "• thiazide diuretics",
+   "HMG-CoA Reductase Inhibitors (Statins)",
+   "Statins decrease LDL cholesterol and have beneficial effects on other lipids.",
+   "MedstockPhotos/Shutterstock.com",
+   "An HMG-CoA reductase inhibitor, also known as a statin, inhibits the enzyme that catalyzes the rate-",
+   "limiting step in cholesterol formation. (HMG-CoA reductase is an abbreviated name for the enzyme.)",
+   "Statins decrease LDL cholesterol and have beneficial effects on other lipids. Statins are typically first-",
+   "line therapy for hyperlipidemia. They may also be used to prevent cardiovascular disease in patients",
+   "with a history of heart disease and in those at risk for heart disease.",
+   "Dosage Forms and Administration",
+   "Statins are available in oral dosage forms. Simvastatin is the only statin also available in an oral",
+   "suspension.",
+   "Studies have shown that fluvastatin, lovastatin, and simvastatin may have a greater cholesterol-",
+   "lowering effect when taken at night, because most cholesterol is produced when dietary intake is at",
+   "its lowest (typically overnight). Atorvastatin and rosuvastatin have longer half-lives and can be taken",
+   "any time of day.",
+   "Safety Alert",
+  ],
+  "section": "triglycerides or decreasing HDL. Patients who have hyperlipidemia should avoid these, but, as in other"
+ },
+ {
+  "n": 390,
+  "title": null,
+  "body": [
+   "High-dose (80 mg) simvastatin may increase patient risk of myopathy and rhabdomyolysis.",
+   "Therefore, the 80 mg dose should only be used in patients who have been taking it long term",
+   "without evidence of toxicity.",
+   "Side Effects",
+   "Side effects include GI upset and headache, which may dissipate with time. Patients who have any",
+   "unexplained muscle pain or weakness, especially with fever, should report it to their healthcare",
+   "practitioners immediately. The most serious side effect of all statins is rhabdomyolysis (destruction",
+   "of muscle accompanied by muscle pain that can lead to acute kidney failure). Liver enzymes should",
+   "be monitored regularly.",
+   "Contraindications",
+   "Statins are contraindicated in patients with active liver disease or unexplained persistent elevations of",
+   "liver enzymes or who are pregnant or breast-feeding.",
+   "Pitavastatin and simvastatin should not be taken with cyclosporine.",
+   "Lovastatin and simvastatin should not be used with boceprevir, clarithromycin, cobicistat,",
+   "cyclosporine, erythromycin, gemfibrozil, human immunodeficiency virus (HIV) protease inhibitors,",
+   "itraconazole, ketoconazole, nefazodone, posaconazole, telaprevir, telithromycin, or voriconazole.",
+   "Simvastatin should not be used with danazol.",
+   "Cautions and Considerations",
+   "Rhabdomyolysis and myopathy (a muscular disease marked by muscle pain, tenderness, or",
+   "weakness) are risks. Older adults appear to be at increased risk of myopathy.",
+   "Liver function abnormalities are associated with use. Elevations in liver enzymes may occur and",
+   "generally appear within the first year. Caution should be exercised in patients who consume",
+   "substantial quantities of alcohol, have a history of liver disease, or show signs or symptoms of liver",
+   "disease. Increases in blood glucose levels may occur. Dose adjustment may be necessary in patients",
+   "with kidney dysfunction.",
+   "Drug Interactions",
+   "Statins have multiple drug interactions. Bile acid sequestrants may decrease the bioavailability of",
+   "statins. Fibric acid derivatives may increase the risk of statin side effects. In patients using warfarin,",
+   "statins may increase the international normalized ratio (INR), a laboratory test that measures the time",
+   "it takes blood to clot.",
+   "Amiodarone, dronedarone, macrolide antibiotics, nefazodone, protease inhibitors, and ranolazine may",
+   "increase the levels and risk of myopathy of atorvastatin, lovastatin, and simvastatin. Azole antifungals",
+   "and calcium channel blockers may increase the levels and risk of myopathy of atorvastatin,",
+   "fluvastatin, lovastatin, and simvastatin. Colchicine may increase the risk of myopathy of atorvastatin,",
+   "fluvastatin, lovastatin, pravastatin, and simvastatin. Grapefruit juice slows metabolism of atorvastatin,",
+   "lovastatin, and simvastatin and should be avoided with these drugs; it increases the risk of",
+   "rhabdomyolysis and myopathy.",
+  ],
+  "section": "High-dose (80 mg) simvastatin may increase patient risk of myopathy and rhabdomyolysis."
+ },
+ {
+  "n": 391,
+  "title": null,
+  "body": [
+   "Cimetidine may decrease the triglyceride-lowering effect of atorvastatin. Atorvastatin and simvastatin",
+   "may decrease levels of digoxin.",
+   "Fibric Acid Derivatives (Fibrates)",
+   "Another class of drugs used to lower high cholesterol, especially high triglycerides, is fibric acid",
+   "derivatives. A fibric acid derivative (or fibrate) lowers LDL cholesterol but more markedly decreases",
+   "triglycerides. Fibrates may also be used as an alternative to statins when statins cannot be tolerated.",
+   "The mechanism of action is not fully understood. More information on fibrates can be found in Table",
+   "10.10.",
+   "Put Down Roots",
+   "Generic names for fibrates contain the drug stem -fibr-.",
+   "Fenofibrate and fenofibric acid are indicated for hypertriglyceridemia, primary hypercholesterolemia,",
+   "and mixed dyslipidemia. Gemfibrozil is indicated for hypertriglyceridemia and preventing",
+   "cardiovascular disease.",
+   "Dosage Forms and Administration",
+   "They can be taken with or without food. Tablets should be swallowed whole. Capsules should not be",
+   "opened.",
+   "Side Effects",
+   "Common side effects include upset stomach, diarrhea, indigestion, and abdominal cramps. The",
+   "effects may improve over time and can be diminished by taking the medication with food. Fenofibrate",
+   "may cause fatigue and muscle aches.",
+   "Contraindications",
+   "Fenofibrate, fenofibric acid, and gemfibrozil are contraindicated in patients with active liver disease,",
+   "severe kidney dysfunction, and gallbladder disease. Fenofibrate and fenofibric acid are",
+   "contraindicated while breast-feeding. Gemfibrozil is contraindicated in patients using repaglinide.",
+   "Cautions and Considerations",
+   "Most patients with gallbladder problems should not use these drugs, and caution should be exercised",
+   "when combined with statins because rhabdomyolysis can occur.",
+   "Drug Interactions",
+   "Gemfibrozil may increase the risk of myopathy in patients using statins. It may also increase the",
+   "adverse effects of ezetimibe.",
+  ],
+  "section": "Cimetidine may decrease the triglyceride-lowering effect of atorvastatin. Atorvastatin and simvastatin"
+ },
+ {
+  "n": 392,
+  "title": null,
+  "body": [
+   "Bile Acid Sequestrants",
+   "Cholesterol is a major precursor to bile acid. A bile acid sequestrant forms a nonabsorbable complex",
+   "with bile acids in the intestines, which is eliminated in the feces. The increased excretion of bile acids",
+   "results in increased conversion of cholesterol to bile acid. This effectively lowers serum cholesterol",
+   "levels.",
+   "Bile acid sequestrants are indicated for patients with hypercholesterolemia. Colesevelam has",
+   "additional indications of heterozygous familial hypertriglyceridemia and Type 2 diabetes.",
+   "Cholestyramine has an indication for itchy skin associated with partial biliary obstruction.",
+   "Dosage Forms and Administration",
+   "Other medications should be administered at least one hour before or four hours after a bile acid",
+   "sequestrant.",
+   "Cholestyramine is available in oral powder in a large container or individual packets. Both should be",
+   "prepared in a suspension and not taken in dry form. The suspension should not be sipped or held in",
+   "the mouth for long periods due to the risk of tooth discoloration or enamel decay.",
+   "Colesevelam is available as a packet that contains granules for oral suspension and tablets. The",
+   "granules should not be taken in the dry form. Regardless of the dosage form, it should be taken with",
+   "food.",
+   "Colestipol tablets should be taken one at a time and swallowed whole with plenty of liquid. Powder",
+   "forms should not be administered in dry form.",
+   "Side Effects",
+   "GI side effects are common. Constipation or diarrhea and weakness and flu-like symptoms may",
+   "occur.",
+   "Contraindications",
+   "Cholestyramine and colestipol are contraindicated in complete biliary obstruction. Colesevelam",
+   "should not be used in patients with bowel obstruction, triglyceride levels greater than 500 mg/dL, or",
+   "history of triglyceride-induced pancreatitis.",
+   "Cautions and Considerations",
+   "They should be used cautiously in patients with a triglyceride level greater than 300 mg/dL because",
+   "they may further elevate triglyceride levels.",
+   "Absorption of fat-soluble vitamins may be decreased. They should be used with caution in patients",
+   "with fat-soluble vitamin deficiencies.",
+   "They may produce or exacerbate constipation and cause fecal impaction.",
+  ],
+  "section": "Bile Acid Sequestrants"
+ },
+ {
+  "n": 393,
+  "title": null,
+  "body": [
+   "Drug Interactions",
+   "They may decrease absorption of other drugs taken concurrently. Other drugs should be taken one",
+   "hour before or six hours after bile acid sequestrants.",
+   "ATP Citrate Lyase (ACL) Inhibitors",
+   "An adenosine triphosphate–citrate lyase (ACL) inhibitor lowers LDL by blocking ACL, an enzyme that",
+   "functions upstream of HMG-CoA reductase in the cholesterol synthesis pathway. It decreases",
+   "cholesterol production in the liver and upregulates LDL receptors, increasing LDL clearance from the",
+   "bloodstream.",
+   "Bempedoic acid (Nexletol) is the only ACL inhibitor available in the United States. It is indicated for",
+   "patients who cannot tolerate statins, with heterozygous familial hypercholesterolemia, and with",
+   "established cardiovascular disease who require additional LDL lowering.",
+   "Dosage Forms and Administration",
+   "Bempedoic acid is available in oral tablets that are taken once a day with or without food.",
+   "Side Effects",
+   "Side effects include upper respiratory tract infection, muscle spasms, hyperuricemia, back pain,",
+   "abdominal pain or discomfort, bronchitis, pain in extremity, anemia, and elevated liver enzymes.",
+   "Although it affects cholesterol synthesis, it has a lower risk of muscle‑related adverse",
+   "effects compared with statins because it is activated primarily in the liver and not in skeletal muscle.",
+   "Contraindications",
+   "Bempedoic acid has no contraindications.",
+   "Cautions and Considerations",
+   "Bempedoic acid should be avoided during pregnancy and breastfeeding due to lack of safety data and",
+   "similar precautions taken with other cholesterol‑lowering therapies.",
+   "It may increase uric acid; levels should be monitored, and it should be used cautiously in patients with",
+   "gout.",
+   "Tendon rupture has occurred. Discontinue the drug at the first sign of tendon rupture, and avoid it in",
+   "patients who have a history of tendon disorders or tendon rupture.",
+   "Drug Interactions",
+   "The levels of the statins pravastatin and simvastatin increase with use. Avoid doses greater than",
+   "40 mg of pravastatin and 20 mg of simvastatin.",
+  ],
+  "section": "Drug Interactions"
+ },
+ {
+  "n": 394,
+  "title": null,
+  "body": [
+   "PCSK9 Inhibitors",
+   "Proprotein convertase subtilisin / kexin type 9 (PCSK9) inhibitors are lipid‑lowering medications that",
+   "dramatically reduce LDL cholesterol levels. PCSK9 is a protein that binds to LDL receptors on the liver",
+   "and marks them for degradation. By inhibiting PCSK9, these drugs increase the number of LDL",
+   "receptors available to remove LDL cholesterol from the bloodstream, resulting in significant LDL",
+   "lowering.",
+   "Two monoclonal antibody PCSK9 inhibitors—alirocumab (Praluent) and evolocumab (Repatha)—and",
+   "one small‑interfering RNA (siRNA) therapy—inclisiran (Leqvio)—are available in the United States",
+   "(2026). They are indicated for patients who require substantial LDL lowering despite maximally",
+   "tolerated statin therapy, including those with heterozygous or homozygous familial",
+   "hypercholesterolemia and those with established ASCVD.",
+   "Dosage Forms and Administration",
+   "PCSK9 inhibitors are administered by SubQ injection. Doses may vary based on LDL levels, patient",
+   "characteristics, and prescribing guidance.",
+   "Side Effects",
+   "PCSK9 inhibitors are generally well tolerated. Common side effects include injection‑site",
+   "reactions (redness, soreness, swelling), nasopharyngitis, upper respiratory tract infection, flu‑like",
+   "symptoms, back pain, arthralgia or myalgia, and diarrhea.",
+   "Because they do not affect hepatic cholesterol synthesis, they have minimal muscle‑related adverse",
+   "effects, especially compared with statins.",
+   "Contraindications",
+   "PCSK9 inhibitors have no absolute contraindications listed in FDA labeling.",
+   "Cautions and Considerations",
+   "PCSK9 inhibitors should be avoided in patients who are pregnant or breastfeeding unless the potential",
+   "benefit outweighs risk (limited data).",
+   "Use with caution in patients with significant liver impairment.",
+   "Drug Interactions",
+   "PCSK9 inhibitors have no significant drug–drug interactions, which is a major advantage.",
+   "Other Cholesterol-Lowering Agents",
+   "Ezetimibe (Zetia), a cholesterol absorption inhibitor, lowers cholesterol by inhibiting the absorption of",
+  ],
+  "section": "PCSK9 Inhibitors"
+ },
+ {
+  "n": 395,
+  "title": null,
+  "body": [
+   "cholesterol at the “brush border” of the small intestine (its lining, covered by numerous folds called",
+   "microvilli). This leads to decreased delivery of cholesterol to the liver. Ezetimibe has the additional",
+   "benefit of increasing HDL.",
+   "Omega-3 fatty acids (Lovaza, Vascepa) are used primarily for hypertriglyceridemia. Although they are",
+   "widely available as OTC dietary supplement products, prescription forms exist. Vascepa has an",
+   "additional indication for cardiovascular risk reduction in patients with mild hypertriglyceridemia. The",
+   "mechanism of action is not fully understood. It is thought that they decrease liver production of very",
+   "low-density lipoproteins, which are highly atherogenic.",
+   "Dosage Forms and Administration",
+   "Ezetimibe tablets may be taken without regard to meals. However, administration should be at least",
+   "two hours before or four hours after bile acid sequestrants.",
+   "Omega-3 fatty acids capsules should be administered whole. Lovaza may be taken with or without",
+   "food. It is recommended patients take Vascepa with food.",
+   "Side Effects",
+   "Side effects of ezetimibe include upper respiratory tract infections, sinusitis, diarrhea, and pain in",
+   "joints and extremities.",
+   "Omega-3 fatty acid use may result in diarrhea, eructation (burping), halitosis (bad breath), or GI upset.",
+   "Contraindications",
+   "Hypersensitivity to omega-3 fatty acids contraindicates use. Ezetimibe is contraindicated when used",
+   "with a statin in patients with active liver disease.",
+   "Cautions and Considerations",
+   "Use ezetimibe with caution in patients with liver or kidney disease.",
+   "Gemfibrozil may enhance the adverse effects of ezetimibe.",
+   "Omega-3 fatty acids should be used with caution or avoided in patients with fish or shellfish allergies.",
+   "Bleeding has been reported.",
+   "Drug Interactions",
+   "Ezetimibe should not be used with gemfibrozil due to the risk of myopathy. Bile acid sequestrants may",
+   "decrease the absorption of ezetimibe, and dosing should be separated by several hours. Omega-3",
+   "fatty acids may increase the effect of anticoagulants.",
+   "Last modified: Wednesday, 17 June 2026, 9:13 AM",
+  ],
+  "section": "cholesterol at the “brush border” of the small intestine (its lining, covered by numerous folds called"
+ },
+ {
+  "n": 396,
+  "title": "10.7 Clotting Disorders, Stroke, and Drug Treatments",
+  "body": [
+   "10.7 Clotting Disorders, Stroke, and Drug Treatments",
+   "Thrombin is an enzyme in blood plasma that causes blood clotting. Thrombin reacts with fibrinogen,",
+   "a protein produced in the liver, to create fibrin. Fibrin, a protein, arranges into threads that trap",
+   "circulating platelets, which eventually forms a blood clot. Blood clots present a serious and potentially",
+   "life-threatening problem. Thrombi (singular: thrombus) are clots that stay attached to their points of",
+   "origin; emboli (singular: embolus) are abnormal particles, including clots and air bubbles, that circulate",
+   "in the blood. Thrombi and emboli develop from abnormalities, such as the following:",
+   "• blood coagulation, resulting in hypercoagulability (excessive coagulation)",
+   "• blood flow, leading to stasis (a slowing of the flow of circulating blood)",
+   "• platelet adhesiveness, resulting in hypercoagulability",
+   "• vessel walls (from damage or surgery)",
+   "Venous thrombi usually form in areas of low-velocity blood flow, areas of surgical or other vein injury,",
+   "or large venous sinuses (pockets formed by valves in deep veins). Symptoms include swelling,",
+   "discoloration, and pain. A piece of a clot may break off and travel to the lung or cause a sudden",
+   "blocking of the pulmonary artery; this is a pulmonary embolism (PE). Some patients have a deep vein",
+   "thrombosis (DVT), a blood clot in one or more deep veins. DVT typically occurs in the legs; a DVT that",
+   "is proximal (at or superior to [higher than] the knee) is the most serious and may be fatal. DVT has",
+   "several risk factors:",
+   "• age over 40 years",
+   "• bed rest for more than four days",
+   "• estrogen combined with nicotine",
+   "• high-dose estrogen therapy",
+   "• major illness",
+   "• obesity",
+   "• pregnancy",
+   "• previous DVT",
+   "• surgery",
+   "• trauma",
+   "• varicose veins",
+   "Two classes of drugs—anticoagulants and antiplatelets—are used to reduce the risk of blood clots. An",
+   "anticoagulant prevents clot formation by inhibiting clotting factors; an antiplatelet reduces the risk of",
+   "clot formation by inhibiting platelet aggregation (the sticking or clumping together of platelets). Drugs",
+   "in a third class, thrombolytics, dissolve clots that have already formed.",
+   "Cell damage activates a pathway of coagulation, or clotting cascade (also referred to as coagulation",
+   "cascade), as shown in Figure 10.9. Each step involves the activation of a factor, which then triggers",
+   "the next step, until a fibrin clot is formed. However, vessel blockage can occur as the result of fat, air,",
+   "and debris entering blood circulation. If any factor along the path is missing, blood may not clot, as",
+   "occurs in people with hemophilia.",
+  ],
+  "section": "10.7 Clotting Disorders, Stroke, and Drug Treatments"
+ },
+ {
+  "n": 397,
+  "title": null,
+  "body": [
+   "FIGURE 10.9 Clotting Cascade",
+   "Each step of the cascade is necessary for the appropriate formation",
+   "of clots in the body.",
+   "© Paradigm Education Solutions",
+   "▸ View long description",
+   "The brain is an oxygen-rich organ and requires a constant supply of oxygenated blood to keep brain",
+   "tissue alive and functional. A CVA is the result of an event that interrupts the oxygen supply to a",
+   "localized area of the brain. Consequently, it is considered a medical emergency. It can be a finite",
+   "event, an ongoing event, or a series of prolonged occurrences. A stroke may develop over several",
+   "hours, days, or months. If the block in blood flow is brief, an individual may experience a transient",
+   "ischemic attack (TIA), or temporary neurologic changes. A TIA may be an important warning sign and",
+   "predictor of imminent stroke.",
+   "Symptoms of a stroke come on suddenly and include the following:",
+   "• numbness or weakness of the face, arm, or leg (especially on one side of the body)",
+   "• confusion and difficulty speaking or understanding speech",
+   "• trouble seeing in one or both eyes",
+   "• dizziness and loss of balance or coordination",
+   "• severe headache with no known cause",
+   "Two major types of strokes exist: ischemic and hemorrhagic. An ischemic stroke occurs when a",
+   "blood clot obstructs a blood vessel supplying the brain. It can cause cerebral infarction (formation of",
+   "necrotic tissue in the brain). A hemorrhagic stroke occurs when a blood vessel ruptures, causing",
+   "cerebral hemorrhage (bleeding in or around the brain).",
+   "Ischemic stroke is the most common type. It may occur after a newly formed thrombus becomes",
+   "lodged at its site of origin in a cerebral blood vessel or a blood clot outside the brain disrupts blood",
+   "flow to the brain. As the lumen (cavity) of the blood vessel narrows and becomes obstructed, blood",
+   "flow through the vessel slows, diminishes, and may even cease. The reduced blood supply to the brain",
+   "is called cerebral ischemia, and tissue necrosis, called infarction, may follow (see Figure 10.10).",
+  ],
+  "section": "FIGURE 10.9 Clotting Cascade"
+ },
+ {
+  "n": 398,
+  "title": null,
+  "body": [
+   "FIGURE 10.10 Ischemic and Hemorrhagic Strokes",
+   "An ischemic stroke occurs when a thrombus becomes lodged in a",
+   "cerebral blood vessel (left). A hemorrhagic stroke occurs when a",
+   "vessel ruptures (right).",
+   "Elen Bushe/Shutterstock.com",
+   "▸ View long description",
+   "A hemorrhagic stroke is a rupture in a blood vessel that supplies an area of the brain. It may be",
+   "marked by the sudden onset of severe headache, stiff neck, stupor, or a combination of these",
+   "symptoms. Its effects are likely to be long lasting. Risk factors include high BP, cigarette smoking, and",
+   "excessive alcohol intake. In these conditions, tiny vessels in the brain become weakened and may",
+   "form an aneurysm, a thin-walled protrusion in an artery wall that can easily burst.",
+   "Risk factors for both types of stroke include advanced age, male sex, hypertension, smoking, alcohol",
+   "abuse, diabetes, and high cholesterol levels. Stroke treatment encompasses preventive and",
+   "management measures. Antiplatelet therapy, anticoagulant therapy, thrombolytic intervention,",
+   "cerebrovascular surgery, nonpharmacological therapy, and poststroke management are the most",
+   "common. Pharmacologic treatment options for TIAs and prevention of initial strokes include",
+   "antiplatelet and anticoagulant agents.",
+   "In the aftermath of a stroke, determining the cause is critical for establishing optimal therapy.",
+   "Antiplatelets, anticoagulants, and thrombolytic agents play important but very different roles. For",
+   "example, treating a hemorrhage with anticoagulant or thrombolytic agents would be detrimental.",
+   "Antiplatelet agents prevent platelet activation and formation of the platelet plug and are often used to",
+   "prevent recurrent thrombotic stroke and initial episodes in high-risk patients.",
+   "Practice Tip",
+   "Treatment goals for stroke should include confirming the diagnosis of its cause, evaluating the",
+   "cause, stabilizing the event, and then establishing a plan to prevent further damage to the brain.",
+   "Thrombotic stroke is an ischemic stroke caused by a blood clot that develops in rather than outside of",
+   "the brain. Treatment options include anticoagulant and thrombolytic agents (see Table 10.11).",
+  ],
+  "section": "FIGURE 10.10 Ischemic and Hemorrhagic Strokes"
+ },
+ {
+  "n": 399,
+  "title": null,
+  "body": [
+   "Anticoagulant agents interfere with the synthesis or activation of the coagulation factors in the blood.",
+   "Formed clots can continue to expand and cause greater neurologic damage; anticoagulant agents",
+   "may prevent this. They are routinely used to treat acute cardioembolic stroke (resulting from the heart",
+   "circulating an emboli) and used for DVT and PE as well.",
+   "Thrombolytic agents, also known as thrombolytics or fibrinolytics, differ in one important aspect.",
+   "Whereas anticoagulant agents can help prevent existing emboli and thrombi from expanding,",
+   "thrombolytic agents actually dissolve them. Primary indications for thrombolytic therapy include the",
+   "following:",
+   "• acute ischemic stroke",
+   "• pulmonary embolism",
+   "• acute MI (for the lysis of thrombi in coronary arteries)",
+   "Work Wise",
+   "Thrombolytics may be referred to as “clot busters” because they can dissolve blood clots.",
+   "Additional information can be found in the Thrombolytics section of this chapter.",
+   "TABLE 10.11 Common Anticoagulants, Antiplatelets,",
+   "Thrombolytics and Their Antidotes",
+   "Generic Dispensing",
+   "Pronunciation Dosage Form Common Dosage",
+   "(Brand) Status",
+   "Anticoagulant Agents",
+   "Direct Thrombin Inhibitors",
+   "bivalirudin bye-VAL-i-roo- injection varies; 1.75 mg/kg/ Rx",
+   "(Angiomax) din hr is common",
+   "dabigatran da-BIG-a-tran capsule 150 mg 2 times a Rx",
+   "(Pradaxa) day",
+   "Heparin and Low-Molecular-Weight Heparins",
+   "dalteparin dal-TEP-a-rin injection 200 units/kg/day Rx",
+   "(Fragmin) divided into 2",
+   "doses",
+   "enoxaparin ee-nox-a-PAIR-in injection 1–1.5 mg/kg/day Rx",
+   "(Lovenox) given 1–2 times a",
+   "day",
+  ],
+  "section": "Anticoagulant agents interfere with the synthesis or activation of the coagulation factors in the blood."
+ },
+ {
+  "n": 400,
+  "title": null,
+  "body": [
+   "Generic Dispensing",
+   "Pronunciation Dosage Form Common Dosage",
+   "(Brand) Status",
+   "heparin or HEP-a-rin injection IV: doses Rx",
+   "unfractionated individualized but",
+   "heparin often in thousands",
+   "of units per",
+   "infusion",
+   "SubQ: 3,000–5,000",
+   "units 2–3 times a",
+   "day",
+   "Factor Xa Inhibitors",
+   "apixaban a-PIX-a-ban tablet 2.5–10 mg 2 times Rx",
+   "(Eliquis) a day",
+   "edoxaban e-DOX-a-ban tablet 60 mg 1 time a day Rx",
+   "(Savaysa)",
+   "fondaparinux fon-da-PAIR-i- injection 2.5–10 mg 1 time a Rx",
+   "(Arixtra) nux day",
+   "rivaroxaban ri-va-ROX-a-ban tablet 2.5–20 mg 1 time a Rx",
+   "(Xarelto) day",
+   "Vitamin K Antagonist",
+   "warfarin WAR-far-in tablet 2.5–10 mg a day Rx",
+   "Antidotes",
+   "Antidote for Dabigatran",
+   "idarucizumab EYE-da-roo-KIZ- injection 5g Rx",
+   "(Praxbind) ue-mab",
+   "Antidote for Heparin",
+   "protamine PROE-ta-meen injection based on degree of Rx",
+   "sulfate SUL-fate heparin reversal",
+   "desired",
+   "Antidote for Oral Factor Xa Inhibitors",
+   "andexanet alfa an-DEX-a-net AL- injection varies Rx",
+   "(Andexxa) fa",
+   "Antidote for Warfarin",
+  ],
+  "section": "Generic Dispensing"
+ },
+ {
+  "n": 401,
+  "title": null,
+  "body": [
+   "Generic Dispensing",
+   "Pronunciation Dosage Form Common Dosage",
+   "(Brand) Status",
+   "phytonadione, fye-toe-na-DYE- injection 1–10 mg a dose OTC, Rx",
+   "vitamin K own",
+   "(Mephyton)",
+   "Antiplatelets",
+   "General Antiplatelet Agents",
+   "aspirin (various) AS-pir-in capsule, 81–325 mg OTC, Rx",
+   "chewable tablet, daily for antiplatelet",
+   "packet, use (higher doses",
+   "suppository for pain/fever)",
+   "tablet",
+   "clopidogrel kloh-PID-oh-grel tablet 75 mg a day Rx",
+   "(Plavix)",
+   "prasugrel PRA-soo-grel tablet 10 mg a day Rx",
+   "(Effient)",
+   "ticagrelor tye-KA-grel-or tablet 90 mg 2 times a Rx",
+   "(Brilinta) day",
+   "Glycoprotein Antagonists",
+   "eptifibatide ep-ti-FIB-a-tide injection bolus: 180 mcg/kg Rx",
+   "(Integrilin) infusion: 2 mcg/kg/",
+   "min (up to 15 mg/",
+   "hr)",
+   "tirofiban tye-roe-FYE-ban injection initial dose: Rx",
+   "(Aggrastat) 25 mcg/kg",
+   "infusion: 0.15 mcg/",
+   "kg/min",
+   "Thrombolytic Agents",
+   "alteplase AL-te-plase injection 90–100 mg Rx",
+   "(Activase)",
+   "tenecteplase ten-EK-te-plase injection 30–50 mg Rx",
+   "(TNKase)",
+   "Direct Thrombin Inhibitors",
+   "Direct thrombin inhibitors bind directly to thrombin. They can inhibit circulating thrombin and thrombin",
+   "that is bound to fibrin. They may have a more predictable anticoagulant effect than heparins.",
+  ],
+  "section": "Generic Dispensing"
+ },
+ {
+  "n": 402,
+  "title": null,
+  "body": [
+   "Bivalirudin (Angiomax) is used to treat patients with unstable angina who are undergoing",
+   "percutaneous coronary intervention (PCI), a nonsurgical procedure in which a catheter is used to",
+   "place a stent to open blood vessels in the heart. It is a specific and reversible thrombin inhibitor.",
+   "Bivalirudin is also appropriate for patients with heparin-induced thrombocytopenia who are",
+   "undergoing PCI. (See the Cautions and Considerations section under Heparin and Low-Molecular-",
+   "Weight Heparins later in this chapter for information on heparin-induced thrombocytopenia.)",
+   "Dabigatran (Pradaxa) is a direct thrombin inhibitor indicated for the treatment and prevention of",
+   "venous thrombosis and PE and the prevention of a stroke in nonvalvular atrial fibrillation (atrial",
+   "fibrillation caused by conditions other than heart valve disorders).",
+   "Dosage Forms and Administration",
+   "Dabigatran is administered orally and can be taken with or without food. It must be stored and",
+   "dispensed in the original container (either a bottle or blister packs). Once a bottle is opened, it must be",
+   "used within four months. Bivalirudin is administered via injection.",
+   "Safety Alert",
+   "Some dosage forms of bivalirudin are prediluted; others are vials whose contents need to be",
+   "diluted before administration.",
+   "Side Effects",
+   "Common side effects of dabigatran include nausea, headache, back pain, and bleeding due to",
+   "excessive anticoagulation. Side effects of bivalirudin include hypotension, pain, headache, nausea,",
+   "bleeding, and back pain. Common side effects of dabigatran include GI issues and hemorrhage.",
+   "Contraindications",
+   "Direct thrombin inhibitors are contraindicated in active bleeding. Dabigatran is also contraindicated in",
+   "patients who have a mechanical prosthetic heart valve.",
+   "Cautions and Considerations",
+   "Direct thrombin inhibitors increase the risk of potentially fatal bleeding. They should be discontinued",
+   "several days before surgery, if possible. Patients should report any signs of bleeding to their",
+   "prescribers and follow instructions regarding laboratory tests.",
+   "Safety Alert",
+   "Dabigatran carries multiple boxed warnings and must also be dispensed with a Medication",
+   "Guide.",
+   "Dabigatran must be dispensed with an FDA Medication Guide and carries boxed warnings. One Is for",
+  ],
+  "section": "Bivalirudin (Angiomax) is used to treat patients with unstable angina who are undergoing"
+ },
+ {
+  "n": 403,
+  "title": null,
+  "body": [
+   "an increased risk of thrombotic events if it is discontinued prematurely. Another is for risk of spinal or",
+   "epidural hematoma. Older adults should use it with extreme caution, and other alternatives should be",
+   "considered due to increased risk of hemorrhage or stroke. Dabigatran should be used cautiously in",
+   "patients who have kidney impairment; dose adjustment is necessary.",
+   "Emergency dabigatran reversal can be achieved with the use of idarucizumab (Praxbind). It is",
+   "reserved for patients who are using dabigatran and require emergency surgery or urgent procedures",
+   "or have life-threatening or uncontrolled bleeding. It is given IV as two 2.5 g doses.",
+   "Drug Interactions",
+   "Direct thrombin inhibitors may enhance the risk of bleeding with other anticoagulants. Concurrent use",
+   "should be avoided if possible.",
+   "Urokinase may enhance the anticoagulant effects of dabigatran. P-glycoprotein inducers (such as",
+   "carbamazepine, clotrimazole, phenytoin, rifampin, and spironolactone) decrease concentrations of",
+   "dabigatran; P-glycoprotein inhibitors (such as amiodarone, clarithromycin, dronedarone, itraconazole,",
+   "ketoconazole, and verapamil) may increase concentrations.",
+   "Workplace Wisdom",
+   "More manufacturers are prepackaging drugs so they will not have to be repackaged in the",
+   "pharmacy. This practice has several benefits:",
+   "1. It reduces the chance that the drug will be handled inappropriately or exposed to unclean or",
+   "unsafe environments.",
+   "2. It protects light- and moisture-sensitive drugs by allowing them to stay in their original",
+   "containers.",
+   "3. It may reduce confusion for patients taking multiple medications, because the bottle differs",
+   "from those of other drugs they have received from the pharmacy.",
+   "4. It may be safer for the technician and pharmacist who dispense the drugs, particularly",
+   "teratogenic drugs, which should not be handled by pregnant individuals.",
+   "Heparin and Low-Molecular-Weight Heparins",
+   "Heparin is a naturally occurring circulatory anticoagulant produced in mast cells (immune system",
+   "cells). It works by inhibiting clotting factors in the clotting cascade and inactivating thrombin and",
+   "factor Xa. It does not dissolve a thrombus (clot that stays in place) but will help stabilize the thrombus",
+   "and prevent emboli (clots that circulate) from breaking off the thrombus and circulating in the blood.",
+   "Safety Alert",
+   "Heparin flushes are dilute solutions used to keep IV lines patent. They should not be confused",
+   "with therapeutic doses of heparin.",
+   "Heparin is indicated to prevent and treat thromboembolic disorders (relating to the blocking of a blood",
+  ],
+  "section": "an increased risk of thrombotic events if it is discontinued prematurely. Another is for risk of spinal or"
+ },
+ {
+  "n": 404,
+  "title": null,
+  "body": [
+   "vessel by a particle that has broken off of a thrombus), such as DVT or PE, and treat thrombotic",
+   "complications associated with atrial fibrillation, to prevent clotting in arterial and cardiac surgery, and",
+   "as an anticoagulant for dialysis. Commercially available heparin is derived from porcine (pig) mucosal",
+   "tissue.",
+   "Low-molecular-weight heparins are a class of anticoagulants derived from heparin. A low-molecular-",
+   "weight heparin (LMWH) works similarly to heparin but affects factor Xa more than it affects thrombin.",
+   "The benefits is that dosing is more predictable, they can be injected SubQ (by the patient, if",
+   "appropriately trained), and have longer half-lives, allowing them to be dosed once or twice a day.",
+   "LMWHs are often the anticoagulants of choice during pregnancy and used as bridge therapy from IV",
+   "heparin to oral warfarin. Like commercially available heparin, LMWHs are derived from porcine",
+   "mucosal tissue.",
+   "Dalteparin (Fragmin) is an LMWH used to prevent thromboembolism. Enoxaparin (Lovenox), another",
+   "LMWH, is used to prevent thrombosis after surgery and to treat DVT with or without PE.",
+   "Dosage Forms and Administration",
+   "Dosage of heparin is measured not in milligrams but in units based on biologic activity; the pharmacy",
+   "technician must convert units to milliliters to determine the correct volume. Heparin for therapeutic",
+   "anticoagulation is administered only IV or SubQ; it must never be given via intramuscular (IM) injection",
+   "due to the risk of hematoma (internal pooling of blood).",
+   "LMWH products are available in vials and prefilled syringes with an attached needle intended for SubQ",
+   "injection. Although doses are fixed by the manufacturer, prescribers sometimes use a dose based on",
+   "body weight. If a pharmacy technician receives a prescription for a fraction of a dose or a mixed dose,",
+   "it is prudent to check with the prescriber to ensure accuracy.",
+   "Put Down Roots",
+   "LMWHs end with the suffix -parin.",
+   "Dalteparin, like heparin, is dosed in units. Enoxaparin is dosed in milligrams.",
+   "Side Effects",
+   "Common side effects of heparin include bruising, bleeding due to excessive anticoagulation, and",
+   "thrombocytopenia. Heparin should be used with caution because hemorrhaging may easily occur.",
+   "Side effects of LMWHs include bruising, bleeding due to excessive anticoagulation, fever, pain at the",
+   "injection site, and thrombocytopenia.",
+   "Contraindications",
+   "Heparin should not be used in patients with severe thrombocytopenia or uncontrolled active bleeding.",
+   "Full-dose heparin should also be avoided when proper coagulation tests cannot be obtained.",
+   "Hypersensitivity to pork products also contraindicates use.",
+  ],
+  "section": "vessel by a particle that has broken off of a thrombus), such as DVT or PE, and treat thrombotic"
+ },
+ {
+  "n": 405,
+  "title": null,
+  "body": [
+   "Safety Alert",
+   "Hospital pharmacy technicians must be very careful to dispense the appropriate syringe and",
+   "needle for SubQ heparin injections. If an IM syringe and needle are dispensed, serious damage",
+   "can occur. Pharmacy personnel should know which drugs need which syringes.",
+   "Concurrent use of LMWHs with other anticoagulants should be avoided.",
+   "LMWHs are contraindicated in patients who have a history of heparin-induced thrombocytopenia (see",
+   "Cautions and Considerations), a hypersensitivity to heparin or pork products, or active major bleeding.",
+   "Cautions and Considerations",
+   "LMWHs have a boxed warning for the risk of epidural or spinal hematoma when undergoing",
+   "anesthesia or spinal puncture.",
+   "Heparin-induced thrombocytopenia (HIT), a potentially fatal immune-mediated reaction caused by",
+   "heparin or LMWH, is a rare but serious side effect. HIT is detected primarily through a significant drop",
+   "in platelet count. To determine the presence of HIT, patients should report any skin rashes or signs of",
+   "bleeding to their prescribers right away. Patients who have a history of HIT should not use LMWH.",
+   "Protamine sulfate is an antidote to heparin. It works by combining with heparin to form a complex",
+   "that does not exert anticoagulant effects. It is used when a patient is hemorrhaging or has a high risk",
+   "of hemorrhage. Approximately 1 mg of protamine sulfate neutralizes 100 units of heparin.",
+   "LMWHs require dose adjustment in patients who have impaired renal function; they are",
+   "contraindicated in some cases of severe kidney problems. Patients should inform their prescribers",
+   "and pharmacists if they know they have kidney disease.",
+   "Drug Interactions",
+   "Heparin and LMWHs may enhance the risk of serious bleeding posed by other anticoagulants.",
+   "Concurrent use should be avoided, if possible.",
+   "Factor Xa Inhibitors",
+   "Factor Xa is a clotting factor that is central to coagulation. Factor Xa inhibitors are anticoagulants that",
+   "block its activity and prevent blood clots from developing or getting worse. They can directly or",
+   "indirectly inhibit factor Xa. See Table 10.11 for more information.",
+   "The individual drugs within the factor Xa inhibitor class have differing indications. Table 10.12",
+   "illustrates the therapeutic uses for each drug.",
+  ],
+  "section": "Safety Alert"
+ },
+ {
+  "n": 406,
+  "title": null,
+  "body": [
+   "TABLE 10.12 Indications for Factor Xa Inhibitors",
+   "Reduce",
+   "DVT DVT/PE Stroke/Systemic",
+   "Drug Recurrent DVT/",
+   "Prophylaxis Treatment Embolism in NVAF",
+   "PE",
+   "apixaban Yes Yes Yes Yes",
+   "edoxaban No Yes Yes Yes",
+   "fondaparinux Yes Yes Yes No",
+   "rivaroxaban Yes Yes Yes Yes",
+   "Dosage Forms and Administration",
+   "Apixaban (Eliquis) and edoxaban (Savaysa) may be administered without regard to meals. If patients",
+   "are unable to swallow whole tablets, tablets may be crushed and suspended in water or juice or mixed",
+   "with applesauce. Rivaroxaban (Xarelto) may be administered with or without food at lower doses (up",
+   "to 10 mg). Doses of 15 mg or more should be taken with food. Rivaroxaban tablets may be crushed",
+   "and mixed with applesauce. Fondaparinux (Arixtra) is an injectable drug available as a prefilled",
+   "syringe for SubQ administration that should not be administered IM.",
+   "Side Effects",
+   "Bleeding is a common side effect.",
+   "Contraindications",
+   "They are contraindicated in active bleeding. Fondaparinux is contraindicated in severe kidney",
+   "impairment, bacterial endocarditis, and thrombocytopenia associated with a positive test for",
+   "antiplatelet antibodies in the presence of fondaparinux.",
+   "Cautions and Considerations",
+   "The oral factor Xa inhibitors—apixaban, edoxaban, and rivaroxaban—must be dispensed with",
+   "Medication Guides. Factor Xa inhibitors have boxed warnings. One is for a risk of spinal or epidural",
+   "hematomas, which may result in long-term or permanent paralysis. (Fondaparinux also carries the",
+   "boxed warning for spinal or epidural hematomas). Another is for thromboembolic events, which may",
+   "result from premature discontinuation. Edoxaban has an additional boxed warning for reduced",
+   "efficacy in patients with nonvalvular atrial fibrillation with creatinine clearance of greater than 95",
+   "milliliters per minute.",
+   "Safety Alert",
+   "Factor Xa inhibitors carry multiple boxed warnings.",
+  ],
+  "section": "TABLE 10.12 Indications for Factor Xa Inhibitors"
+ },
+ {
+  "n": 407,
+  "title": null,
+  "body": [
+   "For life-threatening or uncontrolled bleeding, a reversal agent exists for the oral factor Xa inhibitors",
+   "discussed in this chapter. Andexanet alfa (Andexxa) dosing is based on drug used, dose last taken,",
+   "and timing of the most recent dose. It is an injectable drug and given as a bolus followed by an",
+   "infusion.",
+   "Factor Xa inhibitors should be used with caution in patients who have kidney impairment; dose",
+   "reduction is usually required.",
+   "Drug Interactions",
+   "Drugs with anticoagulant properties should be avoided with factor Xa inhibitors, if possible, because",
+   "of a possible enhanced anticoagulant effect.",
+   "The concentrations of apixaban and rivaroxaban may be decreased by St. John’s wort. Edoxaban",
+   "concentrations may be decreased by rifampin.",
+   "Vitamin K Antagonists",
+   "The clotting cascade involves various factors that lead to the formation of a fibrin clot. Disruption of",
+   "specific factors can decrease the body’s ability to form clots. Certain factors are considered vitamin K",
+   "dependent: factors II, VII, IX, and X. Vitamin K antagonists work on these specific factors.",
+   "Warfarin, a vitamin K antagonist, affects liver metabolism and prevents production of vitamin K–",
+   "dependent clotting factors (II, VII, IX, and X). The goal is to prevent future clots. As with heparin,",
+   "warfarin has no effect on existing clots, but it can prevent clot formation, the extension of formed",
+   "clots, and secondary complications of thrombosis.",
+   "Dosage Forms and Administration",
+   "Warfarin is rapidly and completely absorbed from the GI tract. At least 3–5 days are necessary for",
+   "warfarin to achieve a therapeutic effect.",
+   "It was available as the brand-name product Coumadin; now multiple generic formulations are",
+   "available. For patient safety reasons, all US manufacturers of warfarin use the same color-coding",
+   "system that corresponds with tablet strength; see Table 10.13.",
+   "Practice Tip",
+   "Although many vegetables contain vitamin K, green, leafy vegetables, such as kale, spinach, and",
+   "collard greens, have the highest vitamin K content.",
+   "TABLE 10.13 Warfarin Tablet Strength and Associated Color",
+   "Tablet Strength Tablet Color",
+   "1 mg Pink",
+  ],
+  "section": "For life-threatening or uncontrolled bleeding, a reversal agent exists for the oral factor Xa inhibitors"
+ },
+ {
+  "n": 408,
+  "title": null,
+  "body": [
+   "Tablet Strength Tablet Color",
+   "2 mg Lavender (light purple)",
+   "2.5 mg Green",
+   "3 mg Tan",
+   "4 mg Blue",
+   "5 mg Peach (light orange)",
+   "6 mg Teal (blue green)",
+   "7.5 mg Yellow",
+   "10 mg White",
+   "Side Effects",
+   "The most common side effect is bleeding. Other side effects include hair loss, skin lesions, and",
+   "purple/blue toe syndrome. Bleeding may manifest as blood in the urine or stool; black, tarry stools;",
+   "bleeding in the mouth or gums; unusual or unexplained bruising; vomiting blood (or material that",
+   "resembles coffee grounds); and nosebleeds. Patients who experience these side effects should",
+   "contact their prescribers.",
+   "Contraindications",
+   "Contraindications include hemorrhagic tendencies, recent or potential surgery of the eye or CNS,",
+   "major regional lumbar block anesthesia or traumatic surgery resulting in large open surfaces, blood",
+   "dyscrasias, severe uncontrolled hypertension, pericarditis or pericardial effusion, bacterial",
+   "endocarditis, eclampsia or preeclampsia, threatened abortion, and pregnancy.",
+   "Name Exchange",
+   "Warfarin is the generic name for Coumadin.",
+  ],
+  "section": "Tablet Strength Tablet Color"
+ },
+ {
+  "n": 409,
+  "title": null,
+  "body": [
+   "Patients who are taking oral warfarin must consume a consistent amount of",
+   "green vegetables, such as kale, spinach, broccoli, and brussels sprouts, to",
+   "prevent a drug–food interaction.",
+   "Enlightened Media/Shutterstock.com",
+   "Cautions and Considerations",
+   "It carries a boxed warning for the risk of major or fatal bleeding and must be dispensed with an FDA",
+   "Medication Guide.",
+   "Warfarin has a narrow therapeutic index. This means small differences in dose or blood concentration",
+   "may lead to serious therapeutic failures or adverse drug events. Patients require laboratory monitoring",
+   "(the INR) to ensure their blood levels are within its narrow therapeutic index. Patients are encouraged",
+   "to take it at the same time each day to maintain steady drug levels. Warfarin is also affected by",
+   "certain foods. Because it inhibits vitamin K–dependent clotting factors, changes in the amount of",
+   "ingested vitamin K can affect its activity. All patients, especially those just starting therapy, should",
+   "learn about food and drug interactions. Foods high in vitamin K (such as green, leafy vegetables) do",
+   "not have to be avoided entirely. Patients should simply avoid varying the amount of these foods that",
+   "they typically eat, whether a little or a lot. Wide swings in the amount of vitamin K consumed will",
+   "affect the activity of oral anticoagulants. Warfarin doses are adjusted according to each patient’s",
+   "typical daily food intake. Alcohol increases warfarin’s effects. Patients taking anticoagulant drugs",
+   "should not drink excessive amounts of alcohol, or bleeding could occur. Moderate alcohol intake (1–2",
+   "drinks a day) typically does not affect anticoagulation therapy. Warfarin should also not be used in",
+   "patients with a high potential of medication nonadherence.",
+   "Safety Alert",
+   "Warfarin has a boxed warning for the risk of major or fatal bleeding.",
+   "Warfarin reversal can be achieved with phytonadione (Mephyton), also known as vitamin K. Vitamin K",
+   "may be ingested orally or administered via injection. Oral or IV routes are preferred. IM and SubQ",
+   "administration should be avoided unless no other route is possible. Vitamin K may cause flushing,",
+   "changes in taste, dizziness, sweating, rapid pulse, and difficulty breathing.",
+   "Drug Interactions",
+   "It is highly protein bound and metabolized through the liver; therefore, it interacts with many",
+   "alternative therapies, OTC drugs, and prescription drugs. The drug interactions are too numerous to",
+   "mention, but Table 10.14 lists some of the most common prescription drugs. Aspirin and NSAIDs",
+   "affect clotting by changing platelet action, so they generally should not be taken with warfarin or other",
+   "anticoagulants. (The risk is lower with some other anticoagulants, such as heparin and LMWHs.)",
+  ],
+  "section": "Patients who are taking oral warfarin must consume a consistent amount of"
+ },
+ {
+  "n": 410,
+  "title": null,
+  "body": [
+   "Work Wise",
+   "Always reinforce adherence to therapy and regular follow-up for anticoagulation therapy",
+   "patients. Patients new to warfarin require frequent blood tests, including an INR test every two",
+   "days. After a patient has achieved a stable INR level, monthly or quarterly INR tests are still",
+   "required.",
+   "TABLE 10.14 Common Drugs That Interact with Warfarin",
+   "• Amiodarone",
+   "• carbamazepine",
+   "• cimetidine",
+   "• fenofibrate",
+   "• fluconazole",
+   "• fluoxetine",
+   "• fluvastatin",
+   "• gemfibrozil",
+   "• levothyroxine",
+   "• lovastatin",
+   "• metronidazole",
+   "• phenytoin",
+   "• rifampin",
+   "• rosuvastatin",
+   "• simvastatin",
+   "• sulfamethoxazole",
+   "• tamoxifen",
+   "• voriconazole",
+   "Interactions that affect warfarin activity can be serious. A decrease in effectiveness can cause",
+   "unwanted clots; an increase in effectiveness can cause bleeding. Either way, the results of these",
+   "interactions can be life threatening. Patients should tell their prescribers and pharmacists about all",
+   "medications they take so that potential interactions can be identified.",
+   "Antiplatelet Agents",
+   "An antiplatelet agent interferes with the chemical reactions that cause platelets to be sticky and",
+   "aggregate. Table 10.11 includes the most common. They decrease the risk of stroke and clotting",
+   "associated with cardiovascular blockage. Their specific mechanisms of action vary, but they decrease",
+   "platelet adhesion and aggregation. General antiplatelet agents include aspirin, clopidogrel, prasugrel,",
+   "and ticagrelor.",
+   "Dosage Forms and Administration",
+   "General antiplatelet medications are typically administered orally. The rectal suppository formulation",
+   "of aspirin is not typically used.",
+  ],
+  "section": "Work Wise"
+ },
+ {
+  "n": 411,
+  "title": null,
+  "body": [
+   "Side Effects",
+   "Bleeding is the major side effect. It may present as blood in the urine or stool, black- or tarry-colored",
+   "stools, bleeding in the mouth or gums, unusual or unexplained bleeding, vomiting blood or material",
+   "that looks like coffee grounds, or nosebleeds.",
+   "Contraindications",
+   "See drug-specific sections on contraindications.",
+   "Cautions and Considerations",
+   "As they increase the risk of bleeding, they should be discontinued before surgeries.",
+   "Drug Interactions",
+   "All antiplatelet drugs can enhance the antiplatelet properties of other drugs that affect platelets.",
+   "Concurrent anticoagulant use may increase risk of bleeding.",
+   "Aspirin",
+   "Aspirin, a common general antiplatelet drug, is covered in depth in Chapter 6.",
+   "Clopidogrel",
+   "Clopidogrel (Plavix) blocks adenosine diphosphate (ADP, a chemical involved in energy transmission",
+   "in biologic systems) receptors and thus prevents fibrinogen binding. It also reduces platelet adhesion",
+   "and aggregation. It is approved to prevent the recurrence of atherosclerotic events, such as MI and",
+   "stroke.",
+   "Dosage Forms and Administration",
+   "It is administered orally and without regard to meals.",
+   "Side Effects",
+   "See the general side effects for the class.",
+   "Contraindications",
+   "It should not be used in patients with active pathologic bleeding, such as caused by a peptic ulcer or",
+   "intracranial hemorrhage.",
+   "Cautions and Considerations",
+  ],
+  "section": "Side Effects"
+ },
+ {
+  "n": 412,
+  "title": null,
+  "body": [
+   "It carries a boxed warning specific to patients who are poor CYP2C19 metabolizers and must be",
+   "dispensed with an FDA Medication Guide. In addition to the cautions and considerations noted earlier,",
+   "it must be discontinued at least five days before surgery due to the increased risk of bleeding.",
+   "Drug Interactions",
+   "Potentially significant drug interactions exist. It may increase concentrations of dasabuvir and",
+   "enzalutamide. Esomeprazole, omeprazole, and pantoprazole may diminish its effects.",
+   "Prasugrel",
+   "Prasugrel (Effient) is taken with aspirin to reduce cardiovascular death, MI, and stroke. It is",
+   "specifically for patients who have undergone PCI. With aspirin, it reduces the risk of an MI. It",
+   "maintains the stent by keeping platelets from sticking together and forming blood clots inside it and",
+   "the arteries of the heart.",
+   "Dosage Forms and Administration",
+   "It must be dispensed and stored in the original container. Tablets can be crushed and mixed with",
+   "water before ingestion, if necessary.",
+   "It should be stopped at least seven days before surgery.",
+   "Side Effects",
+   "In addition to the antiplatelet drug side effects noted earlier, it has side effects of hypertension or",
+   "hypotension, edema, and hyperlipidemia.",
+   "Contraindications",
+   "Contraindications include active bleeding and prior stroke.",
+   "Cautions and Considerations",
+   "It must be dispensed with an FDA Medication Guide. In addition to the cautions and considerations",
+   "noted earlier, it has a boxed warning for risk of significant or fatal bleeding. Another warning states",
+   "that it is generally not recommended in patients age 75+. It should not be used in patients likely to",
+   "undergo coronary artery bypass surgery.",
+   "Safety Alert",
+   "Prasugrel has a boxed warning for the risk of significant or fatal bleeding.",
+   "Drug Interactions",
+  ],
+  "section": "It carries a boxed warning specific to patients who are poor CYP2C19 metabolizers and must be"
+ },
+ {
+  "n": 413,
+  "title": null,
+  "body": [
+   "It may enhance the effect of other drugs that thin the blood. Cangrelor may decrease its antiplatelet",
+   "effect.",
+   "Ticagrelor",
+   "Ticagrelor (Brilinta) is used to decrease cardiovascular events in patients who have coronary",
+   "syndromes or a history of MI. It may also reduce the rate of stent thrombosis in patients who have",
+   "received a stent to treat an acute coronary syndrome, an umbrella term for any sudden obstruction of",
+   "a coronary artery, reducing blood flow to the heart.",
+   "Dosage Forms and Administration",
+   "Tablets can be crushed and mixed with water.",
+   "Side Effects",
+   "In addition to the antiplatelet drug side effects noted earlier, it may cause shortness of breath. This",
+   "side effect may decrease with prolonged use.",
+   "Contraindications",
+   "Ticagrelor is contraindicated in active bleeding and patients with a history of intracranial hemorrhage",
+   "or severe liver impairment.",
+   "Cautions and Considerations",
+   "Ticagrelor must be distributed with an FDA Medication Guide. In addition to the cautions and",
+   "considerations noted earlier, it has several boxed warnings. One is for increased risk of bleeding",
+   "(sometimes fatal). Another states that maintenance doses of aspirin should not be greater than",
+   "100 mg a day due to risk of decreasing efficacy. It should be avoided in patients who require urgent",
+   "coronary artery bypass grafts.",
+   "Safety Alert",
+   "Ticagrelor carries boxed warnings related to increased bleeding risk.",
+   "It must be discontinued at least five days before surgery due to the increased risk of bleeding.",
+   "Drug Interactions",
+   "Ticagrelor’s activity may be diminished by dexamethasone. Pimozide and simvastatin concentrations",
+   "may be increased by ticagrelor.",
+   "Glycoprotein Antagonists",
+  ],
+  "section": "It may enhance the effect of other drugs that thin the blood. Cangrelor may decrease its antiplatelet"
+ },
+ {
+  "n": 414,
+  "title": null,
+  "body": [
+   "Another antiplatelet agent is a glycoprotein antagonist, which binds to a receptor on platelets,",
+   "preventing platelet aggregation and the binding of fibrinogen and other adhesive molecules. The",
+   "action is reversible. They are indicated for acute coronary syndrome and are administered during",
+   "invasive procedures to prevent artery closure. They include eptifibatide (Integrilin) and tirofiban",
+   "(Aggrastat). See Table 10.11.",
+   "Dosage Forms and Administration",
+   "They should be protected from light. Eptifibatide should be refrigerated until dispensed.",
+   "Safety Alert",
+   "Tirofiban (Aggrastat) may be confused with Aggrenox (the brand name for aspirin combined",
+   "with dipyridamole).",
+   "Side Effects",
+   "The primary side effects of eptifibatide are bleeding and thrombocytopenia. Bleeding and",
+   "hypersensitivity reactions may occur with tirofiban.",
+   "Contraindications",
+   "Eptifibatide is contraindicated in patients with active bleeding, a history of a stroke within the last",
+   "month or of a hemorrhagic stroke, severe hypertension, or recent major surgery. It is also",
+   "contraindicated for hemodialysis and concurrent administration of another glycoprotein antagonist.",
+   "Tirofiban should not be used in patients who have active internal bleeding or severe recent physical",
+   "trauma, are undergoing a major surgical procedure, or have a history of thrombocytopenia after its",
+   "use.",
+   "Cautions and Considerations",
+   "The most common complication is bleeding. Eptifibatide should be used with caution in patients who",
+   "have kidney impairment. Tirofiban may cause thrombocytopenia. Tirofiban doses must be reduced in",
+   "patients who have kidney impairment.",
+   "Glycoprotein antagonists are considered to be high-alert medications by the Institute for Safe",
+   "Medication Practices due to the heightened risk of causing significant patient harm when used in",
+   "error.",
+   "Drug Interactions",
+   "Other antiplatelet agents and anticoagulants increase the risk of bleeding with concurrent use of",
+   "glycoprotein antagonists.",
+  ],
+  "section": "Another antiplatelet agent is a glycoprotein antagonist, which binds to a receptor on platelets,"
+ },
+ {
+  "n": 415,
+  "title": null,
+  "body": [
+   "Thrombolytic Agents",
+   "A thrombolytic agent dissolves clots by binding to the clot protein formed by fibrin. Table 10.11 lists",
+   "the most common. These drugs are recombinant tissue plasminogen activators (tPAs), which are",
+   "laboratory-made proteins that dissolve blood clots. Thrombolytics bind to fibrin in a clot and convert",
+   "plasminogen (a protein found in the blood that is present in clots) to plasmin, an enzyme. The plasmin",
+   "degrades the fibrin matrix of the clot, which results in the clot dissolving.",
+   "Work Wise",
+   "You may hear a thrombolytic referred to as a tPA, the acronym for tissue plasminogen activator.",
+   "Dosage Forms and Administration",
+   "Thrombolytics are supplied as a powder to be dissolved in sterile water for injection or in the diluent",
+   "supplied with the drug for IV use only. While the drug is being reconstituted from the powder, the vial",
+   "should be gently swirled, never shaken, because shaking can disrupt the molecular structure.",
+   "Tenecteplase is incompatible with dextrose, so it should not be used in an IV line containing dextrose",
+   "5% in water; the line should be flushed with saline before and after injection.",
+   "Side Effects",
+   "Side effects include bleeding, arrhythmias, allergy, nausea, vomiting, hypotension, and fever.",
+   "Contraindications",
+   "Thrombolytics have many contraindications. They are all contraindicated in active internal bleeding.",
+   "Alteplase is contraindicated in patients who have a history of a recent stroke, recent intracranial or",
+   "intraspinal surgery, recent serious head trauma, or severe uncontrolled hypertension. Tenecteplase",
+   "should be avoided in patients with a recent ischemic stroke within 3 months, a history of intracranial",
+   "hemorrhage, or conditions associated with high intracranial bleeding risk (such as severe uncontrolled",
+   "hypertension).",
+   "Cautions and Considerations",
+   "Thrombolytics greatly increase the risk of bleeding and hemorrhage. Patients with conditions that",
+   "increase the risk of bleeding and older adults should use them cautiously.",
+   "Drug Interactions",
+   "Thrombolytics may increase bleeding when used with other drugs that increase that risk.",
+   "Last modified: Wednesday, 17 June 2026, 9:15 AM",
+  ],
+  "section": "Thrombolytic Agents"
+ },
+ {
+  "n": 416,
+  "title": "10.8 Complementary and Alternative Therapies",
+  "body": [
+   "10.8 Complementary and Alternative Therapies",
+   "Plant sterol esters have been found to significantly lower LDL cholesterol and can be helpful adjuncts",
+   "to diet and drug therapy for hyperlipidemia. Beta-sitosterol is a plant sterol similar in chemical",
+   "structure to cholesterol. It is used in several food products, such as margarine and juice, as a",
+   "nutraceutical for cardiovascular disease. The typical dosage is 800 mg–6 g a day in divided doses",
+   "with meals. It should not be taken with ezetimibe (Zetia), because that blocks its absorption and",
+   "renders the dose ineffective.",
+   "Red yeast rice is a fermented rice product that is used in recipes and in medications to lower",
+   "cholesterol and improve cardiovascular health. It is available in capsule and tablet form and contains",
+   "varying amounts of monacolins, agents with HMG-CoA reductase inhibitor activity. Other ingredients",
+   "in it, such as sterols, isoflavones, and monounsaturated fatty acids, also may lower cholesterol. Red",
+   "yeast rice supplements are usually taken at a dosage of 1,800 mg a day, divided in two doses. Alpha-",
+   "tocopherol (vitamin E) supplements are used for a variety of conditions, such as cardiovascular",
+   "disease, cancer, and diabetic neuropathy. The effectiveness for these conditions has not been proven,",
+   "and evidence suggests that vitamin E may increase the risk of HF. However, many individuals take this",
+   "antioxidant for better health. A total dosage of 400 international units a day has been found to be safe",
+   "and possibly effective for selected conditions; higher dosages can cause side effects and are",
+   "associated with poor outcomes.",
+   "Garlic contains organosulfur compounds that have antihyperlipidemic, antihypertensive, and",
+   "antifungal effects. A variety of garlic products and supplements is available, and garlic has been",
+   "found to be possibly effective in treating atherosclerosis, hypertension, skin fungal infections, and",
+   "some cancers. The product must contain allicin, the odorous active ingredient produced by crushing",
+   "garlic cloves. A regimen of 600–1,200 mg a day, divided into three doses, has been used in clinical",
+   "trials. One clove of fresh garlic a day has also been used. Patients taking warfarin, saquinavir (a drug",
+   "used to treat HIV), or other protease inhibitors should not take garlic.",
+   "Last modified: Wednesday, 17 June 2026, 9:15 AM",
+  ],
+  "section": "10.8 Complementary and Alternative Therapies"
+ },
 ];
