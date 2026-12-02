@@ -1,0 +1,5 @@
+# Scratch / rebuild artifacts not part of the published site
+_drugs_extract.json
+_rebuild_drugs.py
+assets/_new_questions_block.js
+assets/_rebalance_block.js
