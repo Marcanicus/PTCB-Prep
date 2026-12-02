@@ -18,6 +18,7 @@ tailwind.config = {
       fontFamily: {
         sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
         mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'monospace'],
+        serif: ['Merriweather', 'ui-serif', 'Georgia', 'serif'],
       },
       keyframes: {
         'fade-up': {

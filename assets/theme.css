@@ -76,3 +76,23 @@
   from { background-position: 0 100%; }
   to { background-position: 0 0%; }
 }
+
+/* Book table styling (pht060.html) */
+.book-table {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+.book-table h3 {
+  letter-spacing: 0.02em;
+}
+.book-table table {
+  font-size: 0.9375rem;
+}
+.book-table th {
+  white-space: nowrap;
+}
+.book-table td {
+  vertical-align: top;
+}

@@ -3,3 +3,11 @@ _drugs_extract.json
 _rebuild_drugs.py
 assets/_new_questions_block.js
 assets/_rebalance_block.js
+# merged.pdf is the 255MB source book — do not commit it
+merged.pdf
+# 62.pdf is the 8e source book — do not commit it
+62.pdf
+# Extraction scripts and intermediates
+_extract_62.py
+_extract_tables.py
+_tables_extract.json
