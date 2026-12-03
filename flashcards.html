@@ -153,6 +153,7 @@
   </main>
 
   <script src="assets/drugs.js"></script>
+  <script src="assets/study.js"></script>
   <script src="assets/theme.js"></script>
   <script>
   (function () {
@@ -161,7 +162,7 @@
       dir: "brandToGeneric",   // brandToGeneric | genericToBrand
       revealed: false,
       idx: 0,
-      hard: {},                 // generic -> true for missed cards
+      hard: STUDY.getHard(),   // generic -> {added, misses} — persisted via STUDY
       hardOnly: false
     };
 
@@ -277,10 +278,11 @@
       var d = currentDrug();
       if (!d) return;
       if (got) {
-        delete state.hard[d.generic];
+        STUDY.removeHard(d.generic);
       } else {
-        state.hard[d.generic] = true;
+        STUDY.addHard(d.generic);
       }
+      state.hard = STUDY.getHard();
       next();
     }
 
@@ -337,6 +339,12 @@
 
     // Init
     el.dirBrand.checked = true;
+    // Arriving from the exam's "Review missed terms" link auto-filters to the
+    // missed queue. ?review=missed → show only the hard cards.
+    if (/[?&]review=missed\b/.test(window.location.search)) {
+      el.hardOnly.checked = true;
+      state.hardOnly = true;
+    }
     render();
   })();
   </script>

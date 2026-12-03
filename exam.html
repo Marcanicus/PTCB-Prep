@@ -139,15 +139,19 @@
         </div>
         <h4 class="mt-6 text-sm font-semibold uppercase tracking-wider text-slate-400">By domain</h4>
         <div class="domain-table mt-3 flex flex-col gap-2" id="domain-table"></div>
-        <div class="mt-6 flex gap-3">
+        <div class="mt-6 flex flex-wrap gap-3">
           <button class="btn-primary" id="btn-retake">Retake Exam</button>
           <button class="btn-ghost" id="btn-home">Back to Home</button>
+          <a class="btn-ghost" id="btn-review-missed" href="flashcards.html?review=missed" hidden>Review missed terms</a>
         </div>
+        <p id="res-missed-note" class="mt-3 text-xs text-slate-500" hidden></p>
       </section>
     </div>
   </main>
 
   <script src="assets/theme.js"></script>
+  <script src="assets/drugs.js"></script>
+  <script src="assets/study.js"></script>
   <script src="assets/exam.js"></script>
   <script>
   (function () {
@@ -163,6 +167,7 @@
     var CUR = 0;
     var CORRECT = 0;
     var answered = {};   // qIndex -> chosen option index (locked once answered)
+    var wrongTexts = {};  // q.id -> question+options text for wrong answers
     var domainStats = { medications: {c:0,t:0}, federal:{c:0,t:0}, safety:{c:0,t:0}, order:{c:0,t:0} };
 
     var $ = function (id) { return document.getElementById(id); };
@@ -230,6 +235,11 @@
       var q = QUESTIONS[CUR];
       var chosen = answered[CUR];
       var right = (chosen === q.correct);
+      if (!right) {
+        // Record the full question + options so showResults can pull the
+        // drug names out of every question we got wrong.
+        wrongTexts[q.id] = q.q + " ||| " + q.options.join(" ||| ");
+      }
       $("q-feedback").hidden = false;
       $("q-feedback-head").textContent = right ? "Correct" : "Incorrect";
       $("q-feedback-head").className = "fb-head font-bold " + (right ? "text-green-400" : "text-red-400");
@@ -274,6 +284,29 @@
           "<span class='dr-bar-wrap hidden h-2 overflow-hidden rounded-full bg-white/10 sm:block'><span class='dr-bar block h-full bg-accent' style='width:" + p + "%'></span></span>";
         table.appendChild(row);
       });
+
+      // ---- exam → flashcard handoff (#6) ----
+      // Pull drug names out of every question we got wrong and feed them into
+      // the shared hard queue so flashcards can resurface them.
+      var missedGenerics = {};
+      Object.keys(wrongTexts).forEach(function (qid) {
+        var found = window.STUDY ? window.STUDY.drugsInText(wrongTexts[qid]) : {};
+        Object.keys(found).forEach(function (g) { missedGenerics[g] = true; });
+      });
+      Object.keys(missedGenerics).forEach(function (g) {
+        if (window.STUDY) window.STUDY.addHard(g);
+      });
+      var missedCount = Object.keys(missedGenerics).length;
+      if (missedCount > 0 && window.STUDY) {
+        $("btn-review-missed").hidden = false;
+        var note = $("res-missed-note");
+        note.hidden = false;
+        note.textContent = missedCount + " drug term" + (missedCount === 1 ? "" : "s") +
+          " from your missed answers were added to your flashcard “missed” queue.";
+      } else {
+        $("btn-review-missed").hidden = true;
+        $("res-missed-note").hidden = true;
+      }
     }
 
     function startExam() {
@@ -281,6 +314,7 @@
       CUR = 0;
       CORRECT = 0;
       answered = {};
+      wrongTexts = {};
       domainStats = { medications:{c:0,t:0}, federal:{c:0,t:0}, safety:{c:0,t:0}, order:{c:0,t:0} };
       showScreen("screen-q");
       renderQuestion();
