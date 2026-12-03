@@ -22,7 +22,7 @@ function stripComment(s) {
   return s.trim();
 }
 
-const pages = ["index.html", "drugs.html", "flashcards.html", "calculations.html", "exam.html", "pht060.html", "pht062.html"];
+const pages = ["index.html", "drugs.html", "flashcards.html", "calculations.html", "exam.html", "pht060.html", "pht062.html", "review.html"];
 
 for (const page of pages) {
   const file = path.join(root, page);
