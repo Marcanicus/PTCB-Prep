@@ -153,6 +153,9 @@
           </div>
         </div>
 
+        <!-- Instant grading feedback (updates the moment you tap Got/Missed) -->
+        <p id="gradeNote" class="mt-4 text-center font-mono text-sm" aria-live="polite"></p>
+
         <!-- Controls -->
         <div class="mt-6 flex items-center justify-center gap-3">
           <button id="prevBtn" type="button"
@@ -202,6 +205,7 @@
       answerMeta: document.getElementById("answerMeta"),
       got: document.getElementById("gotBtn"),
       miss: document.getElementById("missBtn"),
+      gradeNote: document.getElementById("gradeNote"),
       count: document.getElementById("cardCount"),
       dirBrand: document.getElementById("dirBrand"),
       dirGeneric: document.getElementById("dirGeneric"),
@@ -298,6 +302,14 @@
       }
       STUDY.recordFlash(d.generic, got);  // running right/wrong record, persisted
       state.hard = STUDY.getHard();
+
+      // Instant, visible confirmation so grading never looks like a no-op.
+      var rec = STUDY.getHistory().flash[d.generic];
+      el.gradeNote.textContent = (got ? "✓ Got " : "✗ Missed ") + d.generic +
+        " — " + (rec ? rec.got : 0) + "✓ / " + (rec ? rec.missed : 0) + "✗";
+      el.gradeNote.classList.add(got ? "text-green-400" : "text-red-400");
+      el.gradeNote.classList.remove(got ? "text-red-400" : "text-green-400");
+
       next();
     }
 
