@@ -337,6 +337,32 @@ window.EXAM = (function () {
     "Schedule II drugs have the tightest recordkeeping, security, and limits in refill policy.");
 
 
+
+  Q("m18-07", "medications", "1.8",
+    "The maximum daily dose of acetaminophen (Tylenol) for an adult is:",
+    ["4,000 mg", "1,000 mg", "800 mg", "10,000 mg"], 0,
+    "Acetaminophen max is 4,000 mg/24 hr to protect the liver.");
+  Q("m18-08", "medications", "1.8",
+    "Metformin is first-line therapy for which condition?",
+    ["Type 2 diabetes", "Hypertension", "Hypothyroidism", "Asthma"], 0,
+    "Metformin is the first-line oral agent for type 2 diabetes.");
+  Q("m18-09", "medications", "1.8",
+    "A medication labeled 'Take 1 tablet twice a day' uses the abbreviation:",
+    ["BID", "TID", "QID", "PRN"], 0,
+    "BID = bis in die, meaning twice daily.");
+  Q("m18-10", "medications", "1.8",
+    "The generic name for the brand-name drug Lipitor (atorvastatin) is:",
+    ["atorvastatin", "lisinopril", "metoprolol", "furosemide"], 0,
+    "Lipitor's generic name is atorvastatin.");
+  Q("m18-11", "medications", "1.8",
+    "Which of the following is an anticoagulant (blood thinner)?",
+    ["Warfarin", "Metformin", "Omeprazole", "Albuterol"], 0,
+    "Warfarin inhibits vitamin K-dependent clotting factors to thin the blood.");
+  Q("m18-12", "medications", "1.8",
+    "A medication with a black box warning carries:",
+    ["A serious safety risk the FDA wants highlighted", "No safety concerns", "A discount", "A generic name"], 0,
+    "Black box (boxed) warnings flag the most serious safety risks for a drug.");
+
   // ------------------------------------------------------------------
   // 2. FEDERAL REQUIREMENTS (18.75%)
   // ------------------------------------------------------------------
@@ -430,6 +456,24 @@ window.EXAM = (function () {
     "Schedule III-IV prescriptions allow up to 5 refills within 6 months (or per state law).");
 
 
+
+
+  Q("f23", "federal", "2.2",
+    "The DEA number on a prescription identifies:",
+    ["The prescriber", "The patient", "The pharmacy", "The drug manufacturer"], 0,
+    "Each prescriber's DEA registration number is recorded on controlled prescriptions.");
+  Q("f24", "federal", "2.2",
+    "Lorazepam (Ativan) and alprazolam (Xanax) are Schedule:",
+    ["IV", "II", "III", "V"], 0,
+    "Benzodiazepines like lorazepam and alprazolam are Schedule IV.");
+  Q("f25", "federal", "2.2",
+    "Cocaine and oxycodone are Schedule:",
+    ["II", "III", "IV", "V"], 0,
+    "Opioids and cocaine are Schedule II controlled substances.");
+  Q("f26", "federal", "2.2",
+    "A Schedule IV prescription may be refilled up to how many times in 6 months?",
+    ["5", "2", "Unlimited", "0"], 0,
+    "Schedules III-IV allow up to 5 refills within 6 months.");
 
   // ------------------------------------------------------------------
   // 3. PATIENT SAFETY & QA (23.75%)
@@ -545,6 +589,20 @@ window.EXAM = (function () {
 
 
 
+
+  Q("s28", "safety", "3.5",
+    "Which of the following is a chemical hazard in the pharmacy?",
+    ["Corrosive cleaning solution", "A paper cup", "A plastic chair", "A lamp"], 0,
+    "Corrosive chemicals are a recognized chemical hazard.");
+  Q("s29", "safety", "3.5",
+    "The 'E' in the R.A.C.E. model of medication error reporting stands for:",
+    ["Evaluation", "Examination", "Effort", "Event"], 0,
+    "R.A.C.E. = Report, Assess, Correct, Evaluate.");
+  Q("s30", "safety", "3.5",
+    "Proper hand hygiene after handling a suspected contaminated item requires:",
+    ["Washing hands with soap and water for 20 seconds", "Rinsing hands once quickly", "No cleaning", "Wiping hands dry"], 0,
+    "Effective hand hygiene is soap and water (or sanitizer) for at least 20 seconds.");
+
   // ------------------------------------------------------------------
   // 4. ORDER ENTRY & PROCESSING (22.5%)
   // ------------------------------------------------------------------
@@ -650,6 +708,20 @@ window.EXAM = (function () {
     "TID = 3/day; 90 / 3 = 30 days.");
 
 
+
+
+  Q("o26", "order", "4.3",
+    "'Dispense: 30, Sig: 1 tab QID' lasts how many days?",
+    ["7 days", "30 days", "15 days", "2 days"], 0,
+    "QID = 4/day; 30 / 4 = 7.5 days, so about 7 days.");
+  Q("o27", "order", "4.3",
+    "'Dispense: 100, Sig: 1 tab BID' lasts how many days?",
+    ["50 days", "100 days", "25 days", "5 days"], 0,
+    "BID = 2/day; 100 / 2 = 50 days.");
+  Q("o28", "order", "4.3",
+    "A 'partial fill' means:",
+    ["Filling only part of the prescription now, with the balance later", "Filling the full prescription", "Discarding the medication", "Refusing the prescription"], 0,
+    "A partial fill dispenses a portion now, with the balance filled later.");
 
   // ------------------------------------------------------------------
   // GENERATED CALCULATION QUESTIONS (4.1*)
@@ -1073,7 +1145,53 @@ window.EXAM = (function () {
     "o22",
     "o23",
     "o24",
-    "o25"
+    "o25",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "m11-13",
+    "m11-14",
+    "m12-05",
+    "m12-06",
+    "m13-06",
+    "m13-07",
+    "m13-08",
+    "m14-05",
+    "m14-06",
+    "m14-07",
+    "m14-08",
+    "m14-09",
+    "m14-10",
+    "m15-02",
+    "m15-03",
+    "m15-04",
+    "m15-05",
+    "m15-06",
+    "m16-03",
+    "m16-04",
+    "m16-05",
+    "m16-06",
+    "m16-07",
+    "m16-08",
+    "m17-03",
+    "m17-04",
+    "m17-05",
+    "m18-02",
+    "m18-03",
+    "m18-04",
+    "m18-07",
+    "m18-08",
+    "m18-09",
+    "m18-10",
+    "m18-11",
+    "m18-12",
+    "o26",
+    "o27",
+    "o28",
+    "s28",
+    "s29",
+    "s30",
   ];
 
   function fixedPool() { return FIXED.map(function (id) { return byId[id]; }); }
