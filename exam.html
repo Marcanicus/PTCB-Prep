@@ -139,6 +139,8 @@
         </div>
         <h4 class="mt-6 text-sm font-semibold uppercase tracking-wider text-slate-400">By domain</h4>
         <div class="domain-table mt-3 flex flex-col gap-2" id="domain-table"></div>
+        <h4 class="mt-6 text-sm font-semibold uppercase tracking-wider text-slate-400">Recent scores</h4>
+        <div class="mt-3 flex flex-col gap-1.5" id="recent-scores"></div>
         <div class="mt-6 flex flex-wrap gap-3">
           <button class="btn-primary" id="btn-retake">Retake Exam</button>
           <button class="btn-ghost" id="btn-home">Back to Home</button>
@@ -262,6 +264,9 @@
       var wrong = total - CORRECT;
       var pct = total ? Math.round((CORRECT / total) * 100) : 0;
 
+      // Persist this run (browser-local; no account) so scores are remembered.
+      if (window.STUDY) window.STUDY.recordExam(CORRECT, total);
+
       $("score-pct").textContent = pct + "%";
       $("score-ring").style.background = "conic-gradient(#F87171 " + pct + "%, rgba(255,255,255,.08) 0)";
       $("score-ring").style.boxShadow = "inset 0 0 0 14px #111A2C";
@@ -284,6 +289,27 @@
           "<span class='dr-bar-wrap hidden h-2 overflow-hidden rounded-full bg-white/10 sm:block'><span class='dr-bar block h-full bg-accent' style='width:" + p + "%'></span></span>";
         table.appendChild(row);
       });
+
+      // ---- recent scores (persisted, browser-local) ----
+      var rs = document.getElementById("recent-scores");
+      rs.innerHTML = "";
+      var hist = (window.STUDY && window.STUDY.getHistory()) ? window.STUDY.getHistory().exam : [];
+      if (!hist.length) {
+        rs.innerHTML = "<p class='text-xs text-slate-500'>No past scores yet — this run just saved.</p>";
+      } else {
+        hist.slice(-6).reverse().forEach(function (run) {
+          var when = new Date(run.ts);
+          var dstr = when.toLocaleDateString(undefined, { month: "short", day: "numeric" })
+            + " " + when.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
+          var line = document.createElement("div");
+          line.className = "flex items-center justify-between rounded-lg border border-white/5 bg-surface-card px-3 py-2";
+          line.innerHTML =
+            "<span class='text-sm text-slate-300'>" + dstr + "</span>" +
+            "<span class='font-mono text-sm text-accent'>" + run.correct + "/" + run.total +
+            " · " + run.pct + "%</span>";
+          rs.appendChild(line);
+        });
+      }
 
       // ---- exam → flashcard handoff (#6) ----
       // Pull drug names out of every question we got wrong and feed them into

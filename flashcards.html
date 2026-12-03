@@ -13,8 +13,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/theme.css" />
   <style>
-    /* 3D flip card: the inner container rotates on the Y axis; the answer
-       face is pre-rotated 180deg so it reads correctly once flipped. */
+    /* 3D flip card: both faces are stacked in the SAME position (overlapping),
+       so the inner container rotates in place instead of a box appearing below.
+       The back face is pre-rotated 180deg so it reads right once flipped. */
     .fc-outer { perspective: 1400px; }
     .fc-inner {
       position: relative;
@@ -24,9 +25,14 @@
     }
     .fc-outer.flipped .fc-inner { transform: rotateY(180deg); }
     .fc-face {
+      position: absolute;
+      inset: 0;
       backface-visibility: hidden;
       -webkit-backface-visibility: hidden;
     }
+    /* Front face anchors the inner container's height (it's the only static
+       child); the back face overlays it exactly. */
+    .fc-face--front { position: relative; }
     .fc-face--back { transform: rotateY(180deg); }
   </style>
 </head>
@@ -124,7 +130,7 @@
         <div id="cardWrap" class="fc-outer cursor-pointer select-none" role="button" tabindex="0"
              aria-label="Tap to flip card">
           <div id="cardInner" class="fc-inner">
-            <div id="cardFront" class="fc-face flex min-h-[220px] flex-col items-center justify-center rounded-2xl border border-white/10 bg-surface-raised/50 p-6 text-center sm:p-8">
+            <div id="cardFront" class="fc-face fc-face--front flex min-h-[220px] flex-col items-center justify-center rounded-2xl border border-white/10 bg-surface-raised/50 p-6 text-center sm:p-8">
               <p id="cardLabel" class="mb-3 font-mono text-xs uppercase tracking-widest text-accent">Brand</p>
               <p id="cardMain" class="text-2xl font-bold text-white sm:text-3xl"></p>
               <p id="cardSub" class="mt-4 text-sm text-slate-500">Tap to flip</p>
@@ -254,9 +260,15 @@
       // Back face (answer side) — always populated so the flip reveals it.
       el.answerLabel.textContent = isBrand ? "Generic" : "Brand";
       el.answerMain.textContent = isBrand ? d.generic : d.brand;
+      var flashRec = (STUDY.getHistory().flash || {})[d.generic];
+      var recNote = flashRec
+        ? " · <span class='text-slate-400'>you: " + flashRec.got +
+          "✓ / " + flashRec.missed + "✗</span>"
+        : "";
       el.answerMeta.innerHTML =
         "<span class='text-accent'>" + esc(d.category) + "</span>" +
-        (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "");
+        (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "") +
+        recNote;
 
       // Flip state: keep whatever face the user is currently looking at.
       el.wrap.classList.toggle("flipped", state.revealed);
@@ -284,6 +296,7 @@
       } else {
         STUDY.addHard(d.generic);
       }
+      STUDY.recordFlash(d.generic, got);  // running right/wrong record, persisted
       state.hard = STUDY.getHard();
       next();
     }

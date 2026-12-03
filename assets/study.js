@@ -8,6 +8,7 @@
 
 window.STUDY = (function () {
   var KEY = "ptce_prep_hard_v1";
+  var HKEY = "ptce_prep_history_v1";   // score + outcome history
 
   function load() {
     try {
@@ -25,6 +26,43 @@ window.STUDY = (function () {
       // storage full / private mode — fail soft
     }
   }
+
+  // ---- history (browser-local, no account) ----
+  function loadHistory() {
+    try {
+      var raw = localStorage.getItem(HKEY);
+      return raw ? JSON.parse(raw) : { exam: [], flash: {} };
+    } catch (e) {
+      return { exam: [], flash: {} };
+    }
+  }
+  function saveHistory(h) {
+    try { localStorage.setItem(HKEY, JSON.stringify(h)); } catch (e) {}
+  }
+
+  // Record a completed mock-exam run: {ts, correct, total, pct}.
+  // Kept as a short rolling list (last 20) so the page stays light.
+  function recordExam(correct, total) {
+    var h = loadHistory();
+    h.exam.push({ ts: Date.now(), correct: correct, total: total,
+      pct: total ? Math.round((correct / total) * 100) : 0 });
+    if (h.exam.length > 20) h.exam = h.exam.slice(-20);
+    saveHistory(h);
+    return h.exam;
+  }
+
+  // Record a flashcard grade: per-generic tally of got/missed, persisted over
+  // time so the page can show a running record of right vs wrong.
+  function recordFlash(generic, got) {
+    var h = loadHistory();
+    if (!h.flash[generic]) h.flash[generic] = { got: 0, missed: 0, ts: 0 };
+    h.flash[generic][got ? "got" : "missed"] += 1;
+    h.flash[generic].ts = Date.now();
+    saveHistory(h);
+    return h.flash[generic];
+  }
+
+  function getHistory() { return loadHistory(); }
 
   // Normalize a drug name for matching: lowercase, trim, drop non-alphanumeric.
   function norm(s) {
@@ -79,6 +117,10 @@ window.STUDY = (function () {
       if (s[generic]) { delete s[generic]; save(s); }
     },
     drugsInText: drugsInText,
-    norm: norm
+    norm: norm,
+    // history API
+    recordExam: recordExam,
+    recordFlash: recordFlash,
+    getHistory: getHistory
   };
 })();
