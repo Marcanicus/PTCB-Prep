@@ -126,6 +126,156 @@
   </main>
 
   <script src="assets/review.js" data-book="060" data-page="review"></script>
+  <script>
+  (function () {
+    var DATA = window.REVIEW;
+    if (!DATA) return;
+    var bookSelect = document.getElementById("bookSelect");
+    var chSelect = document.getElementById("chSelect");
+    var pagerLabel = document.getElementById("pagerLabel");
+    var prevBtn = document.getElementById("prevCh");
+    var nextBtn = document.getElementById("nextCh");
+    var chapterEl = document.getElementById("chapter");
+    if (!chapterEl) return;
+
+    function esc(s) {
+      return String(s == null ? "" : s)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function bookLabel(key) {
+      return key === "060" ? "Pht 060" : "Pht 062";
+    }
+
+    var state = { book: "060", idx: 0 };
+
+    function chapters() {
+      return DATA[state.book] || [];
+    }
+
+    function fillChapters() {
+      var list = chapters();
+      var opts = list.map(function (c) {
+        var ch = (c.ch == null ? "" : ("Ch " + c.ch + " "));
+        return '<option value="' + state.book + "/" + (list.indexOf(c)) + '">' +
+          esc(ch) + esc(c.title || ("Chapter " + (list.indexOf(c) + 1))) + "</option>";
+      }).join("");
+      chSelect.innerHTML = opts;
+    }
+
+    function renderPager() {
+      var list = chapters();
+      var i = state.idx;
+      pagerLabel.textContent = "Ch " + (i + 1) + " of " + list.length;
+      prevBtn.disabled = i === 0;
+      nextBtn.disabled = i === list.length - 1;
+    }
+
+    function chapterSheet(c) {
+      var idx = state.idx;
+      var list = chapters();
+      var html = "";
+      html += '<div class="mb-5 flex flex-wrap items-baseline gap-x-3 gap-y-1">';
+      html += '<span class="font-mono text-xs uppercase tracking-wider text-accent">' + esc(bookLabel(state.book)) + '</span>';
+      html += '<span class="font-mono text-sm text-slate-500">Ch ' + (idx + 1) + ' of ' + list.length + '</span>';
+      html += "</div>";
+
+      html += '<h2 class="text-2xl font-extrabold tracking-tight text-white">' + esc(c.title || "") + "</h2>";
+      if (c.subtitle) {
+        html += '<p class="mt-1 text-sm font-medium text-slate-400">' + esc(c.subtitle) + "</p>";
+      }
+      if (c.overview) {
+        html += '<p class="mt-4 border-l-2 border-accent/40 pl-4 text-[15px] leading-[1.8] text-slate-300">' + esc(c.overview) + "</p>";
+      }
+
+      if (c.keyTerms && c.keyTerms.length) {
+        html += '<h3 class="mt-8 flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-accent">';
+        html += '<span class="h-px w-6 bg-accent/40"></span>Key terms';
+        html += "</h3>";
+        html += '<dl class="mt-3 grid gap-3 sm:grid-cols-2">';
+        for (var i = 0; i < c.keyTerms.length; i++) {
+          var t = c.keyTerms[i];
+          html += '<div class="rounded-lg border border-white/8 bg-surface-raised/50 px-4 py-3">';
+          html += '<dt class="text-sm font-bold text-slate-100">' + esc(t.term || "") + "</dt>";
+          html += '<dd class="mt-1 text-sm leading-relaxed text-slate-400">' + esc(t.def || "") + "</dd>";
+          html += "</div>";
+        }
+        html += "</dl>";
+      }
+
+      if (c.points && c.points.length) {
+        html += '<h3 class="mt-8 flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-accent">';
+        html += '<span class="h-px w-6 bg-accent/40"></span>Key points';
+        html += "</h3>";
+        html += '<ul class="mt-3 list-disc space-y-2 border-l-2 border-accent/40 pl-5 text-[15px] leading-[1.75] text-slate-300">';
+        for (var j = 0; j < c.points.length; j++) {
+          html += "<li>" + esc(c.points[j]) + "</li>";
+        }
+        html += "</ul>";
+      }
+
+      // Prev / Next chapter links inside the article (in addition to the top pager)
+      var nav = "";
+      nav += '<div class="mt-10 flex items-center justify-between gap-3">';
+      nav += (idx > 0
+        ? '<a href="#" data-review-nav="prev" class="rounded-lg border border-white/10 px-4 py-2 text-sm font-medium text-slate-300 transition hover:border-accent/40 hover:text-accent">‹ Ch ' + idx + "</a>"
+        : '<span class="text-sm text-slate-600">—</span>');
+      nav += (idx < list.length - 1
+        ? '<a href="#" data-review-nav="next" class="rounded-lg border border-white/10 px-4 py-2 text-sm font-medium text-slate-300 transition hover:border-accent/40 hover:text-accent">Ch ' + (idx + 2) + " ›</a>"
+        : '<span class="text-sm text-slate-600">—</span>');
+      nav += "</div>";
+      return html + nav;
+    }
+
+    function render() {
+      var list = chapters();
+      if (state.idx >= list.length) state.idx = list.length - 1;
+      if (state.idx < 0) state.idx = 0;
+      var c = list[state.idx] || { title: "No chapter data" };
+      chapterEl.innerHTML = chapterSheet(c);
+      renderPager();
+      chSelect.value = state.book + "/" + state.idx;
+    }
+
+    bookSelect.addEventListener("change", function () {
+      state.book = bookSelect.value;
+      state.idx = 0;
+      fillChapters();
+      render();
+    });
+
+    chSelect.addEventListener("change", function () {
+      state.idx = parseInt(chSelect.value.split("/")[1], 10);
+      if (isNaN(state.idx)) state.idx = 0;
+      render();
+    });
+
+    prevBtn.addEventListener("click", function () {
+      if (state.idx > 0) { state.idx -= 1; render(); }
+    });
+
+    nextBtn.addEventListener("click", function () {
+      var list = chapters();
+      if (state.idx < list.length - 1) { state.idx += 1; render(); }
+    });
+
+    chapterEl.addEventListener("click", function (e) {
+      var a = e.target.closest("[data-review-nav]");
+      if (!a) return;
+      e.preventDefault();
+      if (a.getAttribute("data-review-nav") === "prev") {
+        if (state.idx > 0) { state.idx -= 1; render(); }
+      } else {
+        var list = chapters();
+        if (state.idx < list.length - 1) { state.idx += 1; render(); }
+      }
+    });
+
+    fillChapters();
+    render();
+  })();
+  </script>
   <script src="assets/theme.js"></script>
 
 <!--PTCE_FOOTER-->
