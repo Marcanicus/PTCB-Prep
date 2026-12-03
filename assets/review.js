@@ -4,7 +4,7 @@ window.REVIEW = {
   "060": [
     {
       "ch": 1,
-      "title": "1.1 The Origins of the Profession",
+      "title": "The Origins of the Profession",
       "subtitle": "From ancient healers to evidence-based pharmacy",
       "overview": "The chapter traces pharmacy's origins from ancient spiritual healing and early formularies through Greek, Arabic, and medieval traditions, then through guilds, alchemy, scientific exploration, and early standards like the US Pharmacopeia and first pharmacy schools. It covers the Renaissance, 19th-century compounding and manufacturing, and the emergence of modern pharmacy institutions, education, and ethical standards that shaped the contemporary profession.",
       "keyTerms": [
@@ -78,7 +78,7 @@ window.REVIEW = {
     },
     {
       "ch": 2,
-      "title": "2.1 Pharmacy Oversight",
+      "title": "Pharmacy Oversight",
       "subtitle": "Laws, agencies, and standards governing pharmacy",
       "overview": "The chapter traces how US drug regulation evolved from unregulated 19th-century manufacture through a chronological series of federal laws (1906-2013) that progressively tightened drug safety, approval, and abuse control. It details the oversight structure: federal/state/local legislatures, regulatory agencies (FDA, DEA, OSHA, CDC), professional organizations (USP, NABP, state boards of pharmacy), and the layered hierarchy of laws, regulations, standards, and ethics. It closes with how courts handle pharmacy violations, distinguishing criminal versus civil cases and key concepts like burden of proof, negligence, and respondeat superior.",
       "keyTerms": [
@@ -160,7 +160,7 @@ window.REVIEW = {
     },
     {
       "ch": 3,
-      "title": "3.2 Classifications for Drugs",
+      "title": "Classifications for Drugs",
       "subtitle": "Drug classification types and FDA approval paths",
       "overview": "This chapter classifies medications by their intended purpose\u2014therapeutic, prophylactic, destructive, pharmacodynamic, and diagnostic agents\u2014and traces landmark drug discoveries from germ theory and vaccination through penicillin, insulin, and modern genetic engineering. It then details how drugs are developed, manufactured, and approved by the FDA, including NDA and generic/OTC approval processes, plus ongoing safety monitoring systems.",
       "keyTerms": [
@@ -270,7 +270,7 @@ window.REVIEW = {
     },
     {
       "ch": 4,
-      "title": "4.1 Routes of Administration",
+      "title": "Routes of Administration",
       "subtitle": "How drugs enter the body",
       "overview": "This chapter covers the routes used to get a drug into or onto the body\u2014oral/enteral, transmucosal, topical, inhalation, and parenteral\u2014and the dosage forms matched to each route. It distinguishes systemic effects (drugs reach the bloodstream to affect the whole body) from localized effects (drugs work at the site of administration), and explains how drug delivery systems target the timing and location of drug release.",
       "keyTerms": [
@@ -340,7 +340,7 @@ window.REVIEW = {
     },
     {
       "ch": 5,
-      "title": "5.10 Digestive System and Gastrointestinal Agents",
+      "title": "Digestive System and Gastrointestinal Agents",
       "subtitle": "GI ailments and acid-reducing medications",
       "overview": "This chapter covers the GI system (esophagus, stomach, small and large intestines) and the most commonly prescribed agents for heartburn, ulcers, and GERD. It focuses on two drug classes-proton pump inhibitors (PPIs) and histamine-2 antagonists-that reduce stomach acid, plus their side effects and interactions.",
       "keyTerms": [
@@ -406,7 +406,7 @@ window.REVIEW = {
     },
     {
       "ch": 7,
-      "title": "7.11 Dispensing to the Patient",
+      "title": "Dispensing to the Patient",
       "subtitle": "Pharmacy Dispensing Process and Safety",
       "overview": "Chapter 7 covers the complete prescription dispensing workflow in community pharmacies\u2014from receiving and verifying prescriptions through DUR screening, insurance adjudication, medication filling, labeling, and patient pickup. It details the expanded roles of pharmacy technicians in modern clinical services like chronic disease management, MTM, vaccinations, and telepharmacy, and emphasizes error-reduction strategies including NDC bar-code checks, auxiliary labeling, REMS compliance, and FDA-mandated Medication Guides.",
       "keyTerms": [
@@ -488,7 +488,7 @@ window.REVIEW = {
     },
     {
       "ch": 8,
-      "title": "8.10 Assisting Uninsured Patients",
+      "title": "Assisting Uninsured Patients",
       "subtitle": "Uninsured patients, insurance, claims",
       "overview": "This chapter covers how pharmacy technicians help uninsured and underinsured patients afford medications, and walks through the U.S. insurance landscape. It explains core insurance terms, commercial and government plans, claim processing, and common claim problems.",
       "keyTerms": [
@@ -563,7 +563,7 @@ window.REVIEW = {
     },
     {
       "ch": 9,
-      "title": "9.1 Nonprescription Retail Sales",
+      "title": "Nonprescription Retail Sales",
       "subtitle": "OTC sales, supplements, and pharmacy retail operations",
       "overview": "The chapter explains what community pharmacies sell beyond prescriptions: OTC drugs organized by indication, restricted OTC products (Schedule V, pseudoephedrine/ephedrine), complementary and alternative products such as dietary supplements, vitamins, minerals, and herbs, plus first-aid and diabetes-related health supplies. It also covers point-of-sale cashiering (taxable vs nontaxable items, payment options, cash handling, reconciling), the retail math behind AWP, acquisition cost, markup, discounts, and profit, and inventory management including purchasing models, receiving/posting, rotating stock, recalls, returns, and controlled-substance handling and documentation.",
       "keyTerms": [
@@ -652,7 +652,7 @@ window.REVIEW = {
   "062": [
     {
       "ch": 1,
-      "title": "1.1 Medicinal Drugs",
+      "title": "Medicinal Drugs",
       "subtitle": "Drug origins, actions, and effects",
       "overview": "This chapter defines what a drug is and how drugs are sourced (plants, animals, minerals, synthetic small molecules, bioengineered biologics). It explains how drugs act via receptors and messengers (agonists vs antagonists), then walks through pharmacokinetics (ADME: absorption, distribution, metabolism, elimination), key PK parameters (half-life, bioavailability, therapeutic range), and the beneficial and adverse effects of drugs including CAM and dietary supplements.",
       "keyTerms": [
@@ -747,7 +747,7 @@ window.REVIEW = {
     },
     {
       "ch": 2,
-      "title": "2.1 History of Medicinal Drugs",
+      "title": "History of Medicinal Drugs",
       "subtitle": "History, Practice, and Regulation",
       "overview": "This chapter traces medicine from ancient herbal remedies through Greek empirical practice to modern pharmacology, the roles of pharmacists and pharmacy technicians, and the drug approval and regulation system. It covers the FDA approval process, clinical trial phases, controlled substance schedules, generic and biosimilar drugs, and OTC products.",
       "keyTerms": [
@@ -833,7 +833,7 @@ window.REVIEW = {
     },
     {
       "ch": 3,
-      "title": "3.1 Evidence-Based Study Methods",
+      "title": "Evidence-Based Study Methods",
       "subtitle": "Study methods and drug resources",
       "overview": "This chapter covers evidence-based study strategies for pharmacy students, including spacing, interleaving, self-testing, and the contiguity principle, along with distraction elimination and adopting a growth mindset. It then presents pharmacy-specific study aids such as learning by drug class, drug stems, mnemonics, and comparison tables, and ends with drug and health information resources such as package inserts, the FDA Orange, Purple, and Green books, and reputable web sources.",
       "keyTerms": [
@@ -921,7 +921,7 @@ window.REVIEW = {
     },
     {
       "ch": 4,
-      "title": "The Prescription",
+      "title": "Prescription Drug Administration",
       "subtitle": "Prescriptions, Routes, and Safety",
       "overview": "This chapter defines the components of a valid prescription and the abbreviations used on it, and explains why safe dispensing depends on checking each element. It covers the rights of drug administration, the main routes and dosage forms, the factors that influence drug action in older adults and children, patient teaching for adherence, and medication-safety practices such as eprescribing, REMS, and medication reconciliation.",
       "keyTerms": [
@@ -1020,7 +1020,7 @@ window.REVIEW = {
     },
     {
       "ch": 5,
-      "title": "5.1 Anatomy and Physiology of the Integumentary System",
+      "title": "Anatomy and Physiology of the Integumentary System",
       "subtitle": "Skin layers and skin physiology",
       "overview": "The chapter describes the integumentary system\u2014the skin, nails, and hair\u2014which protects the body from pathogens, harsh substances, and physical assaults while regulating temperature. It details the three skin layers (epidermis, dermis, subcutaneous tissue), the glands distributed within them (sebaceous, eccrine, apocrine), and the physiological roles of each, including sensory input and temperature regulation.",
       "keyTerms": [
@@ -1098,7 +1098,7 @@ window.REVIEW = {
     },
     {
       "ch": 6,
-      "title": "6.1 Anatomy of the Musculoskeletal System",
+      "title": "Anatomy of the Musculoskeletal System",
       "subtitle": "Bones, joints, muscles",
       "overview": "The chapter describes the anatomy of the human musculoskeletal system: the 206-bone skeleton, the structure of bone tissue and marrow, how bones are joined at joints, and the three muscle types that produce movement.",
       "keyTerms": [
@@ -1178,7 +1178,7 @@ window.REVIEW = {
     },
     {
       "ch": 7,
-      "title": "7.1 Anatomy and Physiology of the Nervous System",
+      "title": "Anatomy and Physiology of the Nervous System",
       "subtitle": "CNS disorders and drug treatments",
       "overview": "The nervous system is divided anatomically into the CNS and PNS and functionally into sensory and motor divisions, and it transmits signals via neurons, synapses, and neurotransmitters. The chapter covers drug treatment of major CNS disorders, including epilepsy, Parkinson's disease, multiple sclerosis, Alzheimer's disease, ADHD, and other conditions such as myasthenia gravis, ALS, Huntington's disease, RLS, and fibromyalgia, plus complementary therapies.",
       "keyTerms": [
@@ -1269,7 +1269,7 @@ window.REVIEW = {
     },
     {
       "ch": 8,
-      "title": "8.1 Anatomy and Physiology of the Nervous System",
+      "title": "Anatomy and Physiology of the Nervous System",
       "subtitle": "Mood disorders and drug treatments",
       "overview": "The chapter covers mood and mental-health disorders, moving from a brief note that nervous-system anatomy is reviewed in Chapter 7 to drug treatments for depression, anxiety, schizophrenia/psychosis, bipolar disorder, sleep disorders, alcohol use disorder, and complementary/alternative therapies. It pairs each disorder's symptoms with the drug classes, dosages, side effects, contraindications, cautions, and interactions a pharmacy technician must recognize.",
       "keyTerms": [
@@ -1352,7 +1352,7 @@ window.REVIEW = {
     },
     {
       "ch": 9,
-      "title": "9.1 Anatomy and Physiology of the Eyes",
+      "title": "Anatomy and Physiology of the Eyes",
       "subtitle": "Eye structures and visual pathways",
       "overview": "Explains how light enters the eye and is focused onto the retina, and how photoreceptor cells transmit visual signals to the brain. Introduces key anatomical structures and how they relate to drug therapy.",
       "keyTerms": [
@@ -1434,7 +1434,7 @@ window.REVIEW = {
     },
     {
       "ch": 10,
-      "title": "10.1 Anatomy and Physiology of the Cardiovascular System",
+      "title": "Anatomy and Physiology of the Cardiovascular System",
       "subtitle": "Heart, vessels, circulation, blood pressure",
       "overview": "Covers the structure and function of the cardiovascular system (heart, arteries, veins, capillaries), the four heart chambers, the conduction system that drives each beat, and the factors that determine blood pressure. Explains how BP is regulated by capacitance, cardiac output, peripheral vascular resistance, and the renin-angiotensin system, and how disruption of these mechanisms leads to hypertension.",
       "keyTerms": [
