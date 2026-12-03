@@ -11,14 +11,14 @@
 [![Hosted](https://img.shields.io/badge/GitHub%20-Pages-24292E?style=for-the-badge)](https://pages.github.com/)
 [![License](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](LICENSE)
 
-**Built by [Marc Anthony Ilagan](https://github.com/Marcanicus) · Future Pharmacy Technician · Fontana, CA**
+**Built by [Marc Anthony Ilagan](https://github.com/Marcanicus) · Future Pharmacy Technician**
 
 </div>
 
 <br>
 
 <div align="center">
-  <img src="assets/screenshot-home.png" alt="PTCB Prep home page" width="100%" />
+  <img src="assets/screenshot-home.png" alt="PTCB Prep home page" width="100%" style="border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 10px 40px rgba(0,0,0,0.55); display: block;" />
 </div>
 
 <br>
