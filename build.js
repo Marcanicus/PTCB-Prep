@@ -22,7 +22,7 @@ function stripComment(s) {
   return s.trim();
 }
 
-const pages = ["index.html", "drugs.html", "calculations.html", "exam.html", "pht060.html", "pht062.html"];
+const pages = ["index.html", "drugs.html", "flashcards.html", "calculations.html", "exam.html", "pht060.html", "pht062.html"];
 
 for (const page of pages) {
   const file = path.join(root, page);
@@ -55,10 +55,12 @@ for (const page of pages) {
   }
 
   if (html.includes(HEADER)) {
-    html = html.replace(
-      new RegExp(HEADER + "[\\s\\S]*?</header>"),
-      HEADER + "\n" + stripComment(headerHtml)
-    );
+    // If the marker is immediately followed by an existing header block, swap it;
+    // otherwise (fresh page) just insert the header after the marker.
+    const hasBlock = new RegExp(HEADER + "[\\s\\S]*?</header>").test(html);
+    html = hasBlock
+      ? html.replace(new RegExp(HEADER + "[\\s\\S]*?</header>"), HEADER + "\n" + stripComment(headerHtml))
+      : html.replace(HEADER, HEADER + "\n" + stripComment(headerHtml));
   } else {
     const mainRe = /<main[^>]*>/;
     if (mainRe.test(html)) {
@@ -69,10 +71,10 @@ for (const page of pages) {
   }
 
   if (html.includes(FOOTER)) {
-    html = html.replace(
-      new RegExp(FOOTER + "[\\s\\S]*?</footer>"),
-      FOOTER + "\n" + stripComment(footerHtml)
-    );
+    const hasBlock = new RegExp(FOOTER + "[\\s\\S]*?</footer>").test(html);
+    html = hasBlock
+      ? html.replace(new RegExp(FOOTER + "[\\s\\S]*?</footer>"), FOOTER + "\n" + stripComment(footerHtml))
+      : html.replace(FOOTER, FOOTER + "\n" + stripComment(footerHtml));
   } else {
     html = html.replace("</body>", FOOTER + "\n" + stripComment(footerHtml) + "\n</body>");
   }
