@@ -232,13 +232,22 @@
 
       el.wrap.classList.remove("hidden");
       el.prev.disabled = el.next.disabled = el.reveal.disabled = false;
-      el.answerRow.classList.add("hidden");
-      el.front.classList.remove("hidden");
-
       var isBrand = state.dir === "brandToGeneric";
-      el.label.textContent = isBrand ? "Brand" : "Generic";
-      el.main.textContent = isBrand ? d.brand : d.generic;
-      el.sub.textContent = state.revealed ? "" : "Tap “Reveal” to see the answer";
+      if (state.revealed) {
+        el.front.classList.add("hidden");
+        el.answerRow.classList.remove("hidden");
+        el.answerLabel.textContent = isBrand ? "Generic" : "Brand";
+        el.answerMain.textContent = isBrand ? d.generic : d.brand;
+        el.answerMeta.innerHTML =
+          "<span class='text-accent'>" + esc(d.category) + "</span>" +
+          (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "");
+      } else {
+        el.answerRow.classList.add("hidden");
+        el.front.classList.remove("hidden");
+        el.label.textContent = isBrand ? "Brand" : "Generic";
+        el.main.textContent = isBrand ? d.brand : d.generic;
+        el.sub.textContent = "Tap “Reveal” to see the answer";
+      }
 
       el.progress.textContent =
         (isBrand ? "Brand → Generic" : "Generic → Brand") +
