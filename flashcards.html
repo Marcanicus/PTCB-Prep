@@ -12,6 +12,23 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/theme.css" />
+  <style>
+    /* 3D flip card: the inner container rotates on the Y axis; the answer
+       face is pre-rotated 180deg so it reads correctly once flipped. */
+    .fc-outer { perspective: 1400px; }
+    .fc-inner {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.55s cubic-bezier(0.4, 0.2, 0.2, 1);
+      will-change: transform;
+    }
+    .fc-outer.flipped .fc-inner { transform: rotateY(180deg); }
+    .fc-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .fc-face--back { transform: rotateY(180deg); }
+  </style>
 </head>
 
 <body data-page="flashcards" class="flex min-h-screen flex-col bg-surface text-slate-200 font-sans antialiased selection:bg-accent/30 selection:text-white">
@@ -71,8 +88,8 @@
         <h1 class="mt-2 text-3xl font-bold text-white sm:text-4xl">Flashcards</h1>
         <p class="mt-3 max-w-2xl leading-relaxed text-slate-400">
           All <span id="totalCardCount" class="font-semibold text-slate-200">240</span> terms.
-          Read the front, remember it, then reveal the answer. Mark yourself <em>Got it</em> or
-          <em>Missed it</em> — misses come back so you learn the ones that are hard.
+          Read the front, remember it, then flip the card to check the answer. Mark yourself
+          <em>Got it</em> or <em>Missed it</em> — misses come back so you learn the ones that are hard.
         </p>
       </div>
     </section>
@@ -103,11 +120,30 @@
     <!-- ===== Card ===== -->
     <section>
       <div class="mx-auto max-w-4xl px-4 py-10 sm:px-6">
-        <div id="cardWrap" class="rounded-2xl border border-white/10 bg-surface-raised/50 p-6 sm:p-8">
-          <div id="cardFront" class="flex min-h-[220px] flex-col justify-center text-center">
-            <p id="cardLabel" class="mb-3 font-mono text-xs uppercase tracking-widest text-accent">Brand</p>
-            <p id="cardMain" class="text-2xl font-bold text-white sm:text-3xl"></p>
-            <p id="cardSub" class="mt-4 text-sm text-slate-500">Tap “Reveal” to see the answer</p>
+        <!-- Tappable flip card: click flips front <-> answer with a 3D animation -->
+        <div id="cardWrap" class="fc-outer cursor-pointer select-none" role="button" tabindex="0"
+             aria-label="Tap to flip card">
+          <div id="cardInner" class="fc-inner">
+            <div id="cardFront" class="fc-face flex min-h-[220px] flex-col items-center justify-center rounded-2xl border border-white/10 bg-surface-raised/50 p-6 text-center sm:p-8">
+              <p id="cardLabel" class="mb-3 font-mono text-xs uppercase tracking-widest text-accent">Brand</p>
+              <p id="cardMain" class="text-2xl font-bold text-white sm:text-3xl"></p>
+              <p id="cardSub" class="mt-4 text-sm text-slate-500">Tap to flip</p>
+            </div>
+            <div id="cardAnswer" class="fc-face fc-face--back flex min-h-[220px] flex-col items-center justify-center rounded-2xl border border-accent/25 bg-accent/10 p-6 text-center sm:p-8">
+              <p id="answerLabel" class="mb-2 font-mono text-xs uppercase tracking-widest text-accent">Generic</p>
+              <p id="answerMain" class="text-xl font-bold text-white sm:text-2xl"></p>
+              <p id="answerMeta" class="mt-3 text-sm text-slate-300"></p>
+              <div class="mt-5 flex items-center justify-center gap-3">
+                <button id="gotBtn" type="button"
+                        class="fc-stop rounded-xl bg-green-500 px-5 py-2.5 font-mono text-sm font-semibold text-slate-950 transition hover:opacity-90">
+                  ✓ Got it
+                </button>
+                <button id="missBtn" type="button"
+                        class="fc-stop rounded-xl bg-red-500 px-5 py-2.5 font-mono text-sm font-semibold text-white transition hover:opacity-90">
+                  ✗ Missed it
+                </button>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -117,34 +153,10 @@
                   class="rounded-xl border border-white/10 bg-surface-raised/60 px-4 py-2.5 font-mono text-sm text-slate-300 transition hover:border-accent/40 hover:text-accent">
             ‹ Prev
           </button>
-          <button id="revealBtn" type="button"
-                  class="rounded-xl bg-accent px-5 py-2.5 font-mono text-sm font-semibold text-slate-950 transition hover:opacity-90">
-            Reveal
-          </button>
           <button id="nextBtn" type="button"
                   class="rounded-xl border border-white/10 bg-surface-raised/60 px-4 py-2.5 font-mono text-sm text-slate-300 transition hover:border-accent/40 hover:text-accent">
             Next ›
           </button>
-        </div>
-
-        <!-- Answer / grading row -->
-        <div id="answerRow" class="hidden mt-6">
-          <div class="rounded-2xl border border-accent/25 bg-accent/10 p-5 text-center">
-            <p id="answerLabel" class="mb-2 font-mono text-xs uppercase tracking-widest text-accent">Generic</p>
-            <p id="answerMain" class="text-xl font-bold text-white sm:text-2xl"></p>
-            <p id="answerMeta" class="mt-3 text-sm text-slate-300"></p>
-          </div>
-
-          <div class="mt-5 flex items-center justify-center gap-3">
-            <button id="gotBtn" type="button"
-                    class="rounded-xl bg-green-500 px-5 py-2.5 font-mono text-sm font-semibold text-slate-950 transition hover:opacity-90">
-              ✓ Got it
-            </button>
-            <button id="missBtn" type="button"
-                    class="rounded-xl bg-red-500 px-5 py-2.5 font-mono text-sm font-semibold text-white transition hover:opacity-90">
-              ✗ Missed it
-            </button>
-          </div>
         </div>
 
         <p id="cardCount" class="mt-4 text-center font-mono text-xs text-slate-500"></p>
@@ -171,14 +183,14 @@
       total: document.getElementById("totalCardCount"),
       progress: document.getElementById("progress"),
       wrap: document.getElementById("cardWrap"),
+      inner: document.getElementById("cardInner"),
       front: document.getElementById("cardFront"),
+      back: document.getElementById("cardAnswer"),
       label: document.getElementById("cardLabel"),
       main: document.getElementById("cardMain"),
       sub: document.getElementById("cardSub"),
       prev: document.getElementById("prevBtn"),
-      reveal: document.getElementById("revealBtn"),
       next: document.getElementById("nextBtn"),
-      answerRow: document.getElementById("answerRow"),
       answerLabel: document.getElementById("answerLabel"),
       answerMain: document.getElementById("answerMain"),
       answerMeta: document.getElementById("answerMeta"),
@@ -222,8 +234,7 @@
 
       if (!d) {
         el.wrap.classList.add("hidden");
-        el.prev.disabled = el.next.disabled = el.reveal.disabled = true;
-        el.answerRow.classList.add("hidden");
+        el.prev.disabled = el.next.disabled = true;
         el.count.textContent = state.hardOnly
           ? "No missed cards to review. Mark a card “Missed it” to add it here."
           : "No drugs found.";
@@ -232,23 +243,23 @@
       }
 
       el.wrap.classList.remove("hidden");
-      el.prev.disabled = el.next.disabled = el.reveal.disabled = false;
+      el.prev.disabled = el.next.disabled = false;
       var isBrand = state.dir === "brandToGeneric";
-      if (state.revealed) {
-        el.front.classList.add("hidden");
-        el.answerRow.classList.remove("hidden");
-        el.answerLabel.textContent = isBrand ? "Generic" : "Brand";
-        el.answerMain.textContent = isBrand ? d.generic : d.brand;
-        el.answerMeta.innerHTML =
-          "<span class='text-accent'>" + esc(d.category) + "</span>" +
-          (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "");
-      } else {
-        el.answerRow.classList.add("hidden");
-        el.front.classList.remove("hidden");
-        el.label.textContent = isBrand ? "Brand" : "Generic";
-        el.main.textContent = isBrand ? d.brand : d.generic;
-        el.sub.textContent = "Tap “Reveal” to see the answer";
-      }
+
+      // Front face (question side)
+      el.label.textContent = isBrand ? "Brand" : "Generic";
+      el.main.textContent = isBrand ? d.brand : d.generic;
+      el.sub.textContent = "Tap to flip";
+
+      // Back face (answer side) — always populated so the flip reveals it.
+      el.answerLabel.textContent = isBrand ? "Generic" : "Brand";
+      el.answerMain.textContent = isBrand ? d.generic : d.brand;
+      el.answerMeta.innerHTML =
+        "<span class='text-accent'>" + esc(d.category) + "</span>" +
+        (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "");
+
+      // Flip state: keep whatever face the user is currently looking at.
+      el.wrap.classList.toggle("flipped", state.revealed);
 
       el.progress.textContent =
         (isBrand ? "Brand → Generic" : "Generic → Brand") +
@@ -258,20 +269,11 @@
       el.count.textContent = "# " + d.num;
     }
 
-    function reveal() {
+    function flip() {
       var d = currentDrug();
       if (!d) return;
-      state.revealed = true;
-      var isBrand = state.dir === "brandToGeneric";
-      el.sub.textContent = "";
-      el.front.classList.add("hidden");
-      el.answerRow.classList.remove("hidden");
-      el.answerLabel.textContent = isBrand ? "Generic" : "Brand";
-      el.answerMain.textContent = isBrand ? d.generic : d.brand;
-      el.answerMeta.innerHTML =
-        "<span class='text-accent'>" + esc(d.category) + "</span>" +
-        (d.indications ? " · <span>" + esc(d.indications) + "</span>" : "");
-      render();
+      state.revealed = !state.revealed;
+      el.wrap.classList.toggle("flipped", state.revealed);
     }
 
     function mark(got) {
@@ -308,11 +310,16 @@
       render();
     }
 
-    el.reveal.addEventListener("click", reveal);
+    // Tapping the card (or the front/back face) flips it. Buttons inside the
+    // back face stop propagation so grading doesn't also flip.
+    el.wrap.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest(".fc-stop")) return; // got/miss
+      flip();
+    });
     el.next.addEventListener("click", next);
     el.prev.addEventListener("click", prev);
-    el.got.addEventListener("click", function () { mark(true); });
-    el.miss.addEventListener("click", function () { mark(false); });
+    el.got.addEventListener("click", function (e) { e.stopPropagation(); mark(true); });
+    el.miss.addEventListener("click", function (e) { e.stopPropagation(); mark(false); });
 
     el.dirBrand.addEventListener("change", function () {
       if (el.dirBrand.checked) { state.dir = "brandToGeneric"; state.revealed = false; render(); }
@@ -327,10 +334,10 @@
       render();
     });
 
-    // Keyboard: Space/Enter = reveal, ArrowRight = next, ArrowLeft = prev,
-    // g = got, m = miss (only meaningful after reveal).
+    // Keyboard: Space/Enter = flip card, ArrowRight = next, ArrowLeft = prev,
+    // g = got, m = miss (only meaningful after the card is flipped).
     document.addEventListener("keydown", function (e) {
-      if (e.key === " " || e.key === "Enter") { e.preventDefault(); reveal(); }
+      if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); }
       else if (e.key === "ArrowRight") { next(); }
       else if (e.key === "ArrowLeft") { prev(); }
       else if ((e.key === "g" || e.key === "G") && state.revealed) { mark(true); }
