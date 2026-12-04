@@ -163,10 +163,16 @@ window.STUDY = (function () {
       if (diff >= 0 && diff <= 6) days[diff] = true;
     }
     (h.exam || []).forEach(function (r) { if (r && r.ts) mark(r.ts); });
-    (h.flash || {}).forEach(function (g) {
-      var e = h.flash[g];
-      if (e && e.ts) mark(e.ts);
-    });
+    // h.flash may be an object {generic: entry} or (legacy) an array of entries.
+    var flash = h.flash || {};
+    if (Array.isArray(flash)) {
+      flash.forEach(function (e) { if (e && e.ts) mark(e.ts); });
+    } else {
+      Object.keys(flash).forEach(function (g) {
+        var e = flash[g];
+        if (e && e.ts) mark(e.ts);
+      });
+    }
     // Streak: consecutive study days ending today (or yesterday if not today yet).
     var streak = 0;
     var i = 0;
