@@ -105,6 +105,13 @@
         <p class="mt-3 text-xs text-slate-500">A day counts if you reviewed flashcards or took a mock exam that day.</p>
       </section>
 
+      <!-- Recently viewed textbook pages -->
+      <section class="animate-fade-up rounded-2xl border border-white/5 bg-surface-card p-5 sm:p-6">
+        <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-400">Recently viewed</h3>
+        <p class="mt-2 text-xs text-slate-500">The last pages you read in the Textbook — tap one to jump back to it.</p>
+        <div id="recent-pages" class="mt-4 flex flex-col gap-2"></div>
+      </section>
+
       <!-- Per-domain mock-exam accuracy -->
       <section class="animate-fade-up rounded-2xl border border-white/5 bg-surface-card p-5 sm:p-6">
         <h3 class="text-sm font-semibold uppercase tracking-wider text-slate-400">Mock-exam accuracy by domain</h3>
@@ -169,6 +176,42 @@
           ? "<span class='text-[10px] text-accent'>✓</span>"
           : "<span class='text-[10px] text-slate-600'>·</span>");
       daysEl.appendChild(cell);
+    }
+
+    // ---- recently viewed textbook pages ----
+    var recEl = $("recent-pages");
+    if (recEl) {
+      recEl.innerHTML = "";
+      var b060 = S.getRecent ? S.getRecent("060") : [];
+      var b062 = S.getRecent ? S.getRecent("062") : [];
+      // Newest first within each book; interleave and cap at 6.
+      var all = [];
+      var i2 = 0, j2 = 0;
+      while (all.length < 6 && (i2 < b060.length || j2 < b062.length)) {
+        if (j2 >= b062.length || (i2 < b060.length && b060[i2].ts >= (b062[j2] ? b062[j2].ts : 0))) {
+          all.push(Object.assign({ book: "060" }, b060[i2++ ]));
+        } else {
+          all.push(Object.assign({ book: "062" }, b062[j2++]));
+        }
+      }
+      if (!all.length) {
+        recEl.innerHTML =
+          '<p class="text-sm text-slate-500">No pages yet — open the <a href="textbook.html" class="text-sky-400 hover:underline">Textbook</a> to start your trail.</p>';
+      } else {
+        all.forEach(function (e) {
+          var book = e.book === "062" ? "Pht 062" : "Pht 060";
+          var title = e.title || ("Page " + e.n);
+          var row = document.createElement("a");
+          row.href = "textbook.html#page-" + e.n;
+          row.className =
+            "flex items-center gap-3 rounded-lg border border-white/5 bg-surface-raised/40 px-4 py-2.5 transition hover:border-accent/40";
+          row.innerHTML =
+            "<span class='shrink-0 rounded-md bg-accent/15 px-2 py-1 font-mono text-[10px] text-accent'>" + book + "</span>" +
+            "<span class='shrink-0 font-mono text-xs text-slate-500'>p. " + e.n + "</span>" +
+            "<span class='min-w-0 truncate text-sm text-slate-300'>" + title.replace(/[<>&]/g, function (c) { return { "<":"&lt;",">":"&gt;","&":"&amp;" }[c]; }) + "</span>";
+          recEl.appendChild(row);
+        });
+      }
     }
 
     // ---- per-domain accuracy bars ----

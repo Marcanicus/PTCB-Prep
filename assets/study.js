@@ -14,6 +14,7 @@ window.STUDY = (function () {
   var KEY = "ptce_prep_hard_v1";
   var HKEY = "ptce_prep_history_v1";   // score + outcome history
   var SKEY = "ptce_prep_srs_v1";       // SM-2 schedule per generic
+  var RKEY = "ptce_prep_recent_v1";    // recently-read pages (textbook, per book)
 
   function load() {
     try {
@@ -117,6 +118,38 @@ window.STUDY = (function () {
     h.flash[generic].ts = Date.now();
     saveHistory(h);
     return h.flash[generic];
+  }
+
+  // ---- recently-read pages (textbook) ----
+  // Shape: { "060": [ {n, title, section, ts} ], "062": [ ... ] } — newest
+  // first, capped at 8 entries per book. Record the page you're currently
+  // reading (deduped by page number, moved to the front).
+  function loadRecent() {
+    try {
+      var raw = localStorage.getItem(RKEY);
+      var r = raw ? JSON.parse(raw) : {};
+      if (!r || typeof r !== "object") r = {};
+      return r;
+    } catch (e) { return {}; }
+  }
+  function saveRecent(r) {
+    try { localStorage.setItem(RKEY, JSON.stringify(r)); } catch (e) {}
+  }
+  function recordPageRead(bookKey, page) {
+    if (!bookKey || !page || !page.n) return loadRecent();
+    var r = loadRecent();
+    var list = r[bookKey] || [];
+    // Drop any existing entry for the same page number, then push to front.
+    list = list.filter(function (e) { return e && e.n !== page.n; });
+    list.unshift({ n: page.n, title: page.title || "", section: page.section || "", ts: Date.now() });
+    if (list.length > 8) list = list.slice(0, 8);
+    r[bookKey] = list;
+    saveRecent(r);
+    return list;
+  }
+  function getRecent(bookKey) {
+    var r = loadRecent();
+    return (r && r[bookKey]) || [];
   }
 
   function getHistory() { return loadHistory(); }
@@ -264,6 +297,9 @@ window.STUDY = (function () {
     dueCount: dueCount,
     totalScheduled: totalScheduled,
     studyStreak: studyStreak,
-    domainAccuracy: domainAccuracy
+    domainAccuracy: domainAccuracy,
+    // recent-reading API (Textbook page + Progress)
+    recordPageRead: recordPageRead,
+    getRecent: getRecent
   };
 })();
