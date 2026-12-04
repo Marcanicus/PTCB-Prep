@@ -12,6 +12,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="assets/theme.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <meta name="og:site_name" content="PTCE Prep" />
+  <meta name="og:type" content="website" />
+  <meta name="og:image" content="https://marcanicus.github.io/PTCB-Prep/assets/favicon.svg" />
+  <meta name="twitter:card" content="summary" />
 </head>
 
 <body data-page="drugs" class="flex min-h-screen flex-col bg-surface text-slate-200 font-sans antialiased selection:bg-accent/30 selection:text-white">
@@ -90,6 +95,11 @@
                  class="w-full rounded-xl border border-white/10 bg-surface-raised/60 py-2.5 pl-10 pr-4 text-sm text-slate-200 placeholder:text-slate-500 focus:border-accent/50 focus:outline-none" />
         </div>
 
+        <select id="catFilter"
+                class="rounded-xl border border-white/10 bg-surface-raised/60 py-2.5 pl-3 pr-8 text-sm text-slate-200 focus:border-accent/50 focus:outline-none">
+          <option value="" selected>Category: All</option>
+        </select>
+
         <label class="flex cursor-pointer items-center gap-2.5 rounded-xl border border-white/10 bg-surface-raised/60 px-4 py-2.5 text-sm text-slate-300">
           <input id="hideBrand" type="checkbox" class="h-4 w-4 accent-red-400" />
           Hide brands (quiz mode)
@@ -131,6 +141,7 @@
     var PAGE_SIZE_KEY = "marc.drugs.pageSize";
     var hideBrandEl = document.getElementById("hideBrand");
     var searchEl = document.getElementById("search");
+    var catEl = document.getElementById("catFilter");
     var perPageEl = document.getElementById("perPage");
     var countEl = document.getElementById("count");
     var noMatchEl = document.getElementById("noMatch");
@@ -144,8 +155,22 @@
       page: 1,
       per: saved,
       query: "",
+      cat: "",
       hideBrand: false
     };
+
+    // Populate the category dropdown from the data so it always matches what's
+    // in DRUGS (no hard-coded list to drift out of sync).
+    (function populateCats() {
+      var seen = {};
+      (window.DRUGS || []).forEach(function (d) { seen[d.category] = true; });
+      Object.keys(seen).sort().forEach(function (c) {
+        var opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        catEl.appendChild(opt);
+      });
+    })();
 
     function esc(s) {
       return String(s).replace(/[&<>"']/g, function (c) {
@@ -155,8 +180,10 @@
 
     function filtered() {
       var q = state.query.trim().toLowerCase();
-      if (!q) return window.DRUGS;
+      var cat = state.cat;
       return window.DRUGS.filter(function (d) {
+        if (cat && d.category !== cat) return false;
+        if (!q) return true;
         return (
           d.generic.toLowerCase().indexOf(q) !== -1 ||
           d.brand.toLowerCase().indexOf(q) !== -1 ||
@@ -255,6 +282,12 @@
 
     searchEl.addEventListener("input", function () {
       state.query = searchEl.value;
+      state.page = 1;
+      render();
+    });
+
+    catEl.addEventListener("change", function () {
+      state.cat = catEl.value;
       state.page = 1;
       render();
     });

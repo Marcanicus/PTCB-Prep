@@ -5,10 +5,15 @@
 // Keyed by drug `generic` name (lowercased). Each entry records when it was
 // missed and how many times, so the flashcard page can resurface them and the
 // exam page can report how many of your exam misses it captured.
+//
+// The store also keeps a SM-2 spaced-repetition schedule per drug (Anki-style):
+// {ease, reps, interval} so "review" mode resurfaces cards on a growing
+// interval instead of shuffling the missed set.
 
 window.STUDY = (function () {
   var KEY = "ptce_prep_hard_v1";
   var HKEY = "ptce_prep_history_v1";   // score + outcome history
+  var SKEY = "ptce_prep_srs_v1";       // SM-2 schedule per generic
 
   function load() {
     try {
@@ -39,6 +44,47 @@ window.STUDY = (function () {
   function saveHistory(h) {
     try { localStorage.setItem(HKEY, JSON.stringify(h)); } catch (e) {}
   }
+
+  // ---- SM-2 spaced repetition (per generic) ----
+  // schedule: { ease, reps, interval } — interval in days, due = last + interval*86400000
+  function loadSchedule() {
+    try {
+      var raw = localStorage.getItem(SKEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (e) { return {}; }
+  }
+  function saveSchedule(s) {
+    try { localStorage.setItem(SKEY, JSON.stringify(s)); } catch (e) {}
+  }
+  function newSchedule() { return { ease: 2.5, reps: 0, interval: 0, last: 0 }; }
+
+  // Advance one card's SM-2 schedule. q is 0 (miss) or 5 (got it).
+  function gradeSchedule(generic, q) {
+    var s = loadSchedule();
+    var sc = s[generic] || newSchedule();
+    var ease = sc.ease, reps = sc.reps, interval = sc.interval;
+    if (q < 3) {
+      // Missed: reset the card — it comes back immediately (short interval).
+      reps = 0; interval = 1;
+      ease = Math.max(1.3, ease - 0.2);
+    } else {
+      if (reps === 0) interval = 1;
+      else if (reps === 1) interval = 6;
+      else interval = Math.round(interval * ease);
+      reps += 1;
+      ease += 0.1 - (5 - q) * (0.08 + (5 - q) * 0.02);
+      if (ease < 1.3) ease = 1.3;
+    }
+    var next = { ease: ease, reps: reps, interval: interval, last: Date.now() };
+    s[generic] = next;
+    saveSchedule(s);
+    return next;
+  }
+  function getSchedule(generic) {
+    return loadSchedule()[generic] || null;
+  }
+  function getScheduleAll() { return loadSchedule(); }
+  function clearSchedule() { saveSchedule({}); }
 
   // Record a completed mock-exam run: {ts, correct, total, pct}.
   // Kept as a short rolling list (last 20) so the page stays light.
@@ -121,6 +167,11 @@ window.STUDY = (function () {
     // history API
     recordExam: recordExam,
     recordFlash: recordFlash,
-    getHistory: getHistory
+    getHistory: getHistory,
+    // SM-2 spaced repetition API
+    gradeSchedule: gradeSchedule,
+    getSchedule: getSchedule,
+    getScheduleAll: getScheduleAll,
+    clearSchedule: clearSchedule
   };
 })();
