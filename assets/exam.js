@@ -608,7 +608,7 @@ window.EXAM = (function () {
   // ------------------------------------------------------------------
   Q("o01", "order", "4.1",
     "A prescription says \"Dispense #30, Sig: 1 tab BID\". How many days supply does that represent?",
-    ["15 days", "30 days", "7.5 days", "10 days"], 0,
+    ["15 days", "30 days", "5 days", "10 days"], 0,
     "30 tablets, 1 tablet twice daily = 2/day; 30 / 2 = 15 days supply.");
   Q("o02", "order", "4.1",
     "\"TID\" on a sig means:",
@@ -663,17 +663,17 @@ window.EXAM = (function () {
     ["2 tablets/day", "1 tablet/day", "4 tablets/day", "3 tablets/day"], 0,
     "qAM + qPM = once each morning and once each evening = 2 tablets/day.");
   Q("o15", "order", "4.1",
-    "Days supply for \"#90, Sig: 1 cap QID\" is:",
-    ["22.5 days", "90 days", "30 days", "45 days"], 0,
-    "QID = 4/day; 90 caps / 4 = 22.5 days supply.");
+    "\"#90, Sig: 1 cap QID\" equals how many days supply?",
+    ["23 days", "90 days", "30 days", "45 days"], 0,
+    "QID = 4/day; 90 caps / 4 = 22.5, round UP to 23 days supply.");
   Q("o16", "order", "4.1",
     "\"#30, Sig: 1 cap BID\" equals how many days supply?",
     ["15 days", "30 days", "10 days", "60 days"], 0,
     "BID = 2/day; 30 caps / 2 = 15 days.");
   Q("o17", "order", "4.1",
-    "\"#100, Sig: 1 tsp TID\" equals how many days supply?",
-    ["33.3 days", "100 days", "30 days", "50 days"], 0,
-    "TID = 3/day; 100 / 3 = 33.3 days.");
+    "\"Dispense: 100 mL, Sig: 1 tsp TID\" equals how many days supply? (1 tsp = 5 mL)",
+    ["7 days", "33 days", "6 days", "5 days"], 0,
+    "TID = 3/day; 3 tsp/day x 5 mL = 15 mL/day; 100 mL / 15 = 6.67, round UP to 7 days.");
   Q("o18", "order", "4.1",
     "\"#60, Sig: 1 tab q6h\" equals how many days supply?",
     ["10 days", "60 days", "20 days", "15 days"], 0,
@@ -684,8 +684,8 @@ window.EXAM = (function () {
     "QAM = once each morning = once daily; 90 caps = 90 days.");
   Q("o20", "order", "4.1",
     "\"#45, Sig: 1 tab BID\" equals how many days supply?",
-    ["22.5 days", "45 days", "15 days", "30 days"], 0,
-    "BID = 2/day; 45 / 2 = 22.5 days.");
+    ["23 days", "45 days", "15 days", "30 days"], 0,
+    "BID = 2/day; 45 / 2 = 22.5, round UP to 23 days.");
   Q("o21", "order", "4.1",
     "\"#120, Sig: 1 tsp QID\" equals how many days supply?",
     ["30 days", "120 days", "60 days", "10 days"], 0,
@@ -712,8 +712,8 @@ window.EXAM = (function () {
 
   Q("o26", "order", "4.3",
     "'Dispense: 30, Sig: 1 tab QID' lasts how many days?",
-    ["7 days", "30 days", "15 days", "2 days"], 0,
-    "QID = 4/day; 30 / 4 = 7.5 days, so about 7 days.");
+    ["8 days", "30 days", "15 days", "7 days"], 0,
+    "QID = 4/day; 30 / 4 = 7.5, round UP to 8 days.");
   Q("o27", "order", "4.3",
     "'Dispense: 100, Sig: 1 tab BID' lasts how many days?",
     ["50 days", "100 days", "25 days", "5 days"], 0,
@@ -743,11 +743,11 @@ window.EXAM = (function () {
       build: function () {
         var total = pick([30, 60, 90, 100, 120, 150]);
         var perDay = pick([1, 2, 3, 4]);
-        var days = total / perDay;
+        var days = Math.ceil(total / perDay);
         var sig = perDay === 1 ? "once daily (QD)" : perDay === 2 ? "twice daily (BID)" : perDay === 3 ? "three times daily (TID)" : "four times daily (QID)";
-        var q = "A prescription is # " + total + ", Sig: 1 tab " + sig + ". What is the days supply?";
-        var opts = [fmt(days), fmt(days + 1), fmt(days - 1), fmt(days * 2)];
-        return { q: q, options: shuffle4(opts, days), correct: LAST_SHUFFLE, explain: total + " / " + perDay + " per day = " + fmt(days) + " days." };
+        var q = "A prescription is # " + total + ", Sig: 1 tab " + sig + ". What is the days supply? (round up to whole days)";
+        var opts = [days, days + 1, days - 1, days * 2];
+        return { q: q, options: shuffle4(opts, days), correct: LAST_SHUFFLE, explain: total + " / " + perDay + " per day = " + (total / perDay) + ", round UP to " + days + " days." };
       }
     },
     // 2. Dose from concentration (strength per unit x units per dose)
