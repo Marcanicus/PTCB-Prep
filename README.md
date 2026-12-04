@@ -39,7 +39,7 @@ The site covers the four areas that show up on the exam:
 | **Drug knowledge** | [`drugs.html`](drugs.html) | Brand ↔ Generic name matching reference |
 | **Math / dosage** | [`calculations.html`](calculations.html) | Unit-conversion and dosage calc practice |
 | **Exam practice** | [`exam.html`](exam.html) | Timed multiple-choice mock exam |
-| **Course reference** | [`pht060.html`](pht060.html) · [`pht062.html`](pht062.html) | PHT 060 / PHT 062 content extracted from course PDFs |
+| **Course reference** | [`textbook.html`](textbook.html) | PHT 060 + PHT 062 textbook with a book-switch dropdown |
 
 ---
 
@@ -61,8 +61,7 @@ PTCB-Prep/
 ├── drugs.html            # Brand ↔ Generic reference
 ├── calculations.html     # Dosage / unit-conversion practice
 ├── exam.html             # Timed mock exam
-├── pht060.html           # PHT 060 course content
-├── pht062.html           # PHT 062 course content
+├── textbook.html         # PHT 060 + PHT 062 textbook (book-switch dropdown)
 ├── build.js              # Inlines partials/ into each page
 ├── partials/
 │   ├── header.html       # Shared site header
