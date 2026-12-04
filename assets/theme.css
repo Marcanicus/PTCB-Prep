@@ -26,7 +26,19 @@
 @media (prefers-reduced-motion: reduce) {
   .caret { animation: none; }
   .animate-fade-up { animation: none; }
+  .book-page-enter { animation: none; }
   .bg-anim, .bg-anim::after { display: none; }
+}
+
+/* Textbook page swap: short crossfade so navigation reads as a deliberate
+   transition instead of a hard white flicker. Applied to the page <article>
+   on every render; resets on each new innerHTML so it re-runs. */
+.book-page-enter {
+  animation: bookPageIn 220ms ease-out both;
+}
+@keyframes bookPageIn {
+  from { opacity: 0.4; transform: translateY(6px); }
+  to   { opacity: 1;  transform: translateY(0); }
 }
 
 /* Animated background layers: fixed behind all content (z-index -1),
