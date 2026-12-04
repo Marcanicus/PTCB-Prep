@@ -33,10 +33,17 @@ window.STUDY = (function () {
   }
 
   // ---- history (browser-local, no account) ----
+  // Shape: { exam: [ {ts, correct, total, pct, domain?} ], flash: { generic: {got, missed, ts} } }
+  // `domain` is an optional per-domain tally { medications:{c,t}, federal:{c,t},
+  // safety:{c,t}, order:{c,t} } recorded on exam runs that carry domain data.
   function loadHistory() {
     try {
       var raw = localStorage.getItem(HKEY);
-      return raw ? JSON.parse(raw) : { exam: [], flash: {} };
+      var h = raw ? JSON.parse(raw) : { exam: [], flash: {} };
+      if (!h || typeof h !== "object") h = { exam: [], flash: {} };
+      if (!h.exam) h.exam = [];
+      if (!h.flash) h.flash = {};
+      return h;
     } catch (e) {
       return { exam: [], flash: {} };
     }
@@ -86,12 +93,16 @@ window.STUDY = (function () {
   function getScheduleAll() { return loadSchedule(); }
   function clearSchedule() { saveSchedule({}); }
 
-  // Record a completed mock-exam run: {ts, correct, total, pct}.
-  // Kept as a short rolling list (last 20) so the page stays light.
-  function recordExam(correct, total) {
+  // Record a completed mock-exam run: {ts, correct, total, pct, domain?}.
+  // Kept as a short rolling list (last 20) so the page stays light. Pass an
+  // optional domainStats (per-domain {c,t} tallies) to persist per-domain
+  // accuracy — the Progress page reads these.
+  function recordExam(correct, total, domainStats) {
     var h = loadHistory();
-    h.exam.push({ ts: Date.now(), correct: correct, total: total,
-      pct: total ? Math.round((correct / total) * 100) : 0 });
+    var run = { ts: Date.now(), correct: correct, total: total,
+      pct: total ? Math.round((correct / total) * 100) : 0 };
+    if (domainStats) run.domain = domainStats;
+    h.exam.push(run);
     if (h.exam.length > 20) h.exam = h.exam.slice(-20);
     saveHistory(h);
     return h.exam;
@@ -113,6 +124,76 @@ window.STUDY = (function () {
   // Normalize a drug name for matching: lowercase, trim, drop non-alphanumeric.
   function norm(s) {
     return String(s || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  }
+
+  // ---- aggregation helpers (used by the Progress page + home "review now") ----
+  // Count cards due for review now (SM-2: last + interval*day <= now).
+  function dueCount() {
+    var s = loadSchedule();
+    var now = Date.now();
+    var n = 0;
+    Object.keys(s).forEach(function (g) {
+      var sc = s[g];
+      if (!sc) return;
+      var due = sc.last + (sc.interval || 0) * 86400000;
+      if (due <= now) n++;
+    });
+    return n;
+  }
+
+  // Total cards that have a schedule (i.e. reviewed at least once).
+  function totalScheduled() {
+    return Object.keys(loadSchedule()).length;
+  }
+
+  // Days studied within the last 7 calendar days (from flash + exam history
+  // timestamps). Returns { days: [bool x7], streak: n } where days[0] = today.
+  function studyStreak() {
+    var h = loadHistory();
+    var now = new Date();
+    var todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+    var days = [false, false, false, false, false, false, false];
+    // 7-day windows keyed by local day offset (0 = today ... 6 = 6 days ago)
+    function dayStart(ts) {
+      var d = new Date(ts);
+      return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    }
+    function mark(ts) {
+      var diff = Math.round((todayStart - dayStart(ts)) / 86400000);
+      if (diff >= 0 && diff <= 6) days[diff] = true;
+    }
+    (h.exam || []).forEach(function (r) { if (r && r.ts) mark(r.ts); });
+    (h.flash || {}).forEach(function (g) {
+      var e = h.flash[g];
+      if (e && e.ts) mark(e.ts);
+    });
+    // Streak: consecutive study days ending today (or yesterday if not today yet).
+    var streak = 0;
+    var i = 0;
+    if (!days[0]) i = 1; // allow a streak that breaks today (not studied yet)
+    for (; i < 7; i++) {
+      if (days[i]) streak++;
+      else break;
+    }
+    return { days: days, streak: streak };
+  }
+
+  // Per-domain accuracy across all exam runs that carry domain data.
+  // Returns { medications:{c,t}, federal:{c,t}, safety:{c,t}, order:{c,t} }.
+  function domainAccuracy() {
+    var h = loadHistory();
+    var out = { medications: {c:0,t:0}, federal: {c:0,t:0}, safety: {c:0,t:0}, order: {c:0,t:0} };
+    (h.exam || []).forEach(function (r) {
+      if (!r || !r.domain) return;
+      ["medications","federal","safety","order"].forEach(function (d) {
+        var s = r.domain[d];
+        if (s && typeof s.c === "number" && typeof s.t === "number") {
+          out[d].c += s.c;
+          out[d].t += s.t;
+        }
+      });
+    });
+    return out;
   }
 
   // Build a lookup: normalized name -> { generic, brand, num, category }
@@ -171,7 +252,12 @@ window.STUDY = (function () {
     // SM-2 spaced repetition API
     gradeSchedule: gradeSchedule,
     getSchedule: getSchedule,
-    getScheduleAll: getScheduleAll,
-    clearSchedule: clearSchedule
+    getScheduleAll: loadSchedule,
+    clearSchedule: function () { saveSchedule({}); },
+    // aggregation API (Progress page + home "review now")
+    dueCount: dueCount,
+    totalScheduled: totalScheduled,
+    studyStreak: studyStreak,
+    domainAccuracy: domainAccuracy
   };
 })();

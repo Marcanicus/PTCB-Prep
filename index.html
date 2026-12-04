@@ -44,6 +44,7 @@
         <a href="pht060.html" data-nav="pharm060" class="transition hover:text-accent">Pht 060</a>
         <a href="pht062.html" data-nav="pharm062" class="transition hover:text-accent">Pht 062</a>
         <a href="review.html" data-nav="review" class="transition hover:text-accent">Review</a>
+        <a href="progress.html" data-nav="progress" class="transition hover:text-accent">Progress</a>
       </div>
 
       <!-- Mobile menu button -->
@@ -68,6 +69,7 @@
       <a href="pht060.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Pht 060</a>
       <a href="pht062.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Pht 062</a>
       <a href="review.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Review</a>
+      <a href="progress.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Progress</a>
     </div>
   </header>
 
@@ -101,6 +103,24 @@
                 Chapter Review
               </a>
             </div>
+
+            <!-- Daily dose: cards due for spaced-repetition review -->
+            <div id="dose-card" class="mt-5 hidden items-center gap-4 rounded-xl border border-accent/20 bg-accent/[0.07] px-4 py-3 text-left" data-dose="due">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-accent/15 font-mono text-lg font-bold text-accent" id="dose-count">0</span>
+              <div class="min-w-0">
+                <p class="text-sm font-semibold text-slate-100" id="dose-label">Cards due now</p>
+                <p class="mt-0.5 text-xs text-slate-400" id="dose-sub">Quick review keeps your interval growing.</p>
+              </div>
+              <a href="flashcards.html" class="shrink-0 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-red-300">Review now</a>
+            </div>
+            <div id="dose-empty" class="mt-5 hidden items-center gap-4 rounded-xl border border-white/10 bg-surface-card/60 px-4 py-3 text-left" data-dose="empty">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/5 font-mono text-lg font-bold text-slate-400">✓</span>
+              <div class="min-w-0">
+                <p class="text-sm font-semibold text-slate-200">Nothing due right now</p>
+                <p class="mt-0.5 text-xs text-slate-500">Pop a few flashcards to build your schedule, or retake a mock exam.</p>
+              </div>
+              <a href="progress.html" class="shrink-0 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent transition hover:bg-accent/20">See progress</a>
+            </div>
           </div>
 
         <!-- ===== Animated terminal ===== -->
@@ -131,7 +151,26 @@
   </main>
 
   <script src="assets/theme.js"></script>
-
+  <script src="assets/study.js"></script>
+  <script>
+  (function () {
+    // Daily-dose card: show how many flashcards are due for review right now.
+    if (!window.STUDY) return;
+    var due = window.STUDY.dueCount ? window.STUDY.dueCount() : 0;
+    var dueCard = document.getElementById("dose-card");
+    var emptyCard = document.getElementById("dose-empty");
+    if (due > 0) {
+      document.getElementById("dose-count").textContent = due;
+      document.getElementById("dose-label").textContent = due === 1 ? "1 card due now" : due + " cards due now";
+      document.getElementById("dose-sub").textContent = "Quick review keeps your interval growing.";
+      dueCard.classList.remove("hidden");
+      dueCard.classList.add("flex", "animate-fade-up", "[animation-delay:300ms]");
+    } else {
+      emptyCard.classList.remove("hidden");
+      emptyCard.classList.add("flex", "animate-fade-up", "[animation-delay:300ms]");
+    }
+  })();
+  </script>
 
 <!--PTCE_FOOTER-->
 <!-- ===== Footer ===== -->

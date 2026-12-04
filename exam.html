@@ -44,6 +44,7 @@
         <a href="pht060.html" data-nav="pharm060" class="transition hover:text-accent">Pht 060</a>
         <a href="pht062.html" data-nav="pharm062" class="transition hover:text-accent">Pht 062</a>
         <a href="review.html" data-nav="review" class="transition hover:text-accent">Review</a>
+        <a href="progress.html" data-nav="progress" class="transition hover:text-accent">Progress</a>
       </div>
 
       <!-- Mobile menu button -->
@@ -68,6 +69,7 @@
       <a href="pht060.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Pht 060</a>
       <a href="pht062.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Pht 062</a>
       <a href="review.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Review</a>
+      <a href="progress.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Progress</a>
     </div>
   </header>
 
@@ -272,7 +274,15 @@
       var pct = total ? Math.round((CORRECT / total) * 100) : 0;
 
       // Persist this run (browser-local; no account) so scores are remembered.
-      if (window.STUDY) window.STUDY.recordExam(CORRECT, total);
+      // Pass the per-domain tally so the Progress page can chart accuracy by
+      // domain across all runs.
+      var persistStats = {
+        medications: { c: domainStats.medications.c, t: domainStats.medications.t },
+        federal:     { c: domainStats.federal.c,     t: domainStats.federal.t },
+        safety:      { c: domainStats.safety.c,      t: domainStats.safety.t },
+        order:       { c: domainStats.order.c,       t: domainStats.order.t }
+      };
+      if (window.STUDY) window.STUDY.recordExam(CORRECT, total, persistStats);
 
       $("score-pct").textContent = pct + "%";
       $("score-ring").style.background = "conic-gradient(#F87171 " + pct + "%, rgba(255,255,255,.08) 0)";
