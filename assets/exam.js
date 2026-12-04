@@ -6,7 +6,7 @@
 // Static pool:  ~240 fixed 4-option questions (one `correct` index + `explain`).
 // Generator pool: ~35 calculation question builders (4.1*) — each build() returns
 //   { q, options: [4 strings], correct: 0..3, explain }.
-// The exam draws 105 fixed questions + 15 generated = 120 total.
+// The exam draws 10 fixed questions (no generated) = 10 total.
 
 window.EXAM = (function () {
   var byId = {};
@@ -1198,7 +1198,7 @@ window.EXAM = (function () {
 
   // Domain targets (fraction of fixed pool). Fixed pool: 12 med, 6 m12, 8 m13, 10 m14, 8 m15, 8 m16, 5 m17, 4 m18 = 61 med.
   // federal 14, safety 14, order 15. Total fixed = 61+14+14+15 = 104.
-  // We draw 105 fixed (1 extra med), then 15 generated.
+  // We draw `fixedCount` fixed questions and `genCount` generated ones.
   function buildExam(fixedCount, genCount) {
     var pool = fixedPool();
     // group by domain
