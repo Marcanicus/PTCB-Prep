@@ -135,7 +135,7 @@
     var S = window.STUDY;
 
     var $ = function (id) { return document.getElementById(id); };
-
+    function render() {
     // ---- top stats ----
     var due = S.dueCount ? S.dueCount() : 0;
     var sched = S.totalScheduled ? S.totalScheduled() : 0;
@@ -227,6 +227,24 @@
     } else {
       dose.textContent = "You have no cards in your schedule yet. Start with a flashcard pass to build your spaced-repetition queue.";
     }
+    }
+    render();
+
+    // ---- live refresh ----
+    // Re-run the aggregation whenever study data changes: poll every 5s while
+    // the tab is visible, and instantly on cross-tab storage events (e.g. the
+    // user reviews flashcards or finishes an exam in another tab).
+    function scheduleNext() {
+      if (document.visibilityState === "visible") render();
+      setTimeout(scheduleNext, 5000);
+    }
+    window.addEventListener("storage", function (e) {
+      if (e.key === "ptce_prep_history_v1" || e.key === "ptce_prep_srs_v1") render();
+    });
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") render();
+    });
+    scheduleNext();
   })();
   </script>
 

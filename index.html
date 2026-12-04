@@ -169,6 +169,26 @@
       emptyCard.classList.remove("hidden");
       emptyCard.classList.add("flex", "animate-fade-up", "[animation-delay:300ms]");
     }
+    // Live refresh: re-check the due count while this tab is visible and on
+    // cross-tab study-data changes, so the card updates as the user studies.
+    function refreshDose() {
+      if (document.visibilityState !== "visible") return;
+      var d = window.STUDY.dueCount ? window.STUDY.dueCount() : 0;
+      if (d > 0) {
+        document.getElementById("dose-count").textContent = d;
+        document.getElementById("dose-label").textContent = d === 1 ? "1 card due now" : d + " cards due now";
+        dueCard.classList.remove("hidden");
+        emptyCard.classList.add("hidden");
+      } else {
+        emptyCard.classList.remove("hidden");
+        dueCard.classList.add("hidden");
+      }
+      setTimeout(refreshDose, 5000);
+    }
+    window.addEventListener("storage", function (e) {
+      if (e.key === "ptce_prep_srs_v1") refreshDose();
+    });
+    setTimeout(refreshDose, 5000);
   })();
   </script>
 
