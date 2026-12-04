@@ -341,7 +341,14 @@
       el.gradeNote.classList.remove("text-red-400", "text-amber-300", "text-green-400");
       el.gradeNote.classList.add(q === 0 ? "text-red-400" : q === 4 ? "text-amber-300" : "text-green-400");
 
-      next();
+      // "Again" repeats the SAME card (it's back due in ~1 day), so don't
+      // advance — just re-reveal it. Hard/Good move on to the next card.
+      state.revealed = false;
+      if (q === 0) {
+        render();
+      } else {
+        next();
+      }
     }
 
     function next() {
