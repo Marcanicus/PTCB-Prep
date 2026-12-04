@@ -205,9 +205,15 @@
       q.options.forEach(function (opt, oi) {
         var b = document.createElement("button");
         b.className = "q-option rounded-xl border border-white/10 bg-surface-raised/40 px-4 py-3 text-left text-base text-slate-200 transition hover:border-accent/40"
-          + (answered[CUR] === oi ? (oi === q.correct ? " q-opt-correct border-green-500/50 bg-green-500/10" : " q-opt-wrong border-red-500/50 bg-red-500/10") : "");
+          + (answered[CUR] === oi ? (oi === q.correct ? " q-opt-correct bg-green-500/10" : " q-opt-wrong border-red-500/50 bg-red-500/10") : "");
         b.type = "button";
         b.textContent = opt;
+        if (answered[CUR] === oi && oi === q.correct) {
+          var mark = document.createElement("span");
+          mark.className = "q-check ml-2 align-middle text-green-400";
+          mark.textContent = "✓";
+          b.appendChild(mark);
+        }
         b.addEventListener("click", function () { pick(oi); });
         opts.appendChild(b);
       });
@@ -233,8 +239,15 @@
       var optBtns = $("q-options").querySelectorAll(".q-option");
       optBtns.forEach(function (b, idx) {
         b.disabled = true;
-        if (idx === q.correct) b.classList.add("q-opt-correct", "border-green-500/50", "bg-green-500/10");
-        else if (idx === oi && !right) b.classList.add("q-opt-wrong", "border-red-500/50", "bg-red-500/10");
+        if (idx === q.correct) {
+          b.classList.add("q-opt-correct", "bg-green-500/10");
+          var mark = document.createElement("span");
+          mark.className = "q-check ml-2 align-middle text-green-400";
+          mark.textContent = "✓";
+          b.appendChild(mark);
+        } else if (idx === oi && !right) {
+          b.classList.add("q-opt-wrong", "border-red-500/50", "bg-red-500/10");
+        }
       });
 
       showFeedback();

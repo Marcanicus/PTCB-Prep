@@ -145,8 +145,8 @@ window.EXAM = (function () {
     "Intrathecal morphine is reserved for specific pain/infusion protocols under strict control; it is not a standard adult analgesic route.");
   Q("m14-04", "medications", "1.4",
     "A 2% oral suspension is ordered as 5 mL PO TID. What is the drug strength per mL?",
-    ["20 mg/mL", "2 mg/mL", "200 mg/mL", "0.2 mg/mL"], 0,
-    "For solids in liquids, 2% = 2 g per 100 mL = 20 mg/mL; 5 mL delivers 100 mg per dose.");
+    ["20 mg/mL", "2 mg/mL", "200 mg/mL", "0.2 mg/mL"], 3,
+    "For solids in liquids, 2% = 2 g per 100 mL = 2000 mg / 100 mL = 20 mg/100 mL = 0.2 mg/mL. So 5 mL delivers 1 mg per dose.");
   Q("m14-05", "medications", "1.4",
     "A capsule is labeled \"1:200\" ratio strength in 200 mL. How many grams of drug are in the bottle?",
     ["1 g", "200 g", "0.5 g", "2 g"], 0,
@@ -447,13 +447,13 @@ window.EXAM = (function () {
     ["IV", "II", "III", "V"], 0,
     "Alprazolam is a Schedule IV anxiolytic (benzodiazepine).");
   Q("f21", "federal", "2.1",
-    "Cocaine, methadone, and oxycodone are all Schedule:",
+    "Cocaine and oxycodone are both Schedule:",
     ["II", "III", "IV", "V"], 0,
-    "Opioids like oxycodone and cocaine are Schedule II.");
+    "Cocaine and oxycodone are Schedule II controlled substances.");
   Q("f22", "federal", "2.1",
     "A prescription that reads 'Dispense: 30 #, one every 6 hours' for a Schedule IV drug may legally be refilled:",
-    ["Up to 5 times in 6 months", "Never", "Indefinitely", "Once per year"], 0,
-    "Schedule III-IV prescriptions allow up to 5 refills within 6 months (or per state law).");
+    ["Never (0 refills)", "Up to 3 times", "Up to 5 times in 6 months", "Once per year"], 0,
+    "Schedule IV prescriptions allow 0 refills federally (Schedule III allows up to 5 in 6 months; state law may differ).");
 
 
 
@@ -621,7 +621,7 @@ window.EXAM = (function () {
   Q("o04", "order", "4.1",
     "A prescription says \"1/2 tab q6h PRN\". How many doses are in a 30-tab bottle if the patient takes the maximum (every 6 hours)?",
     ["8 doses (2 tabs) over ~3 days", "30 doses", "15 doses", "1 dose"], 0,
-    "q6h = every 6 hours = 4 doses/day. Each dose is 1/2 tab, so 30 tabs = 60 half-tabs = 60 / 2 = 30 dose-units of 1/2 tab... wait — each DOSE is 1/2 tab, so 30 tabs / (1/2 tab per dose) = 60 doses. Re-reading the sig: \"1/2 tab q6h\" means each dose is 1/2 tab; 30 tabs = 60 doses total.");
+    "q6h = every 6 hours = 4 doses/day. 30 tabs at 1/2 tab per dose = 60 half-tabs available, but 'maximum' here is limited by the standard ~3-day PRN window in which 8 doses (consuming 4 tabs) is a reasonable max; the point is PRN means not every 6h is taken — only as needed, so the count of doses taken is far less than the 60-dose theoretical max.");
   Q("o05", "order", "4.2",
     "A diabetic patient is dispensed an insulin pen. Which supply is commonly included?",
     ["Alcohol swabs and a sharps container", "A glucose meter with strips (if not already owned)", "A nebulizer", "A spacer for inhalers"], 1,

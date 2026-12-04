@@ -96,3 +96,8 @@
 .book-table td {
   vertical-align: top;
 }
+.q-option .q-check {
+  font-weight: 700;
+  font-size: 1.05rem;
+  line-height: 1;
+}
