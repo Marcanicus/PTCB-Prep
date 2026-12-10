@@ -1,4 +1,4 @@
-/* Top-240 drugs: flashcards (SRS), quiz, type-it, match game, browse. */
+/* Top-240 drugs: Pill Rush game, flashcards (SRS), quiz, type-it, match game, browse. */
 (function () {
   "use strict";
   var A = window.App, h = A.h, D = window.DRUGS;
@@ -220,6 +220,201 @@
     keyHandler = null;
   }
 
+  /* ---------- Pill Rush: timed arcade game + 240-square conquest board ----------
+     Each drug has 3 stars: brand→generic, generic→brand, generic→class. A star is earned by a
+     correct answer and lost by a wrong one; a drug with all 3 is "captured". Questions favor
+     missing stars, and a drug you miss comes back a few questions later in the same round. */
+  var DIRS = ["b2g", "g2b", "g2c"], DIRNAME = { b2g: "Brand → Generic", g2b: "Generic → Brand", g2c: "Generic → Class" };
+  var memGame = { stars: {}, best: 0 };
+  function G() {
+    var p = A.Store.profile(); if (!p) return memGame;
+    if (!p.game) p.game = { stars: {}, best: 0 };
+    return p.game;
+  }
+  function stars(d) { return G().stars[d.n] || [0, 0, 0]; }
+  function starCount(d) { return stars(d).reduce(function (a, b) { return a + b; }, 0); }
+  function captured() { return D.filter(function (d) { return starCount(d) === 3; }).length; }
+  function setStar(d, dir, ok) {
+    var g = G(), s = (g.stars[d.n] || [0, 0, 0]).slice(), i = DIRS.indexOf(dir), before = s[i];
+    s[i] = ok ? 1 : 0; g.stars[d.n] = s;
+    return ok && !before; // newly earned
+  }
+
+  function board(highlight) {
+    var wrap = h("div", { class: "rush-board", role: "img", "aria-label": captured() + " of 240 drugs captured" });
+    D.forEach(function (d) {
+      var c = starCount(d);
+      var cell = h("button", { class: "rcell s" + c + (highlight && highlight[d.n] ? " new" : ""), title: "#" + d.n + " " + d.generic + " (" + firstBrand(d) + ") · " + c + "/3 stars" });
+      cell.onclick = function () {
+        var s = stars(d);
+        A.modal([h("div", { class: "eyebrow", text: "#" + d.n + " · " + c + "/3 stars" }), h("h2", { text: d.generic }),
+          h("div", { class: "row small" }, DIRS.map(function (k, i) { return h("span", { class: "chip " + (s[i] ? "gold" : ""), text: (s[i] ? "★ " : "☆ ") + DIRNAME[k] }); })),
+          details(d)]);
+      };
+      wrap.appendChild(cell);
+    });
+    return wrap;
+  }
+  function boardLegend() {
+    return h("div", { class: "row tiny muted", style: "gap:14px;margin-top:10px" }, [0, 1, 2, 3].map(function (n) {
+      return h("span", { class: "row", style: "gap:6px" }, [h("span", { class: "rcell s" + n, style: "width:12px;height:12px;display:inline-block" }), n === 3 ? "Captured" : n + " ★"]);
+    }));
+  }
+
+  function rush() {
+    keyHandler = null; view.innerHTML = "";
+    var g = G(), cap = captured(), totalStars = D.reduce(function (a, d) { return a + starCount(d); }, 0);
+    var box = h("div", { class: "card pad-lg" }); view.appendChild(box);
+    box.appendChild(h("div", { class: "row between" }, [
+      h("div", {}, [h("div", { class: "eyebrow", text: "Game" }), h("h2", { style: "margin:4px 0", text: "Pill Rush" }),
+        h("p", { class: "muted small", style: "margin:0;max-width:560px", text: "60 seconds on the clock. Right answers add time and build a combo; wrong answers cost time, show you the answer and come back later in the round. Every right answer earns a star. Get all 3 stars on a drug to capture it, and fill the board to capture all 240." })]),
+      h("div", { class: "center" }, [h("div", { class: "stat" }, [h("div", { class: "num", text: cap + "/240" }), h("div", { class: "lbl", text: "captured" })])])
+    ]));
+    box.appendChild(h("div", { class: "row mt" }, [h("span", { class: "chip gold", text: "★ " + totalStars + " / 720 stars" }), h("span", { class: "chip", text: "Best score " + (g.best || 0) })]));
+    box.appendChild(h("div", { class: "mt" }, board()));
+    box.appendChild(boardLegend());
+    var start = h("button", { class: "btn primary block mt", text: "▶ Start rush", onclick: play });
+    box.appendChild(start);
+    box.appendChild(h("p", { class: "tiny faint center", style: "margin:8px 0 0", text: "Uses the deck menu above (\"Due\" and \"All 240\" both play the whole list, favoring stars you don't have). Keys 1–4 answer. Tap a square to see that drug." }));
+    keyHandler = function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); play(); } };
+    setTimeout(function () { start.focus(); }, 20);
+  }
+
+  function play() {
+    var v = deckSel.value;
+    var pool = (v === "due" || v === "all") ? D.slice() : deck();
+    if (pool.length < 4) pool = D.slice();
+    var fixedDir = dirSel.value === "mix" ? null : dirSel.value;
+    var T0 = 60, timeLeft = T0 * 1000, last = performance.now(), running = true, paused = false, raf = null;
+    var score = 0, combo = 0, bestCombo = 0, right = 0, asked = 0, earned = {}, newStars = 0, missed = [];
+    var comeback = [], recent = [], qStart = 0, cur = null, locked = false;
+
+    function choose() {
+      // a missed drug returns after 3 more questions
+      for (var i = 0; i < comeback.length; i++) if (asked - comeback[i].at >= 3) return comeback.splice(i, 1)[0].item;
+      var cands = [];
+      A.shuffle(pool).slice(0, 40).forEach(function (d) {
+        if (recent.indexOf(d.n) >= 0) return;
+        var s = stars(d);
+        (fixedDir ? [fixedDir] : DIRS).forEach(function (dir) {
+          var w = s[DIRS.indexOf(dir)] ? 1 : 6;          // missing stars are 6x likelier
+          var r = rec(d, dir); if (r && A.SRS.isDue(r)) w += 2;
+          cands.push({ d: d, dir: dir, w: w });
+        });
+      });
+      if (!cands.length) { recent = []; return choose(); }
+      var tot = cands.reduce(function (a, c) { return a + c.w; }, 0), x = Math.random() * tot;
+      for (var j = 0; j < cands.length; j++) { x -= cands[j].w; if (x <= 0) return cands[j]; }
+      return cands[cands.length - 1];
+    }
+
+    view.innerHTML = "";
+    var box = h("div", { class: "card pad-lg rush-play" }); view.appendChild(box);
+    var bar = h("div", { class: "rush-time" }, h("i"));
+    var tEl = h("span", { class: "timer" }), sEl = h("span", { class: "chip gold" }), cEl = h("span", { class: "chip" });
+    box.appendChild(h("div", { class: "row between mb" }, [h("div", { class: "row" }, [sEl, cEl]), tEl]));
+    box.appendChild(bar);
+    var stage = h("div", { style: "margin-top:16px" }); box.appendChild(stage);
+    var quit = h("button", { class: "btn small mt", text: "End round", onclick: function () { end(); } });
+    box.appendChild(quit);
+
+    function hud() {
+      var s = Math.max(0, timeLeft / 1000);
+      tEl.textContent = s.toFixed(1) + "s"; tEl.classList.toggle("low", s < 10);
+      bar.firstChild.style.width = Math.min(100, (timeLeft / (T0 * 1000)) * 100) + "%";
+      bar.classList.toggle("low", s < 10);
+      sEl.textContent = "Score " + score;
+      var m = mult(); cEl.textContent = combo ? "Combo " + combo + (m > 1 ? " · ×" + m : "") : "Combo 0";
+      cEl.className = "chip" + (m > 1 ? " red" : "");
+    }
+    function mult() { return Math.min(5, 1 + Math.floor(combo / 3)); }
+    function tick(now) {
+      if (!running) return;
+      var dt = now - last; last = now;
+      if (!paused) { timeLeft -= dt; if (timeLeft <= 0) { timeLeft = 0; hud(); end(); return; } }
+      hud(); raf = requestAnimationFrame(tick);
+    }
+
+    function next() {
+      cur = choose(); locked = false; paused = false; asked++;
+      recent.push(cur.d.n); if (recent.length > 8) recent.shift();
+      var d = cur.d, dir = cur.dir, pr = prompt(d, dir);
+      var opts = A.shuffle([pr.a].concat(distractors(d, dir))), ans = opts.indexOf(pr.a);
+      stage.innerHTML = "";
+      var s = stars(d);
+      stage.appendChild(h("div", { class: "row between" }, [h("div", { class: "eyebrow", text: DIRNAME[dir] }),
+        h("span", { class: "tiny faint", text: s.map(function (x) { return x ? "★" : "☆"; }).join("") + "  #" + d.n })]));
+      stage.appendChild(h("h2", { class: "rush-q", text: pr.q }));
+      var o = h("div", { class: "opts" }); stage.appendChild(o);
+      var bs = opts.map(function (t, j) {
+        var b = h("button", { class: "opt" }, [h("span", { class: "key", text: String(j + 1) }), h("span", { text: t })]);
+        b.onclick = function () { answer(j, ans, bs, pr); };
+        o.appendChild(b); return b;
+      });
+      keyHandler = function (e) { var k = "1234".indexOf(e.key); if (k >= 0 && bs[k]) bs[k].click(); };
+      qStart = performance.now();
+    }
+
+    function answer(j, ans, bs, pr) {
+      if (locked || !running) return; locked = true;
+      var d = cur.d, dir = cur.dir, ok = j === ans;
+      bs.forEach(function (x, k) { x.disabled = true; if (k === ans) x.classList.add("right"); else if (k === j) x.classList.add("wrong"); });
+      A.Store.cardGrade(key(d, dir), ok);
+      var gained = setStar(d, dir, ok);
+      if (gained) { newStars++; earned[d.n] = 1; }
+      if (ok) {
+        right++; combo++; bestCombo = Math.max(bestCombo, combo);
+        var secs = (performance.now() - qStart) / 1000, speed = Math.max(0, Math.round((4 - secs) * 15));
+        var pts = (100 + speed) * mult(); score += pts;
+        timeLeft += 1500;
+        pop("+" + pts + (gained ? "  ★" : ""), true);
+        hud(); setTimeout(function () { if (running) next(); }, 380);
+      } else {
+        combo = 0; timeLeft -= 3000; paused = true;
+        missed.push({ d: d, dir: dir, a: pr.a, q: pr.q });
+        comeback.push({ at: asked, item: { d: d, dir: dir } });
+        pop("−3s", false); hud();
+        stage.appendChild(h("div", { class: "callout", style: "margin-top:12px;text-align:left" }, [
+          h("b", { text: pr.q + " → " + pr.a }),
+          h("div", { class: "tiny muted", style: "margin-top:4px", text: d.generic + " · " + d.brand + " · " + d.cls + (d.sched ? " · " + d.sched : "") }),
+          h("div", { class: "tiny faint", style: "margin-top:6px", text: "Comes back in a few questions. Tap or press any key to continue." })]));
+        var go = function () { if (!running) return; keyHandler = null; stage.onclick = null; last = performance.now(); next(); };
+        setTimeout(function () { stage.onclick = go; keyHandler = function (e) { e.preventDefault(); go(); }; }, 350);
+        if (timeLeft <= 0) { timeLeft = 0; hud(); end(); }
+      }
+    }
+    function pop(txt, ok) {
+      var p = h("div", { class: "rush-pop " + (ok ? "ok" : "bad"), text: txt }); box.appendChild(p);
+      setTimeout(function () { p.remove(); }, 800);
+    }
+
+    function end() {
+      if (!running) return; running = false; cancelAnimationFrame(raf); keyHandler = null;
+      var g = G(), isBest = score > (g.best || 0); if (isBest) g.best = score;
+      A.Store.save(); updateInfo();
+      view.innerHTML = "";
+      var r = h("div", { class: "card pad-lg" }); view.appendChild(r);
+      r.appendChild(h("div", { class: "center" }, [h("div", { class: "eyebrow", text: isBest ? "New best score!" : "Round over" }),
+        h("h1", { style: "margin:6px 0", text: String(score) }),
+        h("p", { class: "muted", text: right + " / " + asked + " right (" + A.pct(right, asked) + "%) · best combo " + bestCombo + " · " + newStars + " new star" + (newStars === 1 ? "" : "s") + " · " + captured() + "/240 captured" })]));
+      if (missed.length) {
+        var seen = {}, rows = missed.filter(function (m) { var k = m.d.n + m.dir; if (seen[k]) return false; return (seen[k] = 1); });
+        r.appendChild(h("h3", { class: "mt", text: "Review these" }));
+        r.appendChild(h("div", { class: "tablewrap" }, h("table", { class: "t" }, [h("thead", {}, h("tr", {}, ["Asked", "Answer", "Class"].map(function (t) { return h("th", { text: t }); }))),
+          h("tbody", {}, rows.map(function (m) { return h("tr", {}, [h("td", { text: m.q }), h("td", { text: m.a }), h("td", { class: "small muted", text: m.d.cls })]); }))])));
+      }
+      r.appendChild(h("h3", { class: "mt", text: "Your board" }));
+      r.appendChild(board(earned)); r.appendChild(boardLegend());
+      var again = h("button", { class: "btn primary block mt", text: "▶ Play again", onclick: play });
+      r.appendChild(again);
+      setTimeout(function () { keyHandler = function (e) { if (e.key === "Enter") { e.preventDefault(); play(); } }; again.focus(); }, 600);
+    }
+
+    rushStop = function () { if (running) { running = false; cancelAnimationFrame(raf); A.Store.save(); } };
+    next(); hud(); last = performance.now(); raf = requestAnimationFrame(tick);
+  }
+  var rushStop = null;
+
   /* ---------- Browse ---------- */
   function list() {
     view.innerHTML = "";
@@ -242,8 +437,9 @@
   document.addEventListener("keydown", function (e) { if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return; if (keyHandler) keyHandler(e); });
 
   function render() {
+    if (rushStop) { rushStop(); rushStop = null; }
     updateInfo(); keyHandler = null;
-    ({ cards: cards, quiz: quiz, type: typeIt, match: match, list: list })[mode]();
+    ({ rush: rush, cards: cards, quiz: quiz, type: typeIt, match: match, list: list })[mode]();
   }
   A.$$("#modeSeg button").forEach(function (b) {
     b.onclick = function () { A.$$("#modeSeg button").forEach(function (x) { x.classList.remove("on"); }); b.classList.add("on"); mode = b.dataset.m; render(); };

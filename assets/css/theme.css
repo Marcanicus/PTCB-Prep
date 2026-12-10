@@ -243,3 +243,23 @@ details.acc > .body { padding: 0 18px 18px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Pill Rush game */
+.rush-board { display: grid; grid-template-columns: repeat(24, 1fr); gap: 3px; max-width: 720px; }
+@media (max-width: 560px) { .rush-board { grid-template-columns: repeat(15, 1fr); } }
+.rcell { aspect-ratio: 1; border-radius: 3px; border: 0; padding: 0; cursor: pointer; background: var(--surface-2); }
+.rcell.s1 { background: rgba(224, 82, 95, .35); }
+.rcell.s2 { background: var(--ruby); }
+.rcell.s3 { background: var(--gold); }
+.rcell.new { outline: 2px solid var(--cream); outline-offset: 1px; animation: rpulse 1.2s ease-in-out 3; }
+.rcell:hover { outline: 1px solid var(--cream); }
+@keyframes rpulse { 50% { transform: scale(1.35); } }
+.rush-play { position: relative; overflow: hidden; }
+.rush-time { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.rush-time i { display: block; height: 100%; background: linear-gradient(90deg, var(--crimson), var(--gold)); transition: width .1s linear; }
+.rush-time.low i { background: var(--bad); }
+.rush-q { font-size: clamp(1.6rem, 6vw, 2.4rem); margin: 6px 0 14px; }
+.rush-pop { position: absolute; right: 24px; top: 96px; font-weight: 800; font-size: 1.3rem; pointer-events: none; animation: rfloat .8s ease-out forwards; }
+.rush-pop.ok { color: var(--gold); } .rush-pop.bad { color: var(--bad); }
+@keyframes rfloat { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-36px); } }
+@media (prefers-reduced-motion: reduce) { .rcell.new, .rush-pop { animation: none; } }

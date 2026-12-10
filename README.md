@@ -18,7 +18,7 @@
 | **Learn** | Original study guides for all 24 outline items, each with key points, tables, exam traps and links to primary sources |
 | **Practice** | Quiz builder: by domain, outline item, difficulty, unseen, missed, due (spaced repetition) or weak spots. Tutor or test mode. |
 | **Exam** | Full 90-question, 1 h 50 min simulation weighted to the 2026 domain split. Flag/review, resumes after reload, report by domain and item. |
-| **Drugs** | The Top 240 list: flashcards (spaced repetition), multiple-choice quiz, type-the-answer, match game, browse. Adds class, DEA schedule, look-alike pairs and correction notes. |
+| **Drugs** | The Top 240 list: Pill Rush (a 60-second game with a 240-square board you fill by earning 3 stars per drug), flashcards (spaced repetition), multiple-choice quiz, type-the-answer, match game, browse. Adds class, DEA schedule, look-alike pairs and correction notes. |
 | **Math** | 21 generators of unlimited calculation problems (days' supply, IV rates, dosing, dilutions, NDC, DEA checks…) with worked solutions |
 | **Progress** | Per-item heatmap, 30-day activity, exam trend, daily goal, and export/import backups |
 
