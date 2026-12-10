@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0a0b">
+<title>Practice · PTCB Prep</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body>
+<main class="wrap">
+  <section id="builder">
+    <div class="eyebrow">Question bank</div>
+    <h1>Practice</h1>
+    <p class="muted" id="bankInfo"></p>
+
+    <div class="card mb">
+      <h3>1 · What to study</h3>
+      <div class="seg mb" id="setSeg">
+        <button data-s="all" class="on">All questions</button>
+        <button data-s="unseen">Unseen</button>
+        <button data-s="missed">Missed before</button>
+        <button data-s="due">Due for review</button>
+        <button data-s="weak">My weak spots</button>
+      </div>
+      <div class="grid g2">
+        <div>
+          <label class="field" for="dom">Domain</label>
+          <select class="input" id="dom"><option value="">All four domains (exam-weighted)</option></select>
+        </div>
+        <div>
+          <label class="field" for="item">Outline item</label>
+          <select class="input" id="item"><option value="">All items</option></select>
+        </div>
+        <div>
+          <label class="field" for="diff">Difficulty</label>
+          <select class="input" id="diff">
+            <option value="">Any</option><option value="3">Hard only</option><option value="2">Medium + hard</option>
+          </select>
+        </div>
+        <div>
+          <label class="field" for="calc">Calculations</label>
+          <select class="input" id="calc">
+            <option value="mix">Mix in generated math problems</option>
+            <option value="none">Written questions only</option>
+            <option value="only">Generated math only</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <div class="card mb">
+      <h3>2 · How</h3>
+      <div class="row">
+        <div class="seg" id="lenSeg">
+          <button data-n="10">10</button><button data-n="25" class="on">25</button><button data-n="50">50</button><button data-n="0">All matching</button>
+        </div>
+        <div class="seg" id="modeSeg">
+          <button data-m="tutor" class="on">Tutor (explain after each)</button>
+          <button data-m="test">Test (explain at end)</button>
+        </div>
+      </div>
+      <p class="small muted mt" id="matchInfo"></p>
+      <button class="btn primary block" id="start">Start practice</button>
+    </div>
+  </section>
+
+  <section id="session" class="hide"></section>
+</main>
+<script src="data/outline.js"></script>
+<script src="data/bank.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/mathgen.js"></script>
+<script src="assets/js/practice.js"></script>
+</body>
+</html>

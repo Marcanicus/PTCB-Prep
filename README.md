@@ -1,123 +1,59 @@
 <div align="center">
 
-# 📋 PTCB Prep
+<img src="assets/logo.svg" width="88" alt="PTCB Prep logo">
 
-> A static study site for the **Pharmacy Technician Certification Examination** (PTCE / PTCB)
+# PTCB Prep
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-PTCB--Prep-2d7ff9?style=for-the-badge)](https://marcanicus.github.io/PTCB-Prep/)
-[![HTML](https://img.shields.io/badge/HTML-5-E34F26?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS-3-264DE4?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ECMA-323330?style=for-the-badge)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Hosted](https://img.shields.io/badge/GitHub%20-Pages-24292E?style=for-the-badge)](https://pages.github.com/)
-[![License](https://img.shields.io/badge/License-MIT-2ea44f?style=for-the-badge)](LICENSE)
+**A mobile-first study app for the Pharmacy Technician Certification Exam (PTCE), aligned to PTCB's 2026 content outline (v1.4, effective Jan 6, 2026).**
 
-**Built by [Marc Anthony Ilagan](https://github.com/Marcanicus) · Future Pharmacy Technician**
+[Live site](https://marcanicus.github.io/PTCB-Prep/) · Static HTML/CSS/JS · Works offline · MIT
 
 </div>
 
-<br>
+## What's inside
 
-<div align="center">
-  <img src="assets/screenshot-home.png" alt="PTCB Prep home page" width="100%" style="border-radius: 16px; border: 1px solid rgba(255,255,255,0.08); box-shadow: 0 10px 40px rgba(0,0,0,0.55); display: block;" />
-</div>
+| Page | What it does |
+|---|---|
+| **Home** | Test-date countdown, readiness score, daily goal, streak, and a generated "today's plan" |
+| **Learn** | Original study guides for all 24 outline items, each with key points, tables, exam traps and links to primary sources |
+| **Practice** | Quiz builder: by domain, outline item, difficulty, unseen, missed, due (spaced repetition) or weak spots. Tutor or test mode. |
+| **Exam** | Full 90-question, 1 h 50 min simulation weighted to the 2026 domain split. Flag/review, resumes after reload, report by domain and item. |
+| **Drugs** | The Top 240 list: flashcards (spaced repetition), multiple-choice quiz, type-the-answer, match game, browse. Adds class, DEA schedule, look-alike pairs and correction notes. |
+| **Math** | 21 generators of unlimited calculation problems (days' supply, IV rates, dosing, dilutions, NDC, DEA checks…) with worked solutions |
+| **Progress** | Per-item heatmap, 30-day activity, exam trend, daily goal, and export/import backups |
 
-<br>
+Several people can share one device. Each gets a profile, and progress stays in that browser's `localStorage`. No accounts and no server.
 
----
+## Content & accuracy
 
-## ✨ What it is
+- All questions and guides are **original**, written for this project and tagged to an outline item. They are **not** copied from real PTCE exams (which are confidential) or from commercial question banks.
+- Each question cites a primary public source: FDA labeling (DailyMed), eCFR Title 21 (DEA), EPA Subpart P, FDA DSCSA and recalls, CDC, USP, ISMP and The Joint Commission.
+- `tools/validate.mjs` lints the bank on every build: schema, 4 unique options, rationale and explanations for every wrong option, outline coverage, domain mix, and a stress test of every calculation generator.
+- Your professor's drug list is kept exactly as given. Added fields (class, schedule, look-alike pairs) and correction notes come from `tools/build_drugs.py`.
 
-PTCB Prep is a lightweight, dependency-free study site that helps pharmacy
-technicians-in-training prep for the PTCB certification exam. No frameworks,
-no build pipeline beyond a single `node build.js` step, no runtime
-dependencies. Open the pages, study, pass.
+*Study aid only. Not affiliated with or endorsed by PTCB.*
 
-The site covers the four areas that show up on the exam:
-
-| Area | Page | What it does |
-|---|---|---|
-| **Drug knowledge** | [`drugs.html`](drugs.html) | Brand ↔ Generic name matching reference |
-| **Math / dosage** | [`calculations.html`](calculations.html) | Unit-conversion and dosage calc practice |
-| **Exam practice** | [`exam.html`](exam.html) | Timed multiple-choice mock exam |
-| **Course reference** | [`textbook.html`](textbook.html) | PHT 060 + PHT 062 textbook with a book-switch dropdown |
-
----
-
-## 🚀 Live site
-
-> **https://marcanicus.github.io/PTCB-Prep/**
-
-Served via **GitHub Pages** from the `gh-pages` branch. Every push to `main`
-triggers `build.js`, which inlines the shared header/footer partials into
-each page and redeploys.
-
----
-
-## 📁 Structure
-
-```
-PTCB-Prep/
-├── index.html            # Home page — hero + quick links
-├── drugs.html            # Brand ↔ Generic reference
-├── calculations.html     # Dosage / unit-conversion practice
-├── exam.html             # Timed mock exam
-├── textbook.html         # PHT 060 + PHT 062 textbook (book-switch dropdown)
-├── build.js              # Inlines partials/ into each page
-├── partials/
-│   ├── header.html       # Shared site header
-│   └── footer.html       # Shared site footer
-└── assets/
-    ├── theme.css         # Shared design tokens
-    └── theme.js          # Shared interactions
-```
-
-Pure **static HTML / CSS / JS**. No server, no database, no runtime
-dependencies. The only Node dependency is `build.js`, which runs locally and
-produces the final page output.
-
----
-
-## 🛠️ Development
+## Develop
 
 ```bash
-# install nothing, clone and build
-git clone https://github.com/Marcanicus/PTCB-Prep.git
-cd PTCB-Prep
-node build.js
+node build.js                 # bundle questions → data/bank.js, validate, bump offline cache
+python3 -m http.server 8080   # open http://localhost:8080
 ```
 
-`build.js` reads each page, replaces the `<!--PTCE_HEADER-->` and
-`<!--PTCE_FOOTER-->` markers with the matching partial, and writes the
-final HTML. Edit a partial, re-run the build, push `main` and the site
-redeploys from `gh-pages`.
+Add questions in `data/questions/*.js` with the `Q(...)` helper documented in `data/questions/_base.js`, then run `node build.js`.
 
-To run locally without pushing:
-
-```bash
-node build.js
-python3 -m http.server 8080
-# open http://localhost:8080
+```
+index.html learn.html practice.html exam.html drugs.html math.html progress.html
+assets/css/theme.css      design system (dark red)
+assets/js/core.js         profiles, storage, spaced repetition, shell, question renderer
+assets/js/*.js            one module per page; mathgen.js = calculation generators
+data/outline.js           official outline (items + weights)
+data/questions/*.js       question bank source → data/bank.js
+data/guides.js            study guides
+data/drugs.js             Top 240 (generated)
+sw.js, manifest.webmanifest   offline PWA
 ```
 
----
+## License
 
-## 📐 Design
-
-The site follows a **dark, clinical palette** with a single accent color, a
-sticky top bar, and a terminal-styled hero on the home page. Design tokens
-live in `assets/theme.css` so pages share one look without duplication.
-
-> *Study aid only — not a substitute for the official PTCB exam or a
-> pharmacy technician's clinical judgment.*
-
----
-
-<div align="center">
-
-## 📄 License
-
-MIT — see [LICENSE](LICENSE)
-
-**© 2026 Marc Anthony Ilagan** · [GitHub](https://github.com/Marcanicus) · [Site](https://marcanicus.github.io/PTCB-Prep/)
-
-</div>
+MIT. See [LICENSE](LICENSE). © 2026 Marc Anthony Ilagan

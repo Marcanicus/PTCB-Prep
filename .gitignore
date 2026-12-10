@@ -11,3 +11,5 @@ merged.pdf
 _extract_62.py
 _extract_tables.py
 _tables_extract.json
+# local test helpers
+_seed.html

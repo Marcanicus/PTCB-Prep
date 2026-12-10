@@ -1,202 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PTCE prep — Marc Anthony Ilagan</title>
-  <meta name="description" content="Portfolio of Marc Anthony Ilagan — pharmacy technician: compounding, pill counting, prescription verification, patient care, and a drug study list." />
-
-  <!-- Tailwind CSS (Play CDN) + shared theme -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="assets/theme.css" />
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <meta name="og:site_name" content="PTCE Prep" />
-  <meta name="og:type" content="website" />
-  <meta name="og:image" content="https://marcanicus.github.io/PTCB-Prep/assets/favicon.svg" />
-  <meta name="twitter:card" content="summary" />
-  <script src="https://unpkg.com/twemoji@latest/dist/twemoji.min.js" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0e0a0b">
+<meta name="description" content="PTCE study app: hundreds of original practice questions aligned to the 2026 PTCB outline, full timed exams, Top 240 drug flashcards and unlimited math drills.">
+<title>PTCB Prep · PTCE study app</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/theme.css">
 </head>
-
-<body data-page="home" class="flex min-h-screen flex-col bg-surface text-slate-200 font-sans antialiased selection:bg-accent/30 selection:text-white">
-  <!-- Animated background: fixed layer behind all content -->
-  <div class="bg-anim" aria-hidden="true"></div>
-
-  <!--PTCE_HEADER-->
-<!-- ===== Top bar ===== -->
-  <header class="sticky top-0 z-50 border-b border-white/5 bg-surface/80 backdrop-blur-md">
-    <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
-      <a href="index.html" class="flex items-center gap-2.5">
-        <span class="grid h-9 w-9 place-items-center rounded-xl bg-accent/15 font-mono text-sm font-bold text-accent ring-1 ring-accent/30">Rx</span>
-        <span class="text-sm font-semibold tracking-wide text-slate-100">
-          PTCE<span class="text-accent"> Prep</span>
-        </span>
-      </a>
-
-      <div class="hidden items-center gap-8 text-sm font-medium text-slate-400 md:flex">
-        <a href="index.html" data-nav="home" class="transition hover:text-accent">Home</a>
-        <a href="drugs.html" data-nav="drugs" class="transition hover:text-accent">Brand / Generic</a>
-        <a href="flashcards.html" data-nav="flashcards" class="transition hover:text-accent">Flashcards</a>
-        <a href="calculations.html" data-nav="calcs" class="transition hover:text-accent">Calculations</a>
-        <a href="exam.html" data-nav="exam" class="transition hover:text-accent">Mock Exam</a>
-        <a href="textbook.html" data-nav="textbook" class="transition hover:text-accent">Textbook</a>
-        <a href="review.html" data-nav="review" class="transition hover:text-accent">Review</a>
-        <a href="progress.html" data-nav="progress" class="transition hover:text-accent">Progress</a>
-      </div>
-
-      <!-- Mobile menu button -->
-      <button id="menuBtn" aria-label="Toggle menu" aria-expanded="false"
-              class="grid h-10 w-10 place-items-center rounded-xl border border-white/10 text-slate-300 transition hover:border-accent/40 hover:text-accent md:hidden">
-        <svg id="iconOpen" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
-        </svg>
-        <svg id="iconClose" class="hidden h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-          <path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
-        </svg>
-      </button>
-    </nav>
-
-    <!-- Mobile menu panel -->
-    <div id="mobileMenu" class="hidden border-t border-white/5 bg-surface/95 px-4 pb-4 pt-2 backdrop-blur-md md:hidden">
-      <a href="index.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Home</a>
-      <a href="drugs.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Brand / Generic</a>
-      <a href="flashcards.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Flashcards</a>
-      <a href="calculations.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Calculations</a>
-      <a href="exam.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Mock Exam</a>
-      <a href="textbook.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Textbook</a>
-      <a href="review.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Review</a>
-      <a href="progress.html" class="block rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 transition hover:bg-white/5 hover:text-accent">Progress</a>
-    </div>
-  </header>
-
-  <main class="relative z-10 flex-1">
-    <!-- ===== Hero ===== -->
-    <section class="relative overflow-hidden">
-      <div aria-hidden="true" class="pointer-events-none absolute inset-0">
-        <div class="absolute -top-32 left-1/2 h-96 w-[48rem] -translate-x-1/2 rounded-full bg-accent/10 blur-3xl"></div>
-      </div>
-
-      <div class="mx-auto flex min-h-[calc(100vh-146px)] max-w-6xl flex-col px-4 sm:px-6">
-        <div class="flex flex-1 flex-col items-center justify-center gap-6 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
-          <div class="w-full animate-fade-up text-center lg:w-auto lg:max-w-xl lg:text-left">
-            <p class="mb-4 inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/10 px-3 py-1 font-mono text-xs font-medium text-accent">
-              <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-accent"></span>
-              Available for shifts · PharmD track
-            </p>
-            <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              Hi, I'm <span class="bg-gradient-to-r from-accent to-red-300 bg-clip-text text-transparent">Marc Anthony Ilagan</span>.
-            </h1>
-            <p class="mt-5 max-w-xl text-base leading-relaxed text-slate-400 sm:text-lg">
-                Future pharmacy technician making a website to help me study and prepare for my PTCE exam. 🤪
-            </p>
-            <div class="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-              <a href="drugs.html"
-                 class="rounded-xl bg-accent px-5 py-3 text-center text-sm font-semibold text-slate-950 shadow-lg shadow-accent/20 transition hover:bg-red-300 sm:text-left">
-                Browse drug study list
-              </a>
-              <a href="review.html"
-                 class="rounded-xl border border-accent/40 bg-accent/10 px-5 py-3 text-center text-sm font-semibold text-accent transition hover:bg-accent/20 sm:text-left">
-                Chapter Review
-              </a>
-            </div>
-
-            <!-- Daily dose: cards due for spaced-repetition review -->
-            <div id="dose-card" class="mt-5 hidden items-center gap-4 rounded-xl border border-accent/20 bg-accent/[0.07] px-4 py-3 text-left" data-dose="due">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-accent/15 font-mono text-lg font-bold text-accent" id="dose-count">0</span>
-              <div class="min-w-0">
-                <p class="text-sm font-semibold text-slate-100" id="dose-label">Cards due now</p>
-                <p class="mt-0.5 text-xs text-slate-400" id="dose-sub">Quick review keeps your interval growing.</p>
-              </div>
-              <a href="flashcards.html" class="shrink-0 rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-red-300">Review now</a>
-            </div>
-            <div id="dose-empty" class="mt-5 hidden items-center gap-4 rounded-xl border border-white/10 bg-surface-card/60 px-4 py-3 text-left" data-dose="empty">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-white/5 font-mono text-lg font-bold text-slate-400">✓</span>
-              <div class="min-w-0">
-                <p class="text-sm font-semibold text-slate-200">Nothing due right now</p>
-                <p class="mt-0.5 text-xs text-slate-500">Pop a few flashcards to build your schedule, or retake a mock exam.</p>
-              </div>
-              <a href="progress.html" class="shrink-0 rounded-lg border border-accent/40 bg-accent/10 px-4 py-2 text-sm font-semibold text-accent transition hover:bg-accent/20">See progress</a>
-            </div>
-          </div>
-
-        <!-- ===== Animated terminal ===== -->
-        <div id="terminal" class="mb-10 w-full animate-fade-up text-center [animation-delay:150ms] lg:w-2/3 lg:max-w-2xl lg:text-left">
-          <div class="terminal-sheen relative overflow-hidden rounded-2xl border border-white/10 bg-[#0A0F1C] shadow-2xl shadow-black/50 ring-1 ring-accent/10">
-            <!-- Title bar -->
-            <div class="flex items-center gap-2 border-b border-white/5 bg-white/[0.03] px-3 py-2">
-              <span class="h-3 w-3 rounded-full bg-[#FF5F57]"></span>
-              <span class="h-3 w-3 rounded-full bg-[#FEBC2E]"></span>
-              <span class="h-3 w-3 rounded-full bg-[#28C840]"></span>
-              <span class="ml-3 min-w-0 truncate font-mono text-xs text-slate-500">marcailagan21@gmail.com: ~ </span>
-            </div>
-            <!-- Body -->
-            <div id="termBody" class="h-[20rem] space-y-1.5 overflow-y-auto overscroll-contain p-4 font-mono text-[13px] leading-relaxed sm:h-[16rem] sm:p-3 sm:text-sm [scrollbar-width:thin] [scrollbar-color:theme(colors.red.500)/40_transparent]">
-              <!-- lines injected by JS -->
-            </div>
-            <div class="flex items-center gap-2 border-t border-white/5 px-3 py-2 font-mono text-[13px] sm:text-sm">
-              <span class="text-accent">➜</span>
-              <span class="text-slate-500">~</span>
-              <span class="caret" aria-hidden="true"></span>
-            </div>
-          </div>
-          <p class="mt-3 text-center font-mono text-xs text-slate-600">cool terminal thing haha.</p>
-        </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <script src="assets/theme.js"></script>
-  <script src="assets/study.js"></script>
-  <script>
-  (function () {
-    // Daily-dose card: show how many flashcards are due for review right now.
-    if (!window.STUDY) return;
-    var due = window.STUDY.dueCount ? window.STUDY.dueCount() : 0;
-    var dueCard = document.getElementById("dose-card");
-    var emptyCard = document.getElementById("dose-empty");
-    if (due > 0) {
-      document.getElementById("dose-count").textContent = due;
-      document.getElementById("dose-label").textContent = due === 1 ? "1 card due now" : due + " cards due now";
-      document.getElementById("dose-sub").textContent = "Quick review keeps your interval growing.";
-      dueCard.classList.remove("hidden");
-      dueCard.classList.add("flex", "animate-fade-up", "[animation-delay:300ms]");
-    } else {
-      emptyCard.classList.remove("hidden");
-      emptyCard.classList.add("flex", "animate-fade-up", "[animation-delay:300ms]");
-    }
-    // Live refresh: re-check the due count while this tab is visible and on
-    // cross-tab study-data changes, so the card updates as the user studies.
-    function refreshDose() {
-      if (document.visibilityState !== "visible") return;
-      var d = window.STUDY.dueCount ? window.STUDY.dueCount() : 0;
-      if (d > 0) {
-        document.getElementById("dose-count").textContent = d;
-        document.getElementById("dose-label").textContent = d === 1 ? "1 card due now" : d + " cards due now";
-        dueCard.classList.remove("hidden");
-        emptyCard.classList.add("hidden");
-      } else {
-        emptyCard.classList.remove("hidden");
-        dueCard.classList.add("hidden");
-      }
-      setTimeout(refreshDose, 5000);
-    }
-    window.addEventListener("storage", function (e) {
-      if (e.key === "ptce_prep_srs_v1") refreshDose();
-    });
-    setTimeout(refreshDose, 5000);
-  })();
-  </script>
-
-<!--PTCE_FOOTER-->
-<!-- ===== Footer ===== -->
-  <footer class="relative z-10 mt-auto border-t border-white/5 bg-surface-card/40">
-    <div class="mx-auto flex max-w-6xl flex-col items-center justify-center gap-3 px-4 py-8 text-center text-sm text-slate-500 sm:px-6">
-      <p>© 2026 Marc Anthony Ilagan</p>
-      <p class="text-xs text-slate-600">Study aid only — not a substitute for the official PTCB exam or a pharmacy technician's clinical judgment.</p>
-    </div>
-  </footer>
+<body>
+<main class="wrap" id="root"></main>
+<script src="data/outline.js"></script>
+<script src="data/bank.js"></script>
+<script src="data/drugs.js"></script>
+<script src="assets/js/core.js"></script>
+<script src="assets/js/home.js"></script>
 </body>
 </html>
