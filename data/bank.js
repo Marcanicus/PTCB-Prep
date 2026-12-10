@@ -565,6 +565,304 @@ Q("f26-104","2.6",3,"application","Which is part of the DSCSA \"product identifi
  ["","Part of the NDC.","Part of the NDC.","Part of the NDC."],"dscsa");
 })();
 
+/* ---- federal-4.js ---- */
+/* Domain 2 · Federal Requirements — application/scenario set (2.1–2.6). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 2.1 Hazardous / non-hazardous waste, handling */
+Q("f21-201","2.1",3,"recall","Under USP <800>, antineoplastic hazardous drugs that need manipulation beyond counting must be stored:",
+ ["Separately, in an externally vented, negative-pressure room","On the regular shelves alphabetically","In the refrigerator with vaccines","In a positive-pressure clean room"],0,
+ "USP <800> requires separate storage in a negative-pressure, externally vented room with at least 12 air changes per hour.",
+ ["","Not separated or contained.","Mixes HDs with other products.","Positive pressure pushes contamination out."],"usp");
+Q("f21-202","2.1",3,"application","Under EPA Subpart P, what happens to a warfarin stock bottle once every tablet has been removed?",
+ ["It's considered \"RCRA empty\" and doesn't need triple-rinsing","It must be triple-rinsed with solvent","It must always be managed as acutely hazardous waste","It must be returned to the manufacturer"],0,
+ "Subpart P eased the rules: dispensing and stock bottles that held P-listed drugs are RCRA empty once fully emptied.",
+ ["","Not required under Subpart P.","Only if residue remains.","Not required."],"epa");
+Q("f21-203","2.1",3,"recall","What did EPA's 2019 Subpart P rule do for FDA-approved OTC nicotine replacement products (gum, patches, lozenges)?",
+ ["Removed them from the P075 acute hazardous waste listing","Made them C-V controlled","Banned their sale","Required them to be flushed"],0,
+ "The P075 listing amendment carved out FDA-approved over-the-counter NRT products.",
+ ["","Not controlled.","Not banned.","Flushing hazardous waste is prohibited."],"epa");
+Q("f21-204","2.1",2,"application","Under Subpart P, an expired hazardous waste pharmaceutical that may still earn manufacturer credit is called:",
+ ["Potentially creditable; it may go to a reverse distributor","Non-creditable; it must go to a hazardous waste facility only","Sewerable","Household waste"],0,
+ "Subpart P splits HW pharmaceuticals into potentially creditable (to a reverse distributor) and non-creditable (managed as HW).",
+ ["","That's the other category.","Sewering is prohibited.","Not household waste."],"epa");
+Q("f21-205","2.1",3,"scenario","A technician breaks a bottle of liquid cyclophosphamide on the floor. What should they do FIRST?",
+ ["Warn others away, then use the HD spill kit wearing the required PPE (including two pairs of chemo gloves and a gown)","Wipe it up quickly with paper towels","Mop it with the regular mop","Leave it for the evening cleaners"],0,
+ "USP <800> requires trained staff, a spill kit and appropriate PPE. Containing and isolating the area protects others.",
+ ["","Without PPE it exposes the technician.","Spreads contamination.","Leaves a hazard for others."],"usp");
+Q("f21-206","2.1",2,"recall","Under USP <800>, what is the correct order for cleaning a surface contaminated with hazardous drugs?",
+ ["Deactivate → decontaminate → clean → disinfect (when sterile)","Disinfect → clean → deactivate","Clean only","Spray with water"],0,
+ "USP <800> lists deactivation, decontamination, cleaning and (for sterile areas) disinfection.",
+ ["","Out of order.","Not enough for HD residue.","Not enough."],"usp");
+Q("f21-207","2.1",2,"application","When unpacking a shipment of antineoplastic drugs, USP <800> requires the receiver to wear:",
+ ["Chemotherapy gloves","No PPE","Only a surgical mask","Sterile gown and full garb"],0,
+ "Outer containers can carry HD residue. Chemo-tested gloves are required for receiving antineoplastic HDs.",
+ ["","Gloves are required.","Not the key requirement.","Full sterile garb isn't required for receiving."],"usp");
+Q("f21-208","2.1",2,"recall","USP <800> requires a closed-system drug-transfer device (CSTD) when:",
+ ["Administering antineoplastic HDs, when the dosage form allows","Counting oral tablets","Reconstituting amoxicillin","Labeling vials"],0,
+ "CSTDs must be used for administering antineoplastic HDs and should be used during compounding.",
+ ["","Not required for counting.","Not an HD.","Not applicable."],"usp");
+Q("f21-209","2.1",2,"application","In many pharmacies, which container color is used for RCRA hazardous waste pharmaceuticals?",
+ ["Black","Red","Yellow","Blue/white"],0,
+ "By common industry convention, black is used for RCRA hazardous pharmaceutical waste. Red is for sharps/biohazard, yellow for trace chemo and blue/white for non-hazardous pharmaceuticals. Always follow the facility's own color policy.",
+ ["","Red is sharps/biohazard.","Yellow is trace chemotherapy.","Non-hazardous pharmaceuticals."],"epa");
+Q("f21-210","2.1",1,"application","A patient asks how to dispose of used home insulin pen needles. What does FDA recommend?",
+ ["An FDA-cleared sharps container, or a heavy-duty plastic household container if one isn't available, then follow local rules","Loose in household trash","Flush them","Recycling bin"],0,
+ "FDA's sharps guidance: use a cleared sharps container or a sturdy, leak-resistant household container with a tight lid.",
+ ["","Risk of needlesticks.","Never flush sharps.","Never recycle sharps."],"FDA — Safely Using Sharps (Needles and Syringes) at Home");
+Q("f21-211","2.1",2,"scenario","A patient with leftover amoxicillin has no take-back site nearby. What does FDA say to do?",
+ ["Mix with something unappealing (coffee grounds or cat litter), seal it in a bag and throw it in household trash","Flush it","Give it to a family member","Pour it down the sink"],0,
+ "Only drugs on FDA's flush list should be flushed. Others go in the trash using these steps.",
+ ["","Amoxicillin is not on the flush list.","Sharing prescriptions is unsafe and illegal.","Not recommended."],"FDA — Disposal of Unused Medicines");
+Q("f21-212","2.1",2,"recall","Which product is on FDA's \"flush list\" when a take-back option isn't readily available?",
+ ["Used fentanyl transdermal patches","Lisinopril tablets","Amoxicillin suspension","Ibuprofen tablets"],0,
+ "FDA lists certain potent opioids (like fentanyl patches) for flushing to prevent accidental exposure.",
+ ["","Not on the list.","Not on the list.","Not on the list."],"FDA — Disposal of Unused Medicines (flush list)");
+
+/* 2.2 Controlled substance prescriptions & schedules */
+Q("f22-201","2.2",3,"calc","Dr. Anna Brown's DEA number begins AB123456. What must the last (check) digit be?",
+ ["3","9","4","6"],0,
+ "(1 + 3 + 5) = 9. (2 + 4 + 6) = 12, × 2 = 24. 9 + 24 = 33. The check digit is the last digit: 3.",
+ ["","That's just the first sum.","Wrong arithmetic.","Wrong arithmetic."],"calc");
+Q("f22-202","2.2",3,"calc","Dr. Paul Jones writes a Rx with DEA number BJ314159_. What check digit makes it valid?",
+ ["4","2","9","0"],0,
+ "Positions 1,3,5: 3 + 4 + 5 = 12. Positions 2,4,6: 1 + 1 + 9 = 11, × 2 = 22. 12 + 22 = 34 → 4.",
+ ["","That's the last digit of 22.","Wrong arithmetic.","Wrong arithmetic."],"calc");
+Q("f22-203","2.2",2,"recall","Federally, testosterone products are Schedule:",
+ ["III","II","IV","V"],0,
+ "Anabolic steroids, including testosterone, are C-III.",
+ ["","Too high.","Too low.","Too low."],"cfr1308");
+Q("f22-204","2.2",2,"recall","Diphenoxylate/atropine (Lomotil) is federally Schedule:",
+ ["V","II","III","Not controlled"],0,
+ "Lomotil is C-V. The atropine is added to discourage abuse.",
+ ["","Too high.","Too high.","It is controlled."],"cfr1308");
+Q("f22-205","2.2",2,"recall","Phenobarbital is federally Schedule:",
+ ["IV","II","III","V"],0,
+ "Phenobarbital is C-IV.",
+ ["","Too high.","Too high.","Too low."],"cfr1308");
+Q("f22-206","2.2",3,"recall","A codeine/guaifenesin cough syrup containing no more than 200 mg codeine per 100 mL is federally Schedule:",
+ ["V","II","III","IV"],0,
+ "Low-concentration codeine preparations are C-V federally. Some states restrict them further.",
+ ["","Codeine alone is C-II.","Tylenol #3 tablets are C-III.","Not IV."],"cfr1308");
+Q("f22-207","2.2",2,"recall","Acetaminophen/codeine 300/30 mg (Tylenol #3) is federally Schedule:",
+ ["III","II","IV","V"],0,
+ "Codeine combination tablets with 90 mg or less per dosage unit are C-III.",
+ ["","Single-entity codeine is C-II.","Not IV.","Cough syrups can be C-V."],"cfr1308");
+Q("f22-208","2.2",2,"recall","Ketamine is federally Schedule:",
+ ["III","I","II","IV"],0,
+ "Ketamine is C-III. Esketamine (Spravato) is also C-III and has a REMS.",
+ ["","It has accepted medical use.","Not II.","Not IV."],"cfr1308");
+Q("f22-209","2.2",3,"application","How much of a C-V codeine cough syrup may one person buy without a prescription (where state law allows) in 48 hours?",
+ ["No more than 120 mL","No more than 240 mL","No more than 480 mL","Any amount with ID"],0,
+ "21 CFR 1306.26: up to 240 mL (48 units) of an opium-containing product, or 120 mL (24 units) of any other C-V, per 48 hours. Codeine is not an opium product for this limit.",
+ ["","That limit is for opium-containing products.","Too much.","There is a limit."],"cfr1306");
+Q("f22-210","2.2",2,"scenario","A C-III Rx written June 1 with 5 refills has had 2 refills used. The patient returns on December 10. What's correct?",
+ ["It can't be filled: C-III–V Rxs expire 6 months after the date written","Fill it; refills remain","Fill it with prescriber's verbal OK only","Fill one final time as a courtesy"],0,
+ "Federally, C-III–V prescriptions expire 6 months from the date written (here, December 1), whatever refills remain. A new Rx is needed.",
+ ["","Refills don't extend the 6-month limit.","A new Rx is needed.","Not allowed."],"cfr1306");
+Q("f22-211","2.2",2,"application","Which item on a paper C-II prescription may a pharmacist NEVER change, even after calling the prescriber?",
+ ["The patient's name","The dosage form","The drug strength","The quantity"],0,
+ "DEA guidance: the patient name, the drug (except generic substitution) and the prescriber's signature can't be changed.",
+ ["","Can be changed after consulting the prescriber.","Can be changed after consulting.","Can be changed after consulting."],"dea");
+Q("f22-212","2.2",2,"application","A paper prescription for oxycodone has a rubber-stamped prescriber signature. Is it valid?",
+ ["No: paper controlled-substance Rxs must be manually signed by the prescriber","Yes, if the stamp is in ink","Yes, if a nurse initials it","Yes, for C-II only"],0,
+ "21 CFR 1306.05: paper CS prescriptions must be signed by the practitioner as they would sign a check.",
+ ["","Stamps aren't valid.","Agents can't sign.","Not valid."],"cfr1306");
+Q("f22-213","2.2",3,"recall","Under federal law, who shares responsibility for making sure a controlled-substance Rx is issued for a legitimate medical purpose?",
+ ["The pharmacist who fills it (\"corresponding responsibility\")","Only the prescriber","Only the patient","The insurer"],0,
+ "21 CFR 1306.04: the prescriber is responsible, but a corresponding responsibility rests with the pharmacist.",
+ ["","The pharmacist shares it.","Not the patient.","Not the insurer."],"cfr1306");
+Q("f22-214","2.2",3,"recall","Since the 2023 MAT Act, what do prescribers need to prescribe buprenorphine for opioid use disorder?",
+ ["A current DEA registration with Schedule III authority; the separate \"X-waiver\" was eliminated","A separate X-waiver number on every Rx","Hospital-only prescribing","No DEA registration"],0,
+ "The Consolidated Appropriations Act of 2023 removed the DATA-waiver (X) requirement.",
+ ["","Eliminated in 2023.","Not hospital-only.","DEA registration is still needed."],"dea");
+
+/* 2.3 Ordering, receiving, storing, loss/theft, destruction */
+Q("f23-201","2.3",2,"application","With the single-sheet DEA Form 222, what does the purchasing pharmacy keep?",
+ ["A copy of the completed form, with quantities and dates received recorded","Nothing; the supplier keeps the only copy","The original only after DEA returns it","A carbon copy (copy 3)"],0,
+ "Since 2019 the 222 is a single sheet. The purchaser makes and keeps a copy and records what was received.",
+ ["","The purchaser must keep a copy.","DEA doesn't return it.","The old triplicate form had a copy 3."],"cfr1305");
+Q("f23-202","2.3",3,"scenario","Oxycodone shipped from the wholesaler never arrives at the pharmacy. Who is responsible for reporting the in-transit loss to DEA?",
+ ["The supplier (shipper)","The pharmacy","The patient","The delivery driver only"],0,
+ "21 CFR 1301.74: the supplier reports in-transit losses. The pharmacy should notify the supplier.",
+ ["","The supplier reports in-transit loss.","Not involved.","The supplier is the registrant."],"cfr1301");
+Q("f23-203","2.3",2,"recall","When a pharmacy takes its biennial inventory, it must note:",
+ ["Whether it was taken at the opening or close of business","The employee's home address","The wholesaler's DEA number","Patient names"],0,
+ "21 CFR 1304.11: the inventory records the date and whether taken at opening or closing.",
+ ["","Not required.","Not required.","Not part of the inventory."],"cfr1304");
+Q("f23-204","2.3",3,"application","A drug becomes newly controlled (e.g., moved into Schedule V). What must a pharmacy do?",
+ ["Inventory it on the date it becomes controlled","Wait until the next biennial inventory","Destroy existing stock","Return all stock"],0,
+ "21 CFR 1304.11(d): newly scheduled substances are inventoried on the effective date.",
+ ["","Must be done on the effective date.","Not required.","Not required."],"cfr1304");
+Q("f23-205","2.3",2,"recall","How does a pharmacy order C-III–V drugs from a wholesaler?",
+ ["Through the normal ordering process; no DEA Form 222 is needed","Only with a DEA Form 222","Only with a DEA Form 41","By sending the patient's Rx"],0,
+ "Form 222 (or CSOS) is for C-I and C-II. C-III–V are ordered normally and documented with invoices.",
+ ["","222 is for C-II.","41 is for destruction.","Not how ordering works."],"cfr1305");
+Q("f23-206","2.3",3,"recall","If a pharmacy destroys controlled substances on-site, DEA requires:",
+ ["A DEA Form 41 and two authorized employees to witness the destruction, rendering it non-retrievable","Only a note in the logbook","Flushing in front of a patient","DEA agent presence every time"],0,
+ "21 CFR 1317: destruction must be non-retrievable, documented on Form 41 and witnessed by two employees.",
+ ["","Not enough documentation.","Not compliant.","Not always required."],"cfr1317");
+Q("f23-207","2.3",2,"application","Federal rules let a pharmacy store C-II drugs in a locked cabinet OR:",
+ ["Dispersed throughout the stock of non-controlled drugs to deter theft","On an open shelf by the register","In an unlocked drawer","In the break room"],0,
+ "21 CFR 1301.75: pharmacies may disperse CS throughout non-controlled stock. Many states require more.",
+ ["","Not secure.","Not secure.","Not secure."],"cfr1301");
+Q("f23-208","2.3",2,"recall","DEA rules say a registrant should NOT employ, in a role with CS access, a person who:",
+ ["Has a felony conviction related to controlled substances","Is under age 25","Has a parking ticket","Is a pharmacy student"],0,
+ "21 CFR 1301.76(a), unless DEA grants a waiver.",
+ ["","Age isn't the rule.","Not relevant.","Not a bar."],"cfr1301");
+Q("f23-209","2.3",3,"scenario","A pharmacy discovers its unused, blank DEA Form 222s were stolen. What should happen?",
+ ["Report the loss or theft of the forms to DEA right away","Nothing; they're blank","Order more and say nothing","Report only to the wholesaler"],0,
+ "Lost or stolen 222s must be reported to DEA so they can't be used fraudulently.",
+ ["","They can be misused.","Must report.","DEA must be notified."],"cfr1305");
+Q("f23-210","2.3",2,"recall","CSOS orders require:",
+ ["A DEA-issued digital certificate for the person signing","A wet signature on paper","A Form 41","A patient Rx"],0,
+ "CSOS replaces the paper 222 with digitally signed electronic orders.",
+ ["","That's paper.","For destruction.","Not related."],"cfr1305");
+Q("f23-211","2.3",2,"application","When C-III–V drugs arrive from the wholesaler, the pharmacy should:",
+ ["Check items against the invoice, record the date received, and keep the invoice at least 2 years","Discard the invoice","Send the invoice to DEA","Record nothing"],0,
+ "Receipt records for C-III–V are invoices with the date received, readily retrievable for 2 years.",
+ ["","Must keep.","Not sent to DEA.","Records are required."],"cfr1304");
+Q("f23-212","2.3",3,"scenario","A pharmacy counts its C-II inventory and finds 30 hydromorphone tablets missing. There's no obvious theft. Which should happen?",
+ ["Notify the pharmacist-in-charge; if it's a significant loss, notify DEA in writing within 1 business day and file Form 106","Adjust the count to match","Ignore it until the next inventory","Report only to the state police"],0,
+ "Significant losses must be reported to DEA (Form 106). Factors include quantity, pattern and the drug's diversion risk.",
+ ["","Falsifying records is illegal.","Delays required reporting.","DEA must be notified."],"cfr1301");
+
+/* 2.4 Restricted drug programs */
+Q("f24-201","2.4",2,"recall","Which information must the CMEA logbook record for each pseudoephedrine sale?",
+ ["Purchaser's name and address, product, quantity, date and time, and signature","Only the product","Only the purchaser's phone number","Only the receipt number"],0,
+ "CMEA requires these entries. The seller also checks government-issued photo ID.",
+ ["","Not enough.","Not enough.","Not enough."],"cfr1314");
+Q("f24-202","2.4",2,"recall","Under CMEA, mail-order purchases of pseudoephedrine are limited to:",
+ ["7.5 g per 30 days","9 g per 30 days","3.6 g per day","15 g per 30 days"],0,
+ "The 30-day limit for mail order is lower than the 9 g retail limit.",
+ ["","Retail limit.","Daily retail limit.","Too high."],"cfr1314");
+Q("f24-203","2.4",2,"calc","Ignoring the salt-to-base conversion, how many 120 mg pseudoephedrine tablets equal the 9 g 30-day retail limit?",
+ ["75","90","30","120"],0,
+ "9 g = 9,000 mg ÷ 120 mg = 75 tablets.",
+ ["","Wrong division.","3.6 g ÷ 120.","Too many: 120 × 120 mg = 14.4 g."],"calc");
+Q("f24-204","2.4",2,"application","Which decongestant is NOT covered by CMEA sales limits?",
+ ["Phenylephrine","Pseudoephedrine","Ephedrine","Phenylpropanolamine"],0,
+ "CMEA covers ephedrine, pseudoephedrine and phenylpropanolamine.",
+ ["","Covered.","Covered.","Covered."],"cfr1314");
+Q("f24-205","2.4",2,"recall","Under CMEA, a regulated seller must:",
+ ["Train employees and self-certify with DEA","Only post a sign","Register customers in a national database personally","Sell only on weekdays"],0,
+ "Retailers self-certify and keep training records.",
+ ["","Not enough.","Not how it works.","Not a rule."],"cfr1314");
+Q("f24-206","2.4",3,"recall","Under iPLEDGE, how much isotretinoin can be dispensed per prescription?",
+ ["Up to a 30-day supply, no refills","90-day supply with refills","60-day supply","Unlimited"],0,
+ "Each fill needs a new authorization in the iPLEDGE system.",
+ ["","Not allowed.","Not allowed.","Not allowed."],"rems");
+Q("f24-207","2.4",3,"recall","The Spravato (esketamine) REMS requires that the drug be:",
+ ["Given in a certified healthcare setting, with patient monitoring for at least 2 hours after each dose","Dispensed to patients to use at home","Given only by IV","Kept in a home safe"],0,
+ "Because of sedation and dissociation, patients use the nasal spray under supervision and can't take it home.",
+ ["","Not dispensed for home use.","It's a nasal spray.","Not dispensed."],"rems");
+Q("f24-208","2.4",3,"recall","The lenalidomide (Revlimid) REMS centers on:",
+ ["Preventing fetal exposure, with certified prescribers and pharmacies","Hearing loss","Hypoglycemia","Opioid overdose"],0,
+ "Lenalidomide, like thalidomide, can cause birth defects. Pregnancy testing and contraception are required.",
+ ["","Not the risk.","Not the risk.","Not the risk."],"rems");
+Q("f24-209","2.4",3,"recall","The mycophenolate REMS warns patients about:",
+ ["Pregnancy loss and birth defects","Tooth discoloration","Liver failure from alcohol","Tendon rupture"],0,
+ "The REMS includes a Medication Guide and education on contraception.",
+ ["","Tetracyclines.","Acetaminophen.","Fluoroquinolones."],"rems");
+Q("f24-210","2.4",2,"scenario","A customer bought 3.6 g of pseudoephedrine yesterday and wants 2.4 g more today. Under CMEA, what's correct?",
+ ["The sale is allowed if the 30-day total stays at or under 9 g; the daily limit resets each day","Decline: only one purchase per week","Allow any amount","Decline: 3.6 g is a monthly limit"],0,
+ "The daily limit is 3.6 g per day. 3.6 + 2.4 = 6.0 g, under the 9 g 30-day limit, so it's allowed (if state law permits).",
+ ["","No weekly rule federally.","Limits apply.","3.6 g is the daily limit."],"cfr1314");
+Q("f24-211","2.4",2,"application","A pharmacy dispenses a drug whose REMS includes a Medication Guide. What must the technician make sure of?",
+ ["The Medication Guide goes out with each dispense, as the REMS and FDA rules require","It's given only on the first fill","It's emailed to the prescriber","It's optional"],0,
+ "Medication Guides are given when the drug is dispensed, including refills when required.",
+ ["","Required more often.","Given to the patient.","Required."],"medguide");
+Q("f24-212","2.4",2,"recall","Which are the three listed chemicals regulated for retail sale under CMEA?",
+ ["Ephedrine, pseudoephedrine and phenylpropanolamine","Codeine, morphine and oxycodone","Dextromethorphan, guaifenesin and phenylephrine","Acetaminophen, ibuprofen and naproxen"],0,
+ "These are methamphetamine precursors.",
+ ["","Those are controlled opioids.","Not CMEA.","Not CMEA."],"cfr1314");
+
+/* 2.5 FDA recalls */
+Q("f25-201","2.5",2,"application","A recall notice says it extends \"to the consumer level.\" What does that mean for a pharmacy?",
+ ["Patients who received the affected lot must be identified and contacted","Only the wholesaler is involved","Pull shelf stock only","Nothing for pharmacies"],0,
+ "Recall depth can be wholesale, retail or consumer (patient). Consumer level is the deepest.",
+ ["","Too shallow.","Patients must be contacted too.","Pharmacies must act."],"recalls");
+Q("f25-202","2.5",1,"recall","Where does FDA publish recall information weekly?",
+ ["The FDA Enforcement Report","The Orange Book","The Federal Register only","DailyMed"],0,
+ "The Enforcement Report lists recalls by classification.",
+ ["","For equivalence ratings.","Not the main source.","For labeling."],"recalls");
+Q("f25-203","2.5",3,"scenario","Several lots of valsartan were recalled because of a nitrosamine impurity (NDMA) linked to long-term cancer risk. How would such a recall typically be classified?",
+ ["Class II","Class I","Class III","Market withdrawal"],0,
+ "A remote probability of serious harm, or a temporary or reversible effect, fits Class II.",
+ ["","For a reasonable chance of serious harm or death.","For unlikely harm.","For minor issues."],"recalls");
+Q("f25-204","2.5",3,"scenario","Insulin pens labeled 100 units/mL actually contain 200 units/mL. How would this recall most likely be classified?",
+ ["Class I","Class II","Class III","Market withdrawal"],0,
+ "Double the insulin concentration could cause severe hypoglycemia or death: a reasonable probability of serious harm.",
+ ["","Understates the risk.","Understates the risk.","Not minor."],"recalls");
+Q("f25-205","2.5",2,"application","A pharmacy receives a recall notice for a lot it never stocked. What should be done?",
+ ["Document that no affected stock was found and file the notice per policy","Throw the notice away","Call DEA","Pull all strengths of the drug"],0,
+ "Documentation shows the recall was checked and handled.",
+ ["","Should be documented.","Not a DEA matter.","Too broad."],"recalls");
+Q("f25-206","2.5",2,"application","How can a pharmacy identify which patients received a recalled lot?",
+ ["Use dispensing records (and lot tracking if available) to find patients who got that product","Ask every customer","Check the Orange Book","Wait for patients to call"],0,
+ "Records showing NDC (and lot, when captured) allow targeted outreach.",
+ ["","Inefficient.","Not related.","Too passive."],"recalls");
+Q("f25-207","2.5",1,"application","What should happen to recalled product pulled from the shelf?",
+ ["Quarantine it, label it, and return it per the recall instructions","Put it back after a week","Dispense it first","Throw it in regular trash"],0,
+ "Recalled stock is segregated and returned as directed for credit or destruction.",
+ ["","Never return it to stock.","Never dispense it.","Follow recall instructions."],"recalls");
+Q("f25-208","2.5",3,"recall","Under FDA regulations, \"stock recovery\" means:",
+ ["Correcting or removing a product that hasn't left the firm's direct control","A Class I recall","A market withdrawal","A DEA seizure"],0,
+ "21 CFR 7.3: stock recovery covers product still under the manufacturer's control.",
+ ["","Different concept.","Different concept.","Not related."],"recalls");
+Q("f25-209","2.5",2,"scenario","A Class III recall is issued for a lot of tablets because the bottle label has a minor typo in the manufacturer's address. Which is likely?",
+ ["Pull the lot as instructed; harm is unlikely and patients probably won't need to be contacted","Contact every patient immediately","No action","Report to DEA"],0,
+ "Class III means harm is unlikely. Depth is usually retail or wholesale.",
+ ["","Probably not needed.","Some action is needed.","Not a DEA matter."],"recalls");
+Q("f25-210","2.5",2,"recall","Which is TRUE about who usually starts a drug recall?",
+ ["The manufacturer usually recalls voluntarily, sometimes at FDA's request","Only the pharmacy","Only the patient","Only DEA"],0,
+ "Most recalls are voluntary actions by the firm.",
+ ["","Not the pharmacy.","Not the patient.","Not DEA."],"recalls");
+
+/* 2.6 DSCSA */
+Q("f26-201","2.6",2,"recall","The DSCSA \"standardized numerical identifier\" (SNI) is made of:",
+ ["The NDC plus a unique serial number","The lot number plus expiration date","The pharmacy's NPI","The patient's Rx number"],0,
+ "SNI = NDC + serial number. With lot and expiration, it forms the product identifier.",
+ ["","Parts of the product identifier but not the SNI.","Not related.","Not related."],"dscsa");
+Q("f26-202","2.6",3,"application","Does dispensing a prescription to a patient count as a DSCSA \"transaction\"?",
+ ["No: dispensing to a patient is excluded","Yes: TI must be given to the patient","Only for C-II drugs","Only for refrigerated drugs"],0,
+ "DSCSA traces products between trading partners. Patient dispensing is excluded.",
+ ["","Patients don't receive TI.","Not related.","Not related."],"dscsa");
+Q("f26-203","2.6",3,"application","Under DSCSA, a pharmacy transfers a few tablets to another pharmacy to fill a specific patient's Rx. How is this treated?",
+ ["Excluded from the \"transaction\" definition as a dispenser-to-dispenser transfer for a specific patient need","Requires a full T3 like a wholesaler sale","Not allowed under DSCSA","Requires FDA approval"],0,
+ "Specific patient need transfers are an exception.",
+ ["","Exempt.","Allowed.","No FDA approval needed."],"dscsa");
+Q("f26-204","2.6",2,"application","How can a pharmacy confirm that a new wholesaler is an authorized trading partner?",
+ ["Check that it holds a valid state or federal wholesale distributor license","Ask for a business card","Check its website","Check its prices"],0,
+ "Authorized trading partners must be licensed (wholesalers) or registered (manufacturers).",
+ ["","Not verification.","Not verification.","Prices don't prove authorization."],"dscsa");
+Q("f26-205","2.6",2,"scenario","A tote arrives with a bottle whose tamper seal is broken and whose label looks reprinted. What should happen?",
+ ["Quarantine it as suspect product and start an investigation; don't dispense it","Dispense it if the tablets look right","Return it to the shelf","Throw it away"],0,
+ "Suspect product must be quarantined and investigated, including verifying the product identifier with the manufacturer.",
+ ["","Never dispense suspect product.","Must be segregated.","Evidence is needed."],"dscsa");
+Q("f26-206","2.6",3,"recall","Under the enhanced DSCSA requirements, how is transaction information exchanged?",
+ ["Electronically, in a secure, interoperable way, at the package level","On paper invoices only","By phone","Only on request"],0,
+ "Enhanced drug distribution security (from Nov 2023, with phased exemptions) needs package-level electronic tracing.",
+ ["","Paper is replaced.","Not accepted.","Must accompany each transaction."],"dscsa");
+Q("f26-207","2.6",3,"application","After a pharmacy reports illegitimate product to FDA and trading partners, the issue is resolved. What happens next?",
+ ["The notification is terminated in consultation with FDA","Nothing; reports stay open forever","Product is returned to stock automatically","The pharmacy pays a fine"],0,
+ "DSCSA lets the notification be terminated in consultation with FDA after the issue is resolved.",
+ ["","Notifications can be terminated.","Illegitimate product isn't restocked.","Not automatic."],"dscsa");
+Q("f26-208","2.6",2,"application","A pharmacy buyer notices a lot of inhalers being sold through a website, far below normal cost, from a seller with no license. What's the DSCSA issue?",
+ ["Only buy from authorized trading partners; this may be diverted or counterfeit","None if the price is good","DSCSA covers only controlled drugs","DSCSA covers only vaccines"],0,
+ "Unusually low prices from unlicensed sellers are a classic suspect-product red flag.",
+ ["","Price isn't the test.","Covers most Rx drugs.","Covers most Rx drugs."],"dscsa");
+Q("f26-209","2.6",2,"recall","Which law created the DSCSA tracing system?",
+ ["The Drug Quality and Security Act of 2013 (Title II)","The Controlled Substances Act of 1970","HIPAA (1996)","The Poison Prevention Packaging Act"],0,
+ "DSCSA is Title II of the DQSA, signed in 2013.",
+ ["","Created DEA schedules.","Privacy.","Child-resistant packaging."],"dscsa");
+Q("f26-210","2.6",2,"scenario","A manufacturer says a serial number scanned on a bottle doesn't exist in its system. What does this suggest?",
+ ["Possible counterfeit (illegitimate) product: quarantine and notify per DSCSA","A printer error to ignore","The product is fine","A DEA issue only"],0,
+ "A serial number the manufacturer never assigned is strong evidence of illegitimate product.",
+ ["","Must be investigated.","Can't be assumed.","FDA, not DEA, handles DSCSA."],"dscsa");
+})();
+
 /* ---- meds-1.js ---- */
 /* Domain 1 · Medications — 1.1 names & classes, 1.2 therapeutic duplications. Original items. */
 (function () {
@@ -1427,6 +1725,682 @@ Q("m18-014","1.8",3,"recall","Restricted-access storage in a pharmacy is require
  ["","Not restricted.","Not restricted.","Not restricted."],"cfr1301");
 })();
 
+/* ---- meds-4.js ---- */
+/* Domain 1 · Medications — application/scenario set A (1.1–1.4). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 1.1 Generic & brand names, classifications */
+Q("m11-201","1.1",2,"application","A patient's medication list shows Cozaar, Diovan and Benicar from three different prescribers. What do these three drugs have in common?",
+ ["All three are angiotensin II receptor blockers (ARBs)","All three are ACE inhibitors","All three are calcium channel blockers","All three are thiazide diuretics"],0,
+ "Cozaar is losartan, Diovan is valsartan and Benicar is olmesartan. The \"-sartan\" suffix marks an ARB, so this list is also a serious duplication for the pharmacist to review.",
+ ["","ACE inhibitors end in \"-pril\" (lisinopril, enalapril).","CCBs include amlodipine and diltiazem.","Thiazides include hydrochlorothiazide and chlorthalidone."],"dailymed");
+Q("m11-202","1.1",1,"application","A new prescription reads \"Zoloft 50 mg, 1 tab PO daily.\" Which generic and class should be entered?",
+ ["Sertraline, an SSRI","Fluoxetine, an SSRI","Escitalopram, an SNRI","Bupropion, an NDRI"],0,
+ "Zoloft is sertraline, a selective serotonin reuptake inhibitor.",
+ ["","Fluoxetine is Prozac.","Escitalopram is Lexapro, and it is an SSRI, not an SNRI.","Bupropion is Wellbutrin."],"dailymed");
+Q("m11-203","1.1",2,"recall","Which brand–generic pair is correct?",
+ ["Protonix — pantoprazole","Prilosec — esomeprazole","Nexium — omeprazole","Aciphex — lansoprazole"],0,
+ "Protonix is pantoprazole. Prilosec is omeprazole, Nexium is esomeprazole, Aciphex is rabeprazole and Prevacid is lansoprazole.",
+ ["","Prilosec is omeprazole.","Nexium is esomeprazole.","Aciphex is rabeprazole."],"dailymed");
+Q("m11-204","1.1",2,"application","A patient is switched from Lipitor to Crestor. What change was made?",
+ ["Atorvastatin to rosuvastatin: one statin to another","Simvastatin to pravastatin: one statin to another","Atorvastatin to ezetimibe: a statin to a non-statin","Rosuvastatin to atorvastatin: one statin to another"],0,
+ "Lipitor is atorvastatin and Crestor is rosuvastatin. Both are HMG-CoA reductase inhibitors. The old Rx should be inactivated so the two aren't filled together.",
+ ["","Simvastatin is Zocor and pravastatin is Pravachol.","Ezetimibe is Zetia, not Crestor.","That's the reverse direction."],"dailymed");
+Q("m11-205","1.1",1,"recall","Famotidine and cimetidine share the suffix \"-tidine.\" What class does it identify?",
+ ["H2 receptor antagonists","Proton pump inhibitors","Antacids","H1 antihistamines"],0,
+ "\"-tidine\" drugs block histamine-2 receptors in the stomach and reduce acid.",
+ ["","PPIs end in \"-prazole.\"","Antacids neutralize acid (calcium carbonate, aluminum/magnesium hydroxide).","H1 blockers treat allergies (loratadine, cetirizine)."],"dailymed");
+Q("m11-206","1.1",2,"application","A technician sees \"fluconazole\" and assumes it is an acid reducer because it ends in \"-azole.\" What is fluconazole actually?",
+ ["An azole antifungal","A proton pump inhibitor","A fluoroquinolone antibiotic","An antiviral"],0,
+ "Fluconazole (Diflucan) is an azole antifungal. PPIs end specifically in \"-prazole.\" Reading the whole stem matters.",
+ ["","PPIs end in \"-prazole,\" not just \"-azole.\"","Fluoroquinolones end in \"-floxacin.\"","Antivirals often end in \"-vir.\""],"dailymed");
+Q("m11-207","1.1",2,"recall","Adalimumab, denosumab and dupilumab all end in \"-mab.\" What does that suffix mean?",
+ ["Monoclonal antibody","Kinase inhibitor","Low-molecular-weight heparin","Beta-agonist"],0,
+ "\"-mab\" = monoclonal antibody. These are injected biologics, usually refrigerated.",
+ ["","Kinase inhibitors end in \"-tinib.\"","LMWHs end in \"-parin\" (enoxaparin).","Beta-agonists end in \"-terol\" (albuterol, salmeterol)."],"dailymed");
+Q("m11-208","1.1",2,"recall","Lyrica is the brand name of which drug, and what is its federal schedule?",
+ ["Pregabalin — C-V","Gabapentin — C-V","Pregabalin — C-II","Duloxetine — not controlled"],0,
+ "Lyrica is pregabalin, federally Schedule V. Gabapentin is not federally scheduled, though some states control it.",
+ ["","Gabapentin is Neurontin and isn't federally scheduled.","Pregabalin is C-V, not C-II.","Duloxetine is Cymbalta."],"cfr1308");
+Q("m11-209","1.1",1,"application","A prescription for \"Ambien 10 mg hs\" is presented. Which generic is it, and how is it scheduled?",
+ ["Zolpidem — C-IV","Eszopiclone — C-IV","Zolpidem — C-II","Trazodone — not controlled"],0,
+ "Ambien is zolpidem, a Schedule IV sedative-hypnotic.",
+ ["","Eszopiclone is Lunesta.","Zolpidem is C-IV.","Trazodone isn't Ambien."],"cfr1308");
+Q("m11-210","1.1",1,"recall","Xanax is the brand name for:",
+ ["Alprazolam, a benzodiazepine (C-IV)","Lorazepam, a benzodiazepine (C-IV)","Buspirone, an anxiolytic (not controlled)","Clonazepam, a benzodiazepine (C-IV)"],0,
+ "Xanax = alprazolam. Ativan = lorazepam. Klonopin = clonazepam. BuSpar = buspirone.",
+ ["","Lorazepam is Ativan.","Buspirone was BuSpar.","Clonazepam is Klonopin."],"dailymed");
+Q("m11-211","1.1",2,"application","A man fills Flomax 0.4 mg. Which describes the drug?",
+ ["Tamsulosin, an alpha-1 blocker for BPH","Finasteride, a 5-alpha reductase inhibitor for BPH","Oxybutynin, an antimuscarinic for overactive bladder","Tadalafil, a PDE-5 inhibitor"],0,
+ "Flomax is tamsulosin. It relaxes prostate smooth muscle to relieve urinary symptoms of BPH.",
+ ["","Finasteride is Proscar.","Oxybutynin is Ditropan.","Tadalafil is Cialis."],"dailymed");
+Q("m11-212","1.1",3,"application","Ozempic and Rybelsus both contain semaglutide. What is the key difference?",
+ ["Ozempic is a once-weekly subcutaneous injection; Rybelsus is a once-daily oral tablet","Ozempic is insulin; Rybelsus is not","Rybelsus is for weight loss only","They are different drugs with similar names"],0,
+ "Same GLP-1 receptor agonist, two dosage forms. Rybelsus must be taken with no more than 4 oz of plain water, 30 minutes before food or other meds.",
+ ["","Neither is insulin.","Rybelsus is indicated for type 2 diabetes.","Both are semaglutide."],"dailymed");
+Q("m11-213","1.1",1,"recall","Seroquel (quetiapine) belongs to which class?",
+ ["Atypical (second-generation) antipsychotic","Benzodiazepine","Tricyclic antidepressant","Typical (first-generation) antipsychotic"],0,
+ "Quetiapine is an atypical antipsychotic used for schizophrenia and bipolar disorder (and adjunct for depression, XR).",
+ ["","Not a benzodiazepine.","TCAs include amitriptyline.","Typical agents include haloperidol."],"dailymed");
+Q("m11-214","1.1",2,"recall","Warfarin (Jantoven) works as a(n):",
+ ["Vitamin K antagonist anticoagulant","Direct factor Xa inhibitor","Direct thrombin inhibitor","P2Y12 antiplatelet"],0,
+ "Warfarin blocks vitamin K–dependent clotting factors and is monitored with the INR.",
+ ["","Factor Xa inhibitors: apixaban, rivaroxaban.","Dabigatran is a direct thrombin inhibitor.","Clopidogrel is a P2Y12 inhibitor."],"dailymed");
+Q("m11-215","1.1",1,"recall","Glucophage is metformin. What class is it?",
+ ["Biguanide","Sulfonylurea","Thiazolidinedione","DPP-4 inhibitor"],0,
+ "Metformin is the only biguanide on the market.",
+ ["","Sulfonylureas: glipizide, glimepiride.","TZDs: pioglitazone.","DPP-4: sitagliptin."],"dailymed");
+Q("m11-216","1.1",2,"application","A patient asks for \"Flonase.\" Which product and class is that?",
+ ["Fluticasone propionate nasal spray, an intranasal corticosteroid","Fluticasone/salmeterol inhaler, an ICS/LABA","Azelastine nasal spray, an antihistamine","Oxymetazoline nasal spray, a decongestant"],0,
+ "Flonase is fluticasone propionate 50 mcg per spray, a nasal steroid sold OTC.",
+ ["","That's Advair.","Azelastine is Astelin/Astepro.","Oxymetazoline is Afrin."],"dailymed");
+Q("m11-217","1.1",2,"recall","\"Bactrim DS\" contains:",
+ ["Sulfamethoxazole 800 mg + trimethoprim 160 mg","Sulfamethoxazole 400 mg + trimethoprim 80 mg","Amoxicillin 875 mg + clavulanate 125 mg","Sulfasalazine 500 mg"],0,
+ "DS = double strength: 800/160. The regular-strength tablet is 400/80.",
+ ["","That's single strength.","That's Augmentin 875.","Sulfasalazine is a different drug (Azulfidine)."],"dailymed");
+Q("m11-218","1.1",2,"recall","Atenolol (Tenormin) is best described as:",
+ ["A cardioselective (beta-1) blocker","A non-selective beta blocker","An alpha/beta blocker","A calcium channel blocker"],0,
+ "Atenolol and metoprolol are beta-1 selective at usual doses. Propranolol is non-selective; carvedilol and labetalol block alpha and beta.",
+ ["","Propranolol and nadolol are non-selective.","Carvedilol and labetalol are alpha/beta blockers.","Not a CCB."],"dailymed");
+Q("m11-219","1.1",2,"recall","Depakote is divalproex sodium. It is used as:",
+ ["An anticonvulsant and mood stabilizer","An antidepressant","A benzodiazepine","An antipsychotic"],0,
+ "Divalproex treats seizures, bipolar mania and migraine prevention.",
+ ["","Not an antidepressant.","Not a benzodiazepine.","Not an antipsychotic."],"dailymed");
+Q("m11-220","1.1",3,"scenario","A caller requests a refill of \"Klonopin.\" Which product belongs in the vial?",
+ ["Clonazepam","Clonidine","Clozapine","Lorazepam"],0,
+ "Klonopin is clonazepam (C-IV). Clonidine and clozapine are classic look-alike/sound-alike traps.",
+ ["","Clonidine is Catapres, a blood-pressure drug.","Clozapine is Clozaril, an antipsychotic.","Lorazepam is Ativan."],"ismpLasa");
+Q("m11-221","1.1",2,"recall","Ultram (tramadol) is classified as:",
+ ["An opioid agonist analgesic, Schedule IV","A non-controlled NSAID","An opioid agonist analgesic, Schedule II","A muscle relaxant, Schedule V"],0,
+ "Tramadol has been federally Schedule IV since 2014.",
+ ["","Tramadol is not an NSAID.","Tramadol is C-IV, not C-II.","Not a muscle relaxant."],"cfr1308");
+Q("m11-222","1.1",2,"recall","Adderall contains:",
+ ["Mixed amphetamine salts, Schedule II","Methylphenidate, Schedule II","Lisdexamfetamine, Schedule II","Atomoxetine, not controlled"],0,
+ "Adderall is dextroamphetamine + amphetamine salts, a C-II stimulant.",
+ ["","Methylphenidate is Ritalin/Concerta.","Lisdexamfetamine is Vyvanse.","Atomoxetine is Strattera."],"cfr1308");
+Q("m11-223","1.1",1,"recall","Mobic (meloxicam) belongs to which class?",
+ ["NSAID","Opioid","Muscle relaxant","Corticosteroid"],0,
+ "Meloxicam is a once-daily NSAID with the class boxed warnings for cardiovascular and GI risk.",
+ ["","Not an opioid.","Not a muscle relaxant.","Not a steroid."],"dailymed");
+Q("m11-224","1.1",2,"recall","Zetia (ezetimibe) lowers LDL cholesterol by:",
+ ["Blocking cholesterol absorption in the intestine","Inhibiting HMG-CoA reductase","Binding bile acids in the gut","Raising HDL through niacin receptors"],0,
+ "Ezetimibe is a cholesterol absorption inhibitor, often added to a statin (Vytorin = ezetimibe + simvastatin).",
+ ["","That's how statins work.","Bile acid sequestrants: colesevelam, cholestyramine.","That's niacin."],"dailymed");
+
+/* 1.2 Therapeutic duplications */
+Q("m12-201","1.2",2,"scenario","A patient on losartan 50 mg daily brings in a new Rx for Benicar 20 mg from an urgent-care doctor. What's the issue?",
+ ["Two ARBs at once: refer to the pharmacist before filling","No issue: they treat different conditions","Benicar is an ACE inhibitor, so the combination is preferred","Fill it and remove losartan from the profile yourself"],0,
+ "Benicar is olmesartan. Two ARBs together add risk without benefit. The pharmacist decides whether to contact the prescriber.",
+ ["","Both treat blood pressure.","Benicar is an ARB.","Technicians can't discontinue therapy."],"dailymed");
+Q("m12-202","1.2",2,"scenario","A profile shows atorvastatin 40 mg. A new Rx for Zocor 20 mg arrives from a different prescriber. The DUR screen flags it. What should the technician do?",
+ ["Route the alert to the pharmacist; don't override it","Override the alert since the doses are different","Fill both; statins are often combined","Call the patient and tell them to stop atorvastatin"],0,
+ "Zocor is simvastatin, so this is two statins. Technicians pass DUR alerts to the pharmacist and never override them.",
+ ["","Dose doesn't matter; it's still a duplication.","Statins aren't combined.","Only the pharmacist or prescriber changes therapy."],"dailymed");
+Q("m12-203","1.2",2,"scenario","A patient picking up omeprazole 20 mg asks where the Nexium 24HR is, \"for extra protection.\" What's the best response?",
+ ["Refer the patient to the pharmacist: both are PPIs","Show them the aisle","Tell them Nexium is an antacid, so it's fine","Suggest buying Prevacid 24HR instead"],0,
+ "Nexium (esomeprazole) and omeprazole are both PPIs. Recommending OTC therapy is the pharmacist's role.",
+ ["","Enables a duplication.","Nexium is a PPI, not an antacid.","Prevacid (lansoprazole) is also a PPI."],"dailymed");
+Q("m12-204","1.2",3,"application","Why is Lexapro + Celexa flagged as a therapeutic duplication?",
+ ["Escitalopram is the active S-enantiomer of citalopram, so both are essentially the same SSRI","They interact only through grapefruit","Celexa is an SNRI and Lexapro is an SSRI","They aren't a duplication"],0,
+ "Escitalopram (Lexapro) is derived from citalopram (Celexa). Taking both doubles the serotonergic effect and QT risk.",
+ ["","Not a grapefruit interaction.","Both are SSRIs.","They are a duplication."],"dailymed");
+Q("m12-205","1.2",3,"scenario","A COPD patient fills Advair Diskus monthly. A pulmonologist now prescribes Breo Ellipta. What should the pharmacist see?",
+ ["Two ICS/LABA inhalers: a duplication to clarify, since Breo likely replaces Advair","Two rescue inhalers, which is acceptable","No duplication: one is a Diskus and one is an Ellipta","A LAMA added to an ICS, which is intended"],0,
+ "Advair = fluticasone propionate/salmeterol. Breo = fluticasone furoate/vilanterol. Both are inhaled steroid + long-acting beta-agonist.",
+ ["","Neither is a rescue inhaler.","The device doesn't change the drug classes.","Breo has no LAMA."],"dailymed");
+Q("m12-206","1.2",3,"scenario","A patient uses Spiriva daily. A new Rx for Anoro Ellipta (umeclidinium/vilanterol) arrives. What duplication is present?",
+ ["Two long-acting muscarinic antagonists (tiotropium + umeclidinium)","Two inhaled corticosteroids","Two short-acting beta-agonists","None"],0,
+ "Tiotropium and umeclidinium are both LAMAs. The prescriber probably meant Anoro to replace Spiriva.",
+ ["","Neither product contains a steroid.","Vilanterol is long-acting.","There is a LAMA duplication."],"dailymed");
+Q("m12-207","1.2",2,"application","Which combination on a profile is an INTENDED regimen, not a therapeutic duplication?",
+ ["Insulin glargine (Lantus) + insulin lispro (Humalog)","Insulin glargine (Lantus) + insulin detemir (Levemir)","Insulin lispro (Humalog) + insulin aspart (NovoLog)","Glipizide + glyburide"],0,
+ "Basal-bolus therapy pairs a long-acting basal insulin with a rapid-acting mealtime insulin on purpose.",
+ ["","Two basal insulins.","Two rapid-acting insulins.","Two sulfonylureas."],"dailymed");
+Q("m12-208","1.2",3,"scenario","A patient takes Janumet 50/1000 BID. A new Rx for Januvia 100 mg daily arrives. What should happen?",
+ ["Flag it: Janumet already contains sitagliptin, so this doubles the DPP-4 inhibitor","Fill it: Januvia is a different class","Fill it: Janumet has only metformin","Call the patient to split the Janumet"],0,
+ "Janumet = sitagliptin + metformin. Combination products hide duplications, so check every ingredient.",
+ ["","Same drug, sitagliptin.","Janumet includes sitagliptin.","Not the technician's decision."],"dailymed");
+Q("m12-209","1.2",2,"scenario","A profile lists Hyzaar 100/25 daily. A new Rx arrives for losartan 50 mg daily. What's wrong?",
+ ["Losartan is already in Hyzaar: a duplication","Nothing; losartan treats a different condition","Hyzaar contains lisinopril, so this is an ACE + ARB combo","Hyzaar contains valsartan"],0,
+ "Hyzaar = losartan + hydrochlorothiazide.",
+ ["","Same indication and drug.","Hyzaar has no ACE inhibitor.","Valsartan/HCTZ is Diovan HCT."],"dailymed");
+Q("m12-210","1.2",2,"scenario","A customer is buying both Zyrtec and Claritin to \"double up\" for allergies. What should the technician do?",
+ ["Refer the customer to the pharmacist: both are second-generation oral antihistamines","Ring them up; OTC products are always safe together","Tell them to buy Benadryl too","Advise them to take both at bedtime"],0,
+ "Cetirizine and loratadine are the same class. Taking both adds side effects without clear benefit. OTC counseling belongs to the pharmacist.",
+ ["","OTC products can still duplicate.","Adds a third antihistamine.","Technicians don't give clinical advice."],"dailymed");
+Q("m12-211","1.2",2,"application","Which OTC product would DUPLICATE acetaminophen for a patient already taking Tylenol Extra Strength around the clock?",
+ ["Excedrin Migraine","Advil","Aleve","Bayer aspirin 325 mg"],0,
+ "Excedrin Migraine contains acetaminophen, aspirin and caffeine. The FDA label caps acetaminophen intake to protect the liver.",
+ ["","Ibuprofen only.","Naproxen only.","Aspirin only."],"dailymed");
+Q("m12-212","1.2",2,"scenario","A patient has active Rxs for Ambien 10 mg and Lunesta 3 mg from two prescribers. Why does this need pharmacist review?",
+ ["Both are Z-drug sedative-hypnotics; combining them raises the risk of sedation and complex sleep behaviors","They are the same drug","One is a stimulant","Only because they're controlled"],0,
+ "Zolpidem and eszopiclone are both C-IV hypnotics with the same boxed warning.",
+ ["","Different drugs, same class.","Neither is a stimulant.","The duplication is the clinical issue."],"dailymed");
+Q("m12-213","1.2",3,"scenario","A profile shows amlodipine 10 mg. A new Rx for nifedipine ER 30 mg arrives. What's the concern?",
+ ["Two dihydropyridine calcium channel blockers: risk of low blood pressure and edema","Two ACE inhibitors","No concern: nifedipine is a diuretic","Nifedipine and amlodipine are the same drug"],0,
+ "Both are dihydropyridine CCBs.",
+ ["","Neither is an ACE inhibitor.","Nifedipine is a CCB.","Different drugs, same class."],"dailymed");
+Q("m12-214","1.2",3,"application","After a coronary stent, a patient fills aspirin 81 mg and clopidogrel 75 mg. How should this be viewed?",
+ ["Usually intended: dual antiplatelet therapy (DAPT), not an error","A duplication: both are P2Y12 inhibitors","A duplication: both are anticoagulants","A contraindicated combination"],0,
+ "Aspirin and clopidogrel work by different antiplatelet mechanisms and are commonly prescribed together for a set time after a stent.",
+ ["","Only clopidogrel is a P2Y12 inhibitor.","Both are antiplatelets, not anticoagulants.","Not contraindicated; it's standard therapy."],"dailymed");
+Q("m12-215","1.2",2,"scenario","A profile shows Zestoretic 20/25. A new Rx for hydrochlorothiazide 25 mg daily arrives. What should the technician recognize?",
+ ["Zestoretic already contains HCTZ 25 mg, so the dose would double","Zestoretic contains furosemide","No overlap","Zestoretic contains losartan"],0,
+ "Zestoretic (and Prinzide) = lisinopril + hydrochlorothiazide.",
+ ["","It's HCTZ, not furosemide.","There's overlap.","Losartan/HCTZ is Hyzaar."],"dailymed");
+Q("m12-216","1.2",3,"scenario","A patient presents Adderall XR from one prescriber and Vyvanse from another within the same week. What should happen?",
+ ["Pharmacist review: two C-II stimulants, plus a check of the state PDMP","Fill both: different brands are allowed","Fill the cheaper one only","Fill both but give partial quantities"],0,
+ "Two amphetamine stimulants is a duplication, and multiple prescribers raise a diversion red flag. Pharmacists commonly check the PDMP.",
+ ["","Same drug type.","Not the technician's decision.","Doesn't address the problem."],"dea");
+Q("m12-217","1.2",1,"scenario","A patient has an active Synthroid 100 mcg Rx and a new levothyroxine 100 mcg Rx from the same doctor. What is this?",
+ ["The same drug: clarify which Rx to keep before filling","Two different thyroid drugs","An intended loading dose","A DEA issue"],0,
+ "Synthroid is levothyroxine. Inactivating the old Rx prevents a double fill.",
+ ["","Same drug.","Not a loading regimen.","Levothyroxine isn't controlled."],"dailymed");
+Q("m12-218","1.2",2,"scenario","A patient on meloxicam 15 mg daily asks for ibuprofen 800 mg for a sore back. What's the best technician response?",
+ ["Refer to the pharmacist: two NSAIDs raise GI bleeding and kidney risk","Recommend 400 mg instead","Tell them ibuprofen is safer than meloxicam","Sell it; OTC products are safe"],0,
+ "Meloxicam and ibuprofen are both NSAIDs. Ibuprofen 800 mg is also a prescription strength.",
+ ["","Technicians don't recommend doses.","Not the issue.","Duplicates an NSAID."],"dailymed");
+Q("m12-219","1.2",2,"scenario","A profile shows carvedilol 25 mg BID. A cardiologist sends metoprolol succinate 50 mg daily. What's the issue?",
+ ["Two beta blockers: the pharmacist should confirm whether one replaces the other","Different classes, no issue","Metoprolol is a CCB","Carvedilol is a diuretic"],0,
+ "Carvedilol and metoprolol are both beta blockers. Together they risk bradycardia and low blood pressure.",
+ ["","Both are beta blockers.","Metoprolol is a beta blocker.","Carvedilol is an alpha/beta blocker."],"dailymed");
+Q("m12-220","1.2",2,"application","During order entry a \"therapeutic duplication\" DUR alert appears. What is the technician's correct action?",
+ ["Stop and route it to the pharmacist with notes","Override it with a standard reason code","Delete the older Rx","Ignore it if the patient is in a hurry"],0,
+ "DUR alerts require the pharmacist's professional judgment. Technicians don't override clinical alerts.",
+ ["","Overriding is a pharmacist decision.","Technicians don't discontinue therapy.","Speed never justifies skipping DUR."],"ismpHigh");
+
+/* 1.3 Interactions & contraindications */
+Q("m13-201","1.3",2,"scenario","A patient on warfarin asks for something OTC for a headache and picks up ibuprofen. What should the technician do?",
+ ["Refer to the pharmacist: NSAIDs raise bleeding risk with warfarin","Ring it up","Suggest aspirin instead","Suggest naproxen instead"],0,
+ "NSAIDs and aspirin add GI bleeding risk to warfarin. The pharmacist may suggest acetaminophen at limited doses.",
+ ["","Misses a significant interaction.","Aspirin also raises bleeding risk.","Naproxen is also an NSAID."],"dailymed");
+Q("m13-202","1.3",3,"scenario","A patient taking isosorbide mononitrate (Imdur) brings in a new Rx for tadalafil (Cialis). What's the problem?",
+ ["Nitrates + PDE-5 inhibitors are contraindicated: severe drop in blood pressure","No problem: Imdur is a beta blocker","Tadalafil reduces Imdur's effect slightly","The only issue is insurance coverage"],0,
+ "Any nitrate (nitroglycerin, isosorbide) with sildenafil, tadalafil or vardenafil can cause life-threatening hypotension.",
+ ["","Imdur is a nitrate.","Understates a contraindication.","This is a clinical issue."],"dailymed");
+Q("m13-203","1.3",3,"scenario","An inpatient on sertraline is started on linezolid for a resistant infection. What interaction should the pharmacist watch for?",
+ ["Serotonin syndrome: linezolid has MAO-inhibitor activity","Hyperkalemia","Tendon rupture","Lactic acidosis"],0,
+ "Linezolid is a reversible MAO inhibitor. With SSRIs, its labeling warns of serotonin syndrome.",
+ ["","Not a linezolid–SSRI effect.","Fluoroquinolone warning.","Metformin warning."],"dailymed");
+Q("m13-204","1.3",2,"application","A patient is taking ciprofloxacin and calcium carbonate. What does Cipro's labeling advise?",
+ ["Take ciprofloxacin at least 2 hours before or 6 hours after calcium, magnesium or aluminum products","Take them together to reduce stomach upset","Separate by 15 minutes","No separation is needed"],0,
+ "Polyvalent cations chelate fluoroquinolones and can cut absorption sharply.",
+ ["","Taking together reduces absorption.","15 minutes is too short.","Separation is needed."],"dailymed");
+Q("m13-205","1.3",2,"application","Why is doxycycline generally avoided in children under 8 years old?",
+ ["It can permanently discolor developing teeth","It causes hearing loss","It causes red-orange urine","It is a controlled substance"],0,
+ "Tetracycline-class labeling warns of permanent tooth discoloration during tooth development (second half of pregnancy to age 8).",
+ ["","Hearing loss is linked to aminoglycosides.","That's rifampin or phenazopyridine.","Not controlled."],"dailymed");
+Q("m13-206","1.3",3,"scenario","A patient stable on warfarin is prescribed fluconazole 150 mg. What might the pharmacist anticipate?",
+ ["A rise in INR and bleeding risk","A fall in INR","No interaction","Hyperkalemia"],0,
+ "Fluconazole inhibits CYP2C9, the main enzyme that clears warfarin. INR monitoring may be needed even with short courses.",
+ ["","The opposite effect.","There is a known interaction.","Not this pair."],"dailymed");
+Q("m13-207","1.3",3,"scenario","A patient on weekly methotrexate for rheumatoid arthritis receives a new Rx for sulfamethoxazole/trimethoprim. Why does this need review?",
+ ["Both have antifolate effects; together they can cause serious bone-marrow suppression","SMX/TMP inactivates methotrexate","It's a duplication of antibiotics","No concern"],0,
+ "Methotrexate labeling warns that trimethoprim/sulfamethoxazole can increase methotrexate toxicity.",
+ ["","It increases toxicity rather than inactivating it.","Methotrexate isn't an antibiotic.","There is a significant concern."],"dailymed");
+Q("m13-208","1.3",2,"scenario","A patient on losartan asks where the salt substitute is. Many salt substitutes are potassium chloride. Why might the pharmacist want to talk to them?",
+ ["ARBs raise potassium; extra potassium can lead to hyperkalemia","Salt substitutes raise blood pressure","Losartan contains sodium","There's no reason"],0,
+ "ACE inhibitors and ARBs reduce potassium excretion. Potassium supplements, salt substitutes or potassium-sparing diuretics add to the risk.",
+ ["","Potassium is the issue, not pressure.","Not the issue.","There is a reason."],"dailymed");
+Q("m13-209","1.3",1,"application","Which warning belongs on acetaminophen products?",
+ ["Severe liver damage may occur with more than the maximum daily dose or with 3 or more alcoholic drinks a day","May cause drowsiness; avoid driving","Take with a full glass of milk","Avoid sunlight"],0,
+ "This is the FDA-required OTC liver warning for acetaminophen.",
+ ["","Plain APAP isn't sedating.","Not required.","Not a photosensitizer."],"dailymed");
+Q("m13-210","1.3",2,"application","Why does lorazepam's labeling warn against alcohol?",
+ ["Additive CNS and respiratory depression","Alcohol inactivates lorazepam","A disulfiram-like reaction","Alcohol raises blood pressure with benzodiazepines"],0,
+ "Benzodiazepines, opioids, alcohol and other depressants add to each other's sedation and respiratory depression.",
+ ["","Not inactivated.","That's metronidazole.","Not the mechanism."],"dailymed");
+Q("m13-211","1.3",3,"scenario","A woman using a combined oral contraceptive is prescribed rifampin. What should she be told?",
+ ["Rifampin can make the pill less effective; use a backup method","No interaction","Rifampin increases estrogen side effects","Stop the pill while on rifampin"],0,
+ "Rifampin is a strong enzyme inducer. It speeds up hormone metabolism and can cause contraceptive failure.",
+ ["","There's a well-known interaction.","The opposite: levels drop.","Stopping isn't the advice; a backup method is."],"dailymed");
+Q("m13-212","1.3",2,"scenario","A patient with heart failure buys naproxen every week. Why is the pharmacist concerned?",
+ ["NSAIDs cause sodium and fluid retention that can worsen heart failure","Naproxen lowers blood pressure too much","Naproxen is a diuretic","No concern"],0,
+ "NSAID labels warn of fluid retention, edema and heart-failure exacerbation. This is a drug–disease interaction.",
+ ["","They tend to raise pressure.","Not a diuretic.","There is a concern."],"dailymed");
+Q("m13-213","1.3",2,"scenario","A 75-year-old man with an enlarged prostate buys diphenhydramine (Benadryl) to sleep. Which drug–disease interaction matters most?",
+ ["Anticholinergic effects can cause urinary retention","It raises blood glucose","It causes hyperkalemia","It lowers seizure threshold only in children"],0,
+ "First-generation antihistamines are anticholinergic and can worsen BPH symptoms. They are also on the Beers Criteria for older adults.",
+ ["","Not the main issue.","Not an effect.","Not the main issue."],"dailymed");
+Q("m13-214","1.3",2,"application","Per labeling, metformin is contraindicated when:",
+ ["eGFR is below 30 mL/min/1.73 m²","The patient also takes a statin","The patient is over 65","The patient has hypothyroidism"],0,
+ "Severe renal impairment raises the risk of lactic acidosis.",
+ ["","Not a contraindication.","Age alone isn't one.","Not a contraindication."],"dailymed");
+Q("m13-215","1.3",2,"recall","Which drug is contraindicated in pregnancy and has a REMS program (iPLEDGE) to prevent fetal exposure?",
+ ["Isotretinoin","Amoxicillin","Levothyroxine","Prenatal vitamins"],0,
+ "Isotretinoin causes severe birth defects. iPLEDGE requires negative pregnancy tests and contraception for patients who can become pregnant.",
+ ["","Commonly used in pregnancy.","Continued in pregnancy.","Indicated in pregnancy."],"rems");
+Q("m13-216","1.3",3,"scenario","A patient on lithium is newly prescribed hydrochlorothiazide. What should the pharmacist watch for?",
+ ["Rising lithium levels and toxicity","Lower lithium levels","Hypoglycemia","No interaction"],0,
+ "Thiazide diuretics reduce renal lithium clearance and can raise levels into the toxic range.",
+ ["","The opposite effect.","Not this pair.","A known interaction."],"dailymed");
+Q("m13-217","1.3",3,"application","Why is low potassium dangerous for a patient taking digoxin?",
+ ["Hypokalemia increases the risk of digoxin toxicity and arrhythmias","Low potassium inactivates digoxin","Potassium is needed to absorb digoxin","There's no relationship"],0,
+ "Loop and thiazide diuretics can lower potassium, which increases sensitivity to digoxin.",
+ ["","Not inactivated.","Not the mechanism.","There is a relationship."],"dailymed");
+Q("m13-218","1.3",3,"recall","In 2019 the FDA warned about serious breathing problems when gabapentin or pregabalin is combined with:",
+ ["Opioids and other CNS depressants","Statins","Antibiotics","Antacids"],0,
+ "Gabapentinoids with opioids, benzodiazepines or other CNS depressants (or in lung disease or older age) can cause respiratory depression.",
+ ["","Not the warning.","Not the warning.","Not the warning."],"dailymed");
+Q("m13-219","1.3",3,"recall","Sumatriptan's labeling lists which combination as a contraindication?",
+ ["Use within 2 weeks of an MAO-A inhibitor","Use with acetaminophen","Use with an antacid","Use with oral contraceptives"],0,
+ "MAO-A inhibitors raise sumatriptan levels. The label also contraindicates use within 24 h of another triptan or ergot.",
+ ["","Often combined safely.","Not a contraindication.","Not a contraindication."],"dailymed");
+Q("m13-220","1.3",2,"scenario","A customer buying a dextromethorphan cough syrup mentions taking phenelzine (Nardil). What should happen?",
+ ["Stop and get the pharmacist: OTC labels say not to use dextromethorphan with an MAOI or within 2 weeks of stopping one","Ring it up","Suggest a double dose","Recommend a decongestant instead"],0,
+ "The OTC Drug Facts for dextromethorphan carry this MAOI warning because of serotonin syndrome risk.",
+ ["","Misses a labeled warning.","Dangerous.","Oral decongestants also carry an MAOI warning."],"dailymed");
+Q("m13-221","1.3",3,"application","What can happen when sildenafil is taken with an alpha blocker such as doxazosin?",
+ ["Symptomatic low blood pressure","High blood sugar","Hyperkalemia","Reduced sildenafil absorption"],0,
+ "PDE-5 inhibitor labeling advises caution with alpha blockers because both lower blood pressure.",
+ ["","Not an effect.","Not an effect.","Not the issue."],"dailymed");
+Q("m13-222","1.3",3,"scenario","A patient on warfarin is started on amiodarone. What does warfarin's labeling advise?",
+ ["Monitor INR closely; amiodarone raises warfarin's effect","Increase warfarin","No change","Stop warfarin"],0,
+ "Amiodarone inhibits warfarin metabolism, and its effect can last for months. Warfarin doses are often reduced.",
+ ["","The opposite direction.","Monitoring is needed.","Not the advice."],"dailymed");
+
+/* 1.4 Strengths, dosage forms, routes, special handling, duration */
+Q("m14-201","1.4",2,"scenario","A caregiver says the patient can't swallow tablets anymore and wants to crush her divalproex ER (Depakote ER). What's correct?",
+ ["Don't crush ER tablets; ask the pharmacist about an alternative form","Crush it and mix with applesauce","Cut it in four pieces","Dissolve it in hot water"],0,
+ "Crushing extended-release products can release the full dose at once. The pharmacist can work with the prescriber on a suitable alternative.",
+ ["","Defeats the ER mechanism.","Also damages the ER mechanism.","Also defeats it."],"ismpHigh");
+Q("m14-202","1.4",1,"recall","Which inhaler type should be shaken well before each puff?",
+ ["Metered-dose inhaler (e.g., albuterol HFA)","Dry powder inhaler (e.g., Advair Diskus)","Soft mist inhaler (e.g., Spiriva Respimat)","Capsule-based DPI (e.g., Spiriva HandiHaler)"],0,
+ "MDIs hold a suspension under pressure, so shaking mixes the dose. Powder devices are not shaken.",
+ ["","Don't shake a DPI.","Respimat isn't shaken before each puff.","Capsule DPIs aren't shaken."],"dailymed");
+Q("m14-203","1.4",2,"application","What's an important instruction for a dry powder inhaler like Advair Diskus?",
+ ["Breathe out away from the device, then inhale quickly and deeply","Shake well and inhale slowly","Use with a spacer","Breathe out into the mouthpiece first"],0,
+ "A DPI relies on a fast, deep inhalation. Exhaling into it adds moisture and clumps the powder.",
+ ["","That's MDI technique.","Spacers are for MDIs.","Moisture ruins the powder."],"dailymed");
+Q("m14-204","1.4",2,"application","How should the ear be positioned to give ear drops to a child younger than 3?",
+ ["Pull the earlobe down and back","Pull the earlobe up and back","Pull the earlobe straight forward","Tilt the head back"],0,
+ "A young child's ear canal points up, so pulling down and back straightens it. For adults it's up and back.",
+ ["","That's for adults and older children.","Doesn't straighten the canal.","The head is tilted sideways."],"cdcAdmin");
+Q("m14-205","1.4",2,"application","A patient uses two different eye drops at the same time of day. How far apart should they be given?",
+ ["At least 5 minutes","No wait","1 hour","At least 30 seconds"],0,
+ "Waiting about 5 minutes keeps the second drop from washing out the first.",
+ ["","Washes out the first drop.","Longer than needed.","Too short."],"dailymed");
+Q("m14-206","1.4",1,"application","\"Promethazine 25 mg supp, 1 PR q6h prn N/V.\" By which route is this given?",
+ ["Rectal","By mouth","Under the tongue","Vaginal"],0,
+ "PR = per rectum. Suppositories are inserted rectally.",
+ ["","PO = by mouth.","SL = sublingual.","Vaginal is \"PV\" or written out."],"ismpAbbr");
+Q("m14-207","1.4",2,"recall","Where is a buccal tablet placed?",
+ ["Between the cheek and gum","Under the tongue","On top of the tongue to chew","Swallowed whole"],0,
+ "Buccal = cheek. Sublingual = under the tongue.",
+ ["","That's sublingual.","That's a chewable.","That's oral."],"dailymed");
+Q("m14-208","1.4",2,"calc","\"Flonase 2 sprays each nostril daily.\" Each spray delivers 50 mcg. What's the total daily dose?",
+ ["200 mcg","100 mcg","50 mcg","400 mcg"],0,
+ "2 sprays × 2 nostrils = 4 sprays. 4 × 50 mcg = 200 mcg.",
+ ["","That counts only one nostril.","That's one spray.","Double the dose."],"calc");
+Q("m14-209","1.4",2,"calc","A prescriber writes \"levothyroxine 0.088 mg daily.\" Which tablet strength should be selected?",
+ ["88 mcg","8.8 mcg","880 mcg","0.88 mcg"],0,
+ "0.088 mg × 1000 = 88 mcg, a standard levothyroxine strength.",
+ ["","Off by 10×.","Off by 10× the other way.","Off by 100×."],"calc");
+Q("m14-210","1.4",2,"application","Why are warfarin tablets color-coded by strength (for example, 5 mg peach and 10 mg white)?",
+ ["To help patients and staff spot the right strength and prevent dosing errors","Because each color is a different drug","To show which are generic","For marketing only"],0,
+ "Warfarin has a narrow therapeutic range, and doses change often. Colors help catch a wrong-strength fill.",
+ ["","All strengths are warfarin.","Brand and generics follow the same color scheme.","It has a safety purpose."],"dailymed");
+Q("m14-211","1.4",2,"calc","Prednisone 10 mg tablets: \"Take 40 mg daily for 5 days.\" How many tablets are dispensed?",
+ ["20","10","40","5"],0,
+ "40 mg ÷ 10 mg = 4 tablets a day. 4 × 5 days = 20 tablets.",
+ ["","Only 2 tabs a day.","That's 8 a day.","One tab a day."],"calc");
+Q("m14-212","1.4",3,"calc","Valacyclovir for cold sores (herpes labialis) is labeled as 2 g twice daily for 1 day. How many 1 g tablets?",
+ ["4","2","6","1"],0,
+ "2 g = 2 tablets per dose. 2 doses = 4 tablets, taken about 12 hours apart.",
+ ["","Only one dose.","Too many.","Too few."],"dailymed");
+Q("m14-213","1.4",2,"recall","For uncomplicated vaginal yeast infection, fluconazole is labeled as:",
+ ["A single 150 mg oral dose","150 mg daily for 14 days","50 mg vaginal suppository for 7 days","100 mg twice daily for 10 days"],0,
+ "Diflucan 150 mg once is the labeled single-dose regimen for vaginal candidiasis.",
+ ["","Too long.","Wrong route and drug form.","Not the label."],"dailymed");
+Q("m14-214","1.4",1,"calc","How many 4 mg tablets are in a standard methylprednisolone dose pack (6-day taper: 6, 5, 4, 3, 2, 1)?",
+ ["21","24","15","30"],0,
+ "6 + 5 + 4 + 3 + 2 + 1 = 21 tablets.",
+ ["","Sum is 21.","Sum is 21.","Sum is 21."],"calc");
+Q("m14-215","1.4",2,"calc","How many units are in one 3 mL U-100 insulin pen?",
+ ["300 units","100 units","30 units","1,000 units"],0,
+ "U-100 = 100 units/mL. 3 mL × 100 = 300 units.",
+ ["","That's 1 mL.","Off by 10×.","Off by more than 3×."],"calc");
+Q("m14-216","1.4",3,"application","Humulin R U-500 is five times as concentrated as U-100. Which device should be used to measure it?",
+ ["A dedicated U-500 syringe or the U-500 KwikPen","A standard U-100 insulin syringe","A tuberculin syringe","An oral syringe"],0,
+ "Using a U-100 syringe for U-500 has caused severe overdoses. U-500-specific syringes and pens remove the conversion step.",
+ ["","Causes fivefold dosing errors.","Not recommended; needs a conversion.","Never for injection."],"ismpHigh");
+Q("m14-217","1.4",3,"application","Why are nitroglycerin patches usually removed for 10–12 hours each day?",
+ ["A daily patch-free period prevents nitrate tolerance","To reduce skin irritation only","Because the patch lasts only 12 hours","To save money"],0,
+ "Continuous nitrate exposure causes tolerance. Labeling calls for a 12–14 hour on, 10–12 hour off schedule.",
+ ["","Tolerance is the reason.","Not the reason.","Not the reason."],"dailymed");
+Q("m14-218","1.4",2,"recall","How often is a clonidine transdermal patch (Catapres-TTS) changed?",
+ ["Every 7 days","Every 72 hours","Daily","Every 30 days"],0,
+ "Clonidine patches are applied weekly.",
+ ["","That's fentanyl.","Too often.","Too long."],"dailymed");
+Q("m14-219","1.4",2,"recall","How is the contraceptive patch (Xulane) used?",
+ ["One patch a week for 3 weeks, then a patch-free week","A new patch daily","One patch for a whole month","A patch every 72 hours"],0,
+ "Weekly for 3 weeks, then 1 week off.",
+ ["","Not daily.","Not monthly.","That's fentanyl."],"dailymed");
+Q("m14-220","1.4",2,"recall","How often is the buprenorphine patch (Butrans) changed?",
+ ["Every 7 days","Every 72 hours","Every 12 hours","Every 30 days"],0,
+ "Butrans is a 7-day transdermal system (C-III).",
+ ["","That's fentanyl.","Too often.","Too long."],"dailymed");
+Q("m14-221","1.4",2,"application","When should a scopolamine patch (Transderm Scop) be applied for a cruise?",
+ ["Behind the ear at least 4 hours before it's needed; it lasts up to 3 days","On the chest right before boarding","On the arm daily","On the abdomen weekly"],0,
+ "Labeling: apply to hairless skin behind one ear at least 4 hours before the effect is needed. Wash hands after.",
+ ["","Wrong site and timing.","Not daily.","Wrong site and duration."],"dailymed");
+Q("m14-222","1.4",2,"application","How do Wellbutrin SR and Wellbutrin XL differ?",
+ ["SR is usually taken twice daily; XL is once daily","SR is a different drug","XL is immediate-release","There's no difference"],0,
+ "Both are bupropion. They are not interchangeable mg-for-mg on the same schedule. Release type must match the Rx.",
+ ["","Both are bupropion.","XL is extended-release.","They differ in release and dosing."],"dailymed");
+Q("m14-223","1.4",3,"application","Which extended-release product's labeling allows the capsule to be opened and sprinkled on applesauce?",
+ ["Adderall XR","OxyContin","Concerta","Procardia XL"],0,
+ "Adderall XR capsules may be opened and the beads sprinkled on applesauce, swallowed right away without chewing.",
+ ["","Never crush or open; risk of overdose.","An osmotic tablet; swallow whole.","An osmotic tablet; swallow whole."],"dailymed");
+Q("m14-224","1.4",2,"application","Why is a spacer recommended with a metered-dose inhaler?",
+ ["It improves the amount of drug reaching the lungs and reduces deposits in the mouth","It makes the drug last longer","It's required for dry powder inhalers","It replaces the need to shake the inhaler"],0,
+ "Spacers help with hand–breath coordination, especially for children and older adults.",
+ ["","Doesn't change duration.","Not used with DPIs.","Still shake MDIs."],"cdcAdmin");
+Q("m14-225","1.4",2,"recall","A Z-Pak's typical regimen is:",
+ ["500 mg on day 1, then 250 mg daily on days 2–5","250 mg twice daily for 10 days","500 mg daily for 10 days","1 g once"],0,
+ "Two 250 mg tablets on day 1, then one daily for 4 days: 6 tablets over 5 days.",
+ ["","Not the Z-Pak regimen.","Too long.","A different (single-dose) regimen."],"dailymed");
+})();
+
+/* ---- meds-5.js ---- */
+/* Domain 1 · Medications — application/scenario set B (1.5–1.8). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 1.5 Side effects, adverse effects, allergies */
+Q("m15-201","1.5",3,"scenario","A patient who has taken lisinopril for two years calls to say her lips and tongue are swelling. What should she be told?",
+ ["Seek emergency care now: this may be angioedema","It's a minor side effect; take Benadryl and keep taking lisinopril","Side effects only happen in the first month, so it's something else","Skip one dose and see if it improves"],0,
+ "ACE-inhibitor angioedema can appear even after years of therapy and can block the airway. The technician gets the pharmacist and the patient needs emergency care.",
+ ["","Angioedema can be life-threatening.","It can occur at any time.","Delaying care is dangerous."],"dailymed");
+Q("m15-202","1.5",2,"scenario","A patient on atorvastatin mentions unexplained muscle pain and tea-colored urine. What should the technician do?",
+ ["Get the pharmacist right away: this may be rhabdomyolysis","Suggest ibuprofen","Tell them it's normal","Suggest doubling water intake and waiting"],0,
+ "Statin labeling warns that unexplained muscle pain with dark urine needs prompt medical evaluation.",
+ ["","Technicians don't recommend treatment.","It isn't normal.","Delays care."],"dailymed");
+Q("m15-203","1.5",1,"application","A new metformin patient complains of stomach upset and diarrhea. What's typically advised?",
+ ["These GI effects are common at first; taking it with meals helps. The pharmacist can counsel.","It's an allergy; stop immediately","It means the dose is too low","It only happens with the ER form"],0,
+ "GI effects are metformin's most common side effects and often fade. Taking it with meals and slow titration help.",
+ ["","Not an allergy.","Not related to low dose.","More common with IR."],"dailymed");
+Q("m15-204","1.5",2,"scenario","A patient says she's \"allergic to codeine\" because it made her nauseated. How should this be recorded?",
+ ["As an intolerance (side effect), with the reaction described, so the pharmacist can judge","As a severe anaphylactic allergy","Not at all","As an allergy to all pain relievers"],0,
+ "Nausea is a common side effect, not an immune reaction. Recording the actual reaction helps prescribers choose therapy.",
+ ["","Overstates the reaction.","Should still be documented.","Too broad."],"dailymed");
+Q("m15-205","1.5",2,"scenario","A profile lists a penicillin allergy (hives). A new Rx for cephalexin arrives. What should the technician do?",
+ ["Flag it for the pharmacist to assess cross-sensitivity","Fill it; cephalosporins never cross-react","Refuse the Rx","Change it to amoxicillin"],0,
+ "Cross-reactivity between penicillins and cephalosporins is low but possible. The pharmacist reviews the reaction history and may contact the prescriber.",
+ ["","Cross-reactivity is possible.","Not the technician's call.","Amoxicillin is a penicillin."],"dailymed");
+Q("m15-206","1.5",2,"application","A man starting tamsulosin should be warned about which effect, especially with the first doses?",
+ ["Dizziness on standing (orthostatic hypotension)","Hair loss","Weight gain","Hyperkalemia"],0,
+ "Alpha-1 blockers can cause dizziness or fainting when standing up quickly.",
+ ["","Not an effect.","Not typical.","Not typical."],"dailymed");
+Q("m15-207","1.5",2,"recall","Which set of effects is typical of anticholinergic drugs such as oxybutynin?",
+ ["Dry mouth, constipation, urinary retention, blurred vision","Diarrhea, sweating, drooling","Cough and angioedema","Hyperkalemia and gynecomastia"],0,
+ "Remember \"can't see, can't pee, can't spit, can't poop.\"",
+ ["","Those are cholinergic effects.","ACE-inhibitor effects.","Spironolactone effects."],"dailymed");
+Q("m15-208","1.5",2,"recall","Which opioid side effect usually does NOT improve over time with continued use?",
+ ["Constipation","Nausea","Sedation","Euphoria"],0,
+ "Tolerance develops to most opioid effects, but not to constipation. Patients often need a bowel regimen.",
+ ["","Tolerance develops.","Tolerance develops.","Tolerance develops."],"dailymed");
+Q("m15-209","1.5",2,"application","A patient with diabetes starts a prednisone burst. Which effect should they watch for?",
+ ["Higher blood glucose","Lower blood glucose","Hair loss","Low blood pressure"],0,
+ "Corticosteroids raise blood glucose. Patients may need to check sugars more often.",
+ ["","The opposite.","Not typical.","Steroids can raise pressure."],"dailymed");
+Q("m15-210","1.5",2,"recall","Breast enlargement in men (gynecomastia) is a known side effect of:",
+ ["Spironolactone","Furosemide","Lisinopril","Amlodipine"],0,
+ "Spironolactone has anti-androgen effects. Eplerenone causes this less often.",
+ ["","Not typical.","Not typical.","Not typical."],"dailymed");
+Q("m15-211","1.5",3,"scenario","A patient on lithium reports a coarse tremor, vomiting, diarrhea and confusion. What could this be?",
+ ["Possible lithium toxicity: urgent medical evaluation","Normal adjustment","An allergic reaction","Low blood sugar"],0,
+ "These are classic signs of lithium toxicity, which needs urgent care.",
+ ["","Not normal.","Not allergic.","Doesn't fit."],"dailymed");
+Q("m15-212","1.5",2,"application","Which sign in a warfarin patient should be reported right away?",
+ ["Black, tarry stools","Mild dry skin","Increased appetite","Better sleep"],0,
+ "Black stools may mean GI bleeding. Others: blood in urine, unusual bruising, coughing or vomiting blood.",
+ ["","Not a bleeding sign.","Not related.","Not related."],"dailymed");
+Q("m15-213","1.5",3,"recall","Carbamazepine has a boxed warning that serious skin reactions (SJS/TEN) are more likely in patients with:",
+ ["The HLA-B*1502 gene, found mostly in people of Asian ancestry","Penicillin allergy","Type 2 diabetes","Asthma"],0,
+ "Labeling recommends genetic screening for HLA-B*1502 in at-risk patients before starting.",
+ ["","Not related.","Not related.","Not related."],"dailymed");
+Q("m15-214","1.5",3,"recall","Clozapine's boxed warnings include:",
+ ["Severe neutropenia (low white blood cells)","Hearing loss","Hyperkalemia","Tendon rupture"],0,
+ "Clozapine can cause severe neutropenia, so ANC is monitored. Other boxed warnings include seizures and myocarditis.",
+ ["","Not a clozapine warning.","Not a clozapine warning.","Fluoroquinolone warning."],"dailymed");
+Q("m15-215","1.5",2,"recall","The most common side effect of varenicline (Chantix) is:",
+ ["Nausea","Hair loss","Constipation only","Weight loss"],0,
+ "Nausea is the most common. Taking it after eating with water helps. Vivid dreams are also common.",
+ ["","Not typical.","Nausea is most common.","Not typical."],"dailymed");
+Q("m15-216","1.5",3,"application","Why might hydrochlorothiazide worsen gout?",
+ ["Thiazides raise uric acid levels","Thiazides lower uric acid","Thiazides cause hyperkalemia","It doesn't affect gout"],0,
+ "Thiazide and loop diuretics reduce uric acid excretion and can trigger gout flares.",
+ ["","The opposite.","Thiazides lower potassium.","It can."],"dailymed");
+Q("m15-217","1.5",2,"recall","Which antibiotic carries a boxed warning for C. difficile–associated diarrhea, which can be severe?",
+ ["Clindamycin","Nitrofurantoin","Amoxicillin","Penicillin VK"],0,
+ "All antibiotics can cause C. difficile, but clindamycin's label has it as a boxed warning.",
+ ["","No boxed warning for this.","No boxed warning for this.","No boxed warning for this."],"dailymed");
+Q("m15-218","1.5",2,"application","A patient stops lisinopril because of a dry cough. Which drug is often chosen instead because it rarely causes cough?",
+ ["Losartan","Enalapril","Ramipril","Benazepril"],0,
+ "ARBs don't raise bradykinin the way ACE inhibitors do, so cough is uncommon.",
+ ["","Another ACE inhibitor.","Another ACE inhibitor.","Another ACE inhibitor."],"dailymed");
+Q("m15-219","1.5",3,"scenario","A child on amoxicillin develops a flat, non-itchy rash on day 7 with no breathing problems. A parent calls. Who decides whether it's an allergy?",
+ ["The pharmacist and prescriber, who assess the rash and document the reaction","The technician, by looking at a photo","Nobody; just stop and record \"penicillin allergy\"","The insurance company"],0,
+ "Not every rash is an allergy, but a labeling decision affects future care. Clinical assessment isn't a technician task.",
+ ["","Outside scope.","Unassessed labels follow patients for life.","Not their role."],"dailymed");
+
+/* 1.6 Indications */
+Q("m16-201","1.6",2,"application","Finasteride 1 mg (Propecia) and finasteride 5 mg (Proscar) are the same drug. What is each used for?",
+ ["1 mg for male-pattern hair loss; 5 mg for BPH","1 mg for BPH; 5 mg for hair loss","Both for high blood pressure","Both for overactive bladder"],0,
+ "Same 5-alpha reductase inhibitor, different strengths and indications.",
+ ["","Reversed.","Not an antihypertensive.","Not for OAB."],"dailymed");
+Q("m16-202","1.6",2,"recall","Gabapentin (Neurontin) is FDA-approved for:",
+ ["Postherpetic neuralgia and as add-on therapy for partial seizures","Fibromyalgia only","Depression","Hypertension"],0,
+ "Gabapentin's labeled uses are PHN and adjunctive treatment of partial-onset seizures. Many other uses are off-label.",
+ ["","Pregabalin, not gabapentin, is approved for fibromyalgia.","Not approved.","Not approved."],"dailymed");
+Q("m16-203","1.6",3,"recall","Which drug is FDA-approved for fibromyalgia?",
+ ["Pregabalin","Gabapentin","Cyclobenzaprine","Tramadol"],0,
+ "Pregabalin (Lyrica), duloxetine (Cymbalta) and milnacipran (Savella) carry the fibromyalgia indication.",
+ ["","Off-label.","Approved for muscle spasm.","Approved for pain generally."],"dailymed");
+Q("m16-204","1.6",2,"recall","Spironolactone is indicated for:",
+ ["Heart failure, hypertension, edema and primary hyperaldosteronism","Hypothyroidism","Gout","Asthma"],0,
+ "Spironolactone is an aldosterone antagonist. Acne and hirsutism uses are off-label.",
+ ["","Not indicated.","Not indicated.","Not indicated."],"dailymed");
+Q("m16-205","1.6",2,"recall","Sucralfate (Carafate) is used for:",
+ ["Duodenal ulcers","Constipation","Nausea","Heartburn prevention before meals only"],0,
+ "Sucralfate forms a protective barrier over ulcers. It is taken on an empty stomach.",
+ ["","Not indicated.","Not indicated.","Not its labeled use."],"dailymed");
+Q("m16-206","1.6",2,"application","A Rx for nitrofurantoin (Macrobid) is most likely treating:",
+ ["A bladder infection (UTI)","Pneumonia","Strep throat","Skin infection"],0,
+ "Nitrofurantoin concentrates in urine and is used for lower UTIs only.",
+ ["","Doesn't reach lung tissue.","Not used.","Not used."],"dailymed");
+Q("m16-207","1.6",2,"recall","Metronidazole (Flagyl) is commonly used for:",
+ ["Bacterial vaginosis and trichomoniasis","Viral flu","Fungal nail infection","Hypertension"],0,
+ "Metronidazole covers anaerobes and protozoa. No alcohol during and for 3 days after.",
+ ["","Antiviral needed.","Antifungal needed.","Not indicated."],"dailymed");
+Q("m16-208","1.6",2,"recall","Valacyclovir (Valtrex) is indicated for:",
+ ["Shingles (herpes zoster), cold sores and genital herpes","Influenza","HIV","Strep throat"],0,
+ "Valacyclovir treats herpes virus infections.",
+ ["","Oseltamivir treats flu.","HIV needs antiretrovirals.","Bacterial; needs an antibiotic."],"dailymed");
+Q("m16-209","1.6",1,"recall","Cyclobenzaprine (Flexeril) is used for:",
+ ["Muscle spasm from acute musculoskeletal conditions","Seizures","Blood pressure","Depression"],0,
+ "Cyclobenzaprine is a short-term muscle relaxant (2–3 weeks).",
+ ["","Not indicated.","Not indicated.","Not indicated."],"dailymed");
+Q("m16-210","1.6",3,"recall","Which beta blocker is commonly used for migraine prevention and essential tremor?",
+ ["Propranolol","Atenolol","Metoprolol succinate","Carvedilol"],0,
+ "Propranolol is labeled for migraine prophylaxis and essential tremor in addition to blood pressure.",
+ ["","Mainly hypertension and angina.","Mainly hypertension and heart failure.","Mainly heart failure and hypertension."],"dailymed");
+Q("m16-211","1.6",2,"application","Clonidine is used mainly for hypertension. Which extended-release form is approved for ADHD?",
+ ["Clonidine ER (Kapvay)","Catapres-TTS patch","Clonidine IR 0.1 mg","Clonazepam"],0,
+ "Clonidine ER (Kapvay) and guanfacine ER (Intuniv) are non-stimulant ADHD options.",
+ ["","Labeled for hypertension.","Labeled for hypertension.","A benzodiazepine, not clonidine."],"dailymed");
+Q("m16-212","1.6",2,"recall","Montelukast (Singulair) is indicated for:",
+ ["Asthma maintenance and allergic rhinitis","Acute asthma attacks","COPD rescue","Hypertension"],0,
+ "Montelukast is a leukotriene receptor antagonist for long-term control. It is NOT a rescue drug.",
+ ["","Not for acute attacks.","Not a rescue drug.","Not indicated."],"dailymed");
+Q("m16-213","1.6",2,"scenario","A patient with asthma asks which inhaler to use for a sudden attack. They have albuterol, Advair, Flovent and Spiriva. Which is the rescue inhaler?",
+ ["Albuterol","Advair","Flovent","Spiriva"],0,
+ "Albuterol is a short-acting beta-agonist that works in minutes. The others are maintenance drugs. The pharmacist does the counseling.",
+ ["","Maintenance ICS/LABA.","Maintenance steroid.","Maintenance LAMA."],"dailymed");
+Q("m16-214","1.6",1,"recall","Naloxone (Narcan) nasal spray is used to:",
+ ["Reverse an opioid overdose","Treat allergies","Prevent seizures","Treat nasal congestion"],0,
+ "Naloxone is an opioid antagonist. Narcan 4 mg nasal spray is sold OTC.",
+ ["","Not indicated.","Not indicated.","Not a decongestant."],"dailymed");
+Q("m16-215","1.6",1,"recall","An epinephrine auto-injector (EpiPen) is for:",
+ ["Emergency treatment of anaphylaxis","Asthma maintenance","Low blood sugar","Heart failure"],0,
+ "Epinephrine is first-line for severe allergic reactions. Patients then seek emergency care.",
+ ["","Not maintenance.","Glucagon treats severe lows.","Not indicated."],"dailymed");
+Q("m16-216","1.6",1,"recall","Glucagon (injection or Baqsimi nasal) is used for:",
+ ["Severe hypoglycemia","High blood sugar","Opioid overdose","Anaphylaxis"],0,
+ "Glucagon raises blood glucose when a patient can't take sugar by mouth.",
+ ["","The opposite.","That's naloxone.","That's epinephrine."],"dailymed");
+Q("m16-217","1.6",2,"application","A patient has isosorbide mononitrate ER daily and nitroglycerin SL tablets. What is each for?",
+ ["Imdur prevents angina; SL nitroglycerin relieves an acute attack","Both are for acute attacks","Both prevent attacks only","Imdur relieves attacks; nitroglycerin prevents them"],0,
+ "Long-acting nitrates prevent episodes. SL nitroglycerin works within minutes for chest pain.",
+ ["","Imdur is too slow for acute relief.","SL NTG is for acute relief.","Reversed."],"dailymed");
+Q("m16-218","1.6",1,"recall","Mupirocin ointment (Bactroban) is commonly prescribed for:",
+ ["Impetigo","Acne","Psoriasis","Fungal athlete's foot"],0,
+ "Mupirocin is a topical antibiotic for impetigo caused by staph or strep.",
+ ["","Different products.","Not indicated.","Needs an antifungal."],"dailymed");
+Q("m16-219","1.6",2,"recall","Nystatin oral suspension \"swish and swallow\" treats:",
+ ["Oral thrush (candidiasis)","Strep throat","Cold sores","Mouth ulcers from aspirin"],0,
+ "Nystatin is an antifungal for Candida infections of the mouth.",
+ ["","Bacterial.","Viral.","Not indicated."],"dailymed");
+Q("m16-220","1.6",2,"recall","Paxlovid (nirmatrelvir/ritonavir) is used for:",
+ ["Mild to moderate COVID-19 in adults at high risk of severe illness","Influenza","HIV maintenance","Bacterial pneumonia"],0,
+ "Started within 5 days of symptom onset. Ritonavir causes many drug interactions.",
+ ["","Oseltamivir treats flu.","Not used this way.","Not antibacterial."],"dailymed");
+Q("m16-221","1.6",2,"recall","Colchicine is indicated for:",
+ ["Preventing and treating gout flares","Lowering uric acid long-term","Rheumatoid arthritis","Osteoporosis"],0,
+ "Colchicine treats the inflammation of gout. Allopurinol and febuxostat lower uric acid.",
+ ["","That's allopurinol/febuxostat.","Not indicated.","Not indicated."],"dailymed");
+Q("m16-222","1.6",2,"application","A new Rx for tamsulosin arrives for a woman. Why might the pharmacist check the indication?",
+ ["Tamsulosin is FDA-approved only for BPH; other uses (like kidney stones) are off-label","It's contraindicated in women","It's a controlled substance","Tamsulosin is only for children"],0,
+ "Off-label use isn't illegal, but checking indication helps catch name errors (e.g., tamsulosin vs. tamoxifen).",
+ ["","Not contraindicated in women.","Not controlled.","Not true."],"dailymed");
+
+/* 1.7 Drug stability */
+Q("m17-201","1.7",2,"recall","After reconstitution, azithromycin oral suspension (Zithromax) is stored:",
+ ["At room temperature; discard after 10 days","In the refrigerator; discard after 14 days","Frozen","At room temperature; good for 30 days"],0,
+ "Labeling lists 5–30 °C and use within 10 days.",
+ ["","That's cephalexin.","Never frozen.","Too long."],"dailymed");
+Q("m17-202","1.7",2,"recall","Reconstituted cephalexin oral suspension should be:",
+ ["Refrigerated and discarded after 14 days","Kept at room temperature for 30 days","Frozen","Used within 24 hours"],0,
+ "Cephalexin suspension: refrigerate, discard unused portion after 14 days.",
+ ["","Too warm and too long.","Not frozen.","Too short."],"dailymed");
+Q("m17-203","1.7",3,"application","A parent asks if they should refrigerate clindamycin oral solution (Cleocin Pediatric). What's correct?",
+ ["Do not refrigerate; it thickens and is hard to pour. Keep at room temperature, 2 weeks.","Refrigerate for 14 days","Freeze it","Refrigerate for 30 days"],0,
+ "Clindamycin labeling says do not refrigerate the reconstituted solution.",
+ ["","Refrigeration makes it thick.","Not frozen.","Wrong."],"dailymed");
+Q("m17-204","1.7",2,"recall","Reconstituted penicillin VK oral solution should be:",
+ ["Refrigerated and discarded after 14 days","Kept at room temperature for 30 days","Kept in the freezer","Used within 48 hours"],0,
+ "Penicillin VK solution needs refrigeration and is good for 14 days.",
+ ["","Too warm and too long.","Not frozen.","Too short."],"dailymed");
+Q("m17-205","1.7",3,"recall","Once in use, insulin detemir (Levemir) pens may be used for up to:",
+ ["42 days","28 days","56 days","14 days"],0,
+ "Levemir is 42 days. Most other insulins are 28 days; Tresiba is 56.",
+ ["","Most insulins.","Tresiba.","Too short."],"dailymed");
+Q("m17-206","1.7",2,"recall","After first use, an Ozempic pen can be used for up to:",
+ ["56 days","28 days","14 days","90 days"],0,
+ "Semaglutide pens: 56 days at room temperature or in the refrigerator after first use.",
+ ["","Too short.","Too short.","Too long."],"dailymed");
+Q("m17-207","1.7",2,"calc","An antibiotic suspension with a 10-day beyond-use date is mixed on March 3. What date goes on the label?",
+ ["March 13","March 10","March 14","March 23"],0,
+ "March 3 + 10 days = March 13.",
+ ["","Counts 7 days.","Counts 11 days.","Counts 20 days."],"calc");
+Q("m17-208","1.7",2,"calc","A patient opens an insulin vial (28-day in-use limit) on January 5. When should it be discarded?",
+ ["February 2","February 5","January 28","January 31"],0,
+ "January has 31 days. January 5 + 28 days = February 2.",
+ ["","That's a month, not 28 days.","Counts from Jan 1.","Too early."],"calc");
+Q("m17-209","1.7",3,"calc","Latanoprost is good for 6 weeks at room temperature once opened. A bottle is opened April 1. When should it be discarded?",
+ ["May 13","May 1","April 29","May 15"],0,
+ "6 weeks = 42 days. April has 30 days: April 1 + 29 = April 30, plus 13 more = May 13.",
+ ["","About 4 weeks.","4 weeks.","Too late."],"calc");
+Q("m17-210","1.7",2,"application","A bottle of aspirin smells strongly of vinegar. What does that mean?",
+ ["The aspirin has broken down (hydrolysis) and should be discarded","It's normal","It's a sign of potency","It was stored in the refrigerator"],0,
+ "Moisture breaks aspirin into salicylic acid and acetic acid (vinegar).",
+ ["","A sign of degradation.","The opposite.","The issue is moisture."],"dailymed");
+Q("m17-211","1.7",2,"application","Before dispensing, a technician notices an epinephrine auto-injector's solution is pinkish-brown. What's correct?",
+ ["Don't dispense: discoloration means it has degraded","Dispense; color doesn't matter","Shake it to fix","Refrigerate to restore"],0,
+ "Labeling says to replace if the solution is discolored or has particles. Epinephrine oxidizes with light and heat.",
+ ["","Color matters.","Doesn't fix it.","Doesn't restore it."],"dailymed");
+Q("m17-212","1.7",1,"application","A box of insulin was found frozen in a shipment. What should be done?",
+ ["Do not use it; frozen insulin must be discarded or returned per policy","Thaw and dispense","Use only if it looks clear","Dispense with a warning"],0,
+ "Insulin labeling: do not use if it has been frozen.",
+ ["","Unsafe.","Appearance isn't enough.","Unsafe."],"dailymed");
+Q("m17-213","1.7",3,"recall","Under USP <795>, the default beyond-use date for a non-preserved aqueous oral compounded preparation is:",
+ ["14 days, refrigerated","35 days at room temperature","90 days","180 days"],0,
+ "USP <795> (2023): non-preserved aqueous 14 days refrigerated; preserved aqueous 35 days; non-aqueous 90 days; solids 180 days.",
+ ["","That's preserved aqueous.","That's non-aqueous.","That's solid forms."],"usp");
+Q("m17-214","1.7",2,"recall","Per CDC, once MMR vaccine is reconstituted, it must be used within:",
+ ["8 hours","30 days","24 hours","1 hour"],0,
+ "Reconstituted MMR stays cold and protected from light, and is discarded if not used within 8 hours.",
+ ["","Too long.","Too long.","Too short."],"cdcVax");
+Q("m17-215","1.7",2,"recall","Ventolin HFA should be discarded:",
+ ["12 months after the foil pouch is opened, or when the counter reads 000","After 30 days","After 6 months","Only when it stops spraying"],0,
+ "The pouch protects from moisture. The counter tracks remaining puffs.",
+ ["","Too short.","Too short.","It may spray only propellant at the end."],"dailymed");
+Q("m17-216","1.7",1,"application","Why do some medication bottles come with a desiccant packet?",
+ ["To absorb moisture that could degrade the drug","To add flavor","To keep tablets cold","To mark the lot number"],0,
+ "Desiccants protect moisture-sensitive products. Some must stay in the original bottle.",
+ ["","No.","No.","No."],"dailymed");
+
+/* 1.8 Proper storage */
+Q("m18-201","1.8",3,"scenario","The vaccine refrigerator's data logger reads 1 °C at the morning check. What should happen?",
+ ["Label the vaccines \"Do not use,\" keep them refrigerated, notify the supervisor and contact the manufacturer or health department","Move them to the freezer","Dispense them right away","Do nothing; colder is better"],0,
+ "CDC guidance: below 2 °C is a temperature excursion. Freezing can destroy many vaccines. Keep them in proper storage until guidance arrives.",
+ ["","Freezing can destroy them.","Unknown potency.","Too cold is harmful."],"cdcVax");
+Q("m18-202","1.8",2,"application","Where should vaccines be kept inside the refrigerator?",
+ ["In the middle of the unit, away from walls, vents and the door","In the door shelves","On the floor of the unit","Against the cooling vent"],0,
+ "CDC: the middle gives the most stable temperature. Don't store vaccines in the door or crisper drawers.",
+ ["","Door temperatures swing.","Not stable.","Can freeze."],"cdcVax");
+Q("m18-203","1.8",2,"recall","CDC recommends which device for monitoring vaccine storage temperatures?",
+ ["A digital data logger with a buffered probe","A household thermometer","A mercury thermometer only","No device is needed"],0,
+ "A data logger records temperatures continuously and stores the data.",
+ ["","Not sufficient.","Not recommended.","Required."],"cdcVax");
+Q("m18-204","1.8",3,"recall","Which vaccine may be stored either in the refrigerator or the freezer?",
+ ["MMR (M-M-R II)","Varicella (Varivax)","Shingrix","Influenza (inactivated)"],0,
+ "M-M-R II is labeled for storage from −50 °C to +8 °C. Varivax must be frozen. Shingrix and inactivated flu are refrigerated only.",
+ ["","Freezer only.","Refrigerator only.","Refrigerator only."],"cdcVax");
+Q("m18-205","1.8",2,"recall","Shingrix (recombinant zoster vaccine) is stored:",
+ ["In the refrigerator, 2–8 °C; do not freeze","In the freezer","At room temperature","Either fridge or freezer"],0,
+ "Shingrix is refrigerated and discarded if frozen.",
+ ["","Never frozen.","Must be refrigerated.","Freezing damages it."],"cdcVax");
+Q("m18-206","1.8",1,"application","How should unopened insulin be handled at the pharmacy before pickup?",
+ ["Kept refrigerated until dispensed","Kept on the shelf","Kept in the freezer","Kept in a warm area"],0,
+ "Unopened insulin is refrigerated. Once in use, the patient may keep it at room temperature for the labeled time.",
+ ["","Shortens shelf life.","Destroys it.","Degrades it."],"dailymed");
+Q("m18-207","1.8",2,"recall","USP controlled room temperature allows brief excursions to:",
+ ["15–30 °C (59–86 °F)","0–40 °C","2–8 °C","25–40 °C"],0,
+ "CRT is 20–25 °C, with excursions permitted between 15 and 30 °C.",
+ ["","Too wide.","That's refrigeration.","Too warm."],"usp");
+Q("m18-208","1.8",1,"application","A patient asks if they can keep their meds in the bathroom cabinet. What's the usual advice?",
+ ["No: heat and humidity from showers can degrade medicines","Yes; it's ideal","Only in summer","Only liquids"],0,
+ "A cool, dry place (like a kitchen cabinet away from the stove) is better.",
+ ["","Humidity is a problem.","Not the point.","All forms are affected."],"dailymed");
+Q("m18-209","1.8",2,"application","A wholesaler order arrives with refrigerated items. What's the first priority?",
+ ["Check in and put away refrigerated items first","Shelve the oral solids first","Leave the tote until the end of the shift","Put everything in the freezer"],0,
+ "Refrigerated and frozen items are put away first to avoid temperature excursions.",
+ ["","Risk to cold-chain items.","Risk of an excursion.","Freezing harms many products."],"cdcVax");
+Q("m18-210","1.8",2,"application","When putting away stock, where do the products with the shortest expiration dates go?",
+ ["In front, to be used first","In back","In a separate bin for returns","Anywhere"],0,
+ "Stock rotation means the first to expire is the first out. It reduces waste.",
+ ["","Leads to expired stock.","They aren't expired.","Rotation matters."],"usp");
+Q("m18-211","1.8",2,"recall","How often should vaccine storage temperatures be checked and recorded, per CDC?",
+ ["Min/max temperatures at the start of each workday","Once a week","Once a month","Only when the power goes out"],0,
+ "CDC: check and record min/max temperatures at the start of each workday, even with a data logger.",
+ ["","Too infrequent.","Too infrequent.","Too infrequent."],"cdcVax");
+Q("m18-212","1.8",1,"application","Can staff store lunch in the vaccine refrigerator?",
+ ["No: food and drinks shouldn't be stored with vaccines","Yes, on the bottom shelf","Yes, in the door","Only sealed drinks"],0,
+ "CDC: don't store food or drinks in vaccine units. Opening the door often also causes temperature swings.",
+ ["","Not allowed.","Not allowed.","Not allowed."],"cdcVax");
+Q("m18-213","1.8",2,"recall","Per CDC, which refrigerator should NEVER be used to store vaccines, even temporarily?",
+ ["A dormitory-style (bar) unit","A purpose-built pharmaceutical unit","A stand-alone household refrigerator","A stand-alone household freezer"],0,
+ "Dormitory-style units can freeze vaccines and have unstable temperatures.",
+ ["","Preferred.","Acceptable.","Acceptable for frozen vaccines."],"cdcVax");
+Q("m18-214","1.8",2,"recall","Unopened liraglutide (Victoza) or semaglutide (Ozempic) pens are stored:",
+ ["In the refrigerator, 2–8 °C","At room temperature","In the freezer","Anywhere"],0,
+ "GLP-1 pens are refrigerated before first use. Don't freeze them.",
+ ["","Only after first use.","Never frozen.","Temperature matters."],"dailymed");
+})();
+
 /* ---- order-1.js ---- */
 /* Domain 4 · Order Entry & Processing — 4.1 sig codes/terminology/calcs, 4.2 equipment, 4.3 NDC/lot/exp, 4.4 returns. Original items. */
 (function () {
@@ -1792,6 +2766,485 @@ Q("o44-104","4.4",2,"application","Short-dated stock that will expire before it 
 Q("o44-105","4.4",3,"scenario","Expired oxycodone (C-II) needs to go to the reverse distributor. Which is correct?",
  ["The reverse distributor issues a Form 222 (or CSOS order) to the pharmacy","The pharmacy fills out Form 106","The pharmacy flushes it","A technician takes it home for disposal"],0,"The receiving registrant issues the 222.",
  ["","106 is theft or loss.","Not allowed.","Never."],"cfr1305");
+})();
+
+/* ---- order-3.js ---- */
+/* Domain 4 · Order Entry — calculations, sigs, terminology (4.1). Original items. */
+(function () {
+var Q = window.Q;
+
+Q("o41-201","4.1",1,"calc","Sig: \"1 cap PO q8h x 10 days.\" How many capsules are dispensed?",
+ ["30","10","20","24"],0,
+ "q8h = 3 times a day. 3 × 10 = 30.",
+ ["","Once a day.","Twice a day.","Wrong math."],"calc");
+Q("o41-202","4.1",2,"calc","120 tablets, sig: \"1–2 tabs PO q6h prn pain.\" What days' supply is billed (using the maximum dose)?",
+ ["15 days","30 days","60 days","20 days"],0,
+ "Maximum: 2 tabs × 4 doses = 8 a day. 120 ÷ 8 = 15 days.",
+ ["","Uses the minimum.","Wrong math.","Wrong math."],"calc");
+Q("o41-203","4.1",2,"calc","A fluticasone HFA inhaler has 120 puffs. Sig: \"2 puffs BID.\" What's the days' supply?",
+ ["30 days","60 days","15 days","120 days"],0,
+ "2 × 2 = 4 puffs a day. 120 ÷ 4 = 30 days.",
+ ["","Counts 2 a day.","Counts 8 a day.","Counts 1 a day."],"calc");
+Q("o41-204","4.1",2,"calc","10 mL eye drops (20 drops/mL). Sig: \"1 gtt OU BID.\" What's the days' supply?",
+ ["50 days","100 days","25 days","200 days"],0,
+ "10 × 20 = 200 drops. 1 drop × 2 eyes × 2 times = 4 drops a day. 200 ÷ 4 = 50 days.",
+ ["","Counts one eye.","Counts 8 a day.","Counts 1 a day."],"calc");
+Q("o41-205","4.1",2,"calc","A box of 5 insulin pens (3 mL each, U-100). Sig: \"25 units subcut BID.\" Ignoring in-use limits, what's the days' supply?",
+ ["30 days","60 days","15 days","20 days"],0,
+ "5 × 3 mL × 100 = 1,500 units. 25 × 2 = 50 a day. 1,500 ÷ 50 = 30 days.",
+ ["","Counts 25 a day.","Wrong math.","Wrong math."],"calc");
+Q("o41-206","4.1",2,"calc","Amoxicillin 250 mg/5 mL. Sig: \"500 mg PO TID x 10 days.\" How many mL are needed?",
+ ["300 mL","150 mL","100 mL","500 mL"],0,
+ "500 mg = 10 mL a dose. 10 × 3 × 10 = 300 mL.",
+ ["","Uses 5 mL a dose.","Wrong math.","Wrong math."],"calc");
+Q("o41-207","4.1",1,"calc","A patient weighs 176 lb. What's their weight in kg?",
+ ["80 kg","387 kg","70 kg","88 kg"],0,
+ "176 ÷ 2.2 = 80 kg.",
+ ["","Multiplied instead of dividing.","Wrong math.","Wrong math."],"calc");
+Q("o41-208","4.1",1,"calc","How many mL are in 8 fluid ounces?",
+ ["240 mL","80 mL","480 mL","120 mL"],0,
+ "1 fl oz ≈ 30 mL. 8 × 30 = 240 mL.",
+ ["","Wrong factor.","That's 16 oz.","That's 4 oz."],"calc");
+Q("o41-209","4.1",2,"calc","An older Rx says \"aspirin gr v.\" About how many mg is that? (1 grain ≈ 65 mg)",
+ ["325 mg","500 mg","81 mg","650 mg"],0,
+ "gr v = 5 grains. 5 × 65 = 325 mg.",
+ ["","Wrong factor.","Low-dose aspirin.","That's 10 grains."],"calc");
+Q("o41-210","4.1",2,"calc","How many mg of lidocaine are in 1 mL of a 1% solution?",
+ ["10 mg","1 mg","100 mg","0.1 mg"],0,
+ "1% = 1 g/100 mL = 1,000 mg/100 mL = 10 mg/mL.",
+ ["","Off by 10×.","Off by 10×.","Off by 100×."],"calc");
+Q("o41-211","4.1",3,"calc","What concentration is epinephrine 1:10,000?",
+ ["0.1 mg/mL","1 mg/mL","10 mg/mL","0.01 mg/mL"],0,
+ "1 g/10,000 mL = 1,000 mg/10,000 mL = 0.1 mg/mL.",
+ ["","That's 1:1,000.","Off by 100×.","That's 1:100,000."],"calc");
+Q("o41-212","4.1",2,"calc","Infuse 250 mL over 30 minutes. What's the rate in mL/hr?",
+ ["500 mL/hr","250 mL/hr","125 mL/hr","8.3 mL/hr"],0,
+ "250 mL ÷ 0.5 hr = 500 mL/hr.",
+ ["","That's over 1 hour.","That's over 2 hours.","That's mL per minute."],"calc");
+Q("o41-213","4.1",3,"calc","1,000 mL over 10 hours with a 15 gtt/mL set. What's the drip rate?",
+ ["25 gtt/min","100 gtt/min","15 gtt/min","40 gtt/min"],0,
+ "100 mL/hr × 15 gtt/mL ÷ 60 min = 25 gtt/min.",
+ ["","That's mL/hr.","That's the drop factor.","Wrong math."],"calc");
+Q("o41-214","4.1",3,"calc","How many mL of 20% stock are needed to make 100 mL of a 5% solution?",
+ ["25 mL","20 mL","5 mL","40 mL"],0,
+ "C1V1 = C2V2: 20% × V1 = 5% × 100 mL → V1 = 25 mL.",
+ ["","Wrong math.","Wrong math.","Wrong math."],"calc");
+Q("o41-215","4.1",2,"calc","A 25 kg child needs 10 mg/kg per dose. The suspension is 125 mg/5 mL. How many mL per dose?",
+ ["10 mL","5 mL","25 mL","2 mL"],0,
+ "25 × 10 = 250 mg. 250 ÷ 25 mg/mL = 10 mL.",
+ ["","That's 125 mg.","Wrong math.","Wrong math."],"calc");
+Q("o41-216","4.1",2,"calc","Order: heparin 7,500 units subcut. Available: 5,000 units/mL. How many mL?",
+ ["1.5 mL","0.67 mL","7.5 mL","2 mL"],0,
+ "7,500 ÷ 5,000 = 1.5 mL.",
+ ["","Inverted.","Wrong math.","Wrong math."],"calc");
+Q("o41-217","4.1",2,"calc","Convert 25 °C to °F.",
+ ["77 °F","45 °F","57 °F","98.6 °F"],0,
+ "°F = (°C × 9/5) + 32 = 45 + 32 = 77 °F.",
+ ["","Forgot +32.","Wrong math.","Body temperature."],"calc");
+Q("o41-218","4.1",2,"calc","An Rx says \"Disp #LX.\" How many tablets?",
+ ["60","40","110","15"],0,
+ "L = 50, X = 10. LX = 60.",
+ ["","That's XL.","Wrong conversion.","Wrong conversion."],"calc");
+Q("o41-219","4.1",1,"application","Translate: \"1 cap PO QID ac & hs.\"",
+ ["Take 1 capsule by mouth four times a day, before meals and at bedtime","Take 1 capsule four times a day after meals","Take 1 capsule every 4 hours","Take 1 capsule at bedtime only"],0,
+ "ac = before meals. hs = at bedtime (error-prone; \"at bedtime\" is preferred).",
+ ["","pc means after meals.","q4h is every 4 hours.","Not the full sig."],"ismpAbbr");
+Q("o41-220","4.1",1,"recall","\"ad lib\" on a prescription means:",
+ ["As desired (freely)","As directed","Before meals","At bedtime"],0,
+ "ad libitum = as much as wanted.",
+ ["","ut dict.","ac.","hs."],"ismpAbbr");
+Q("o41-221","4.1",1,"recall","\"UD\" or \"ut dict\" means:",
+ ["As directed","Every day","Up to the dose","Under the tongue"],0,
+ "\"As directed\" alone is vague; pharmacists may ask for clearer directions.",
+ ["","Not daily.","Not a meaning.","That's SL."],"ismpAbbr");
+Q("o41-222","4.1",1,"recall","\"Emesis\" means:",
+ ["Vomiting","Bleeding","Sweating","Fever"],0,
+ "Antiemetics prevent vomiting.",
+ ["","Hemorrhage.","Diaphoresis.","Pyrexia."],"ismpAbbr");
+Q("o41-223","4.1",1,"recall","\"Pruritus\" means:",
+ ["Itching","Pain","Swelling","Redness"],0,
+ "Antipruritics (like hydroxyzine) relieve itching.",
+ ["","Not pruritus.","That's edema.","That's erythema."],"ismpAbbr");
+Q("o41-224","4.1",1,"recall","\"Arthralgia\" means:",
+ ["Joint pain","Muscle pain","Headache","Stomach pain"],0,
+ "arthr- = joint, -algia = pain.",
+ ["","That's myalgia.","That's cephalgia.","That's gastralgia."],"ismpAbbr");
+Q("o41-225","4.1",1,"recall","An \"antipyretic\" drug:",
+ ["Reduces fever","Reduces itching","Prevents seizures","Prevents clots"],0,
+ "Acetaminophen and ibuprofen are antipyretics.",
+ ["","Antipruritic.","Anticonvulsant.","Anticoagulant."],"ismpAbbr");
+Q("o41-226","4.1",1,"recall","\"Tachycardia\" means:",
+ ["Fast heart rate","Slow heart rate","Irregular breathing","High blood pressure"],0,
+ "tachy- = fast. brady- = slow.",
+ ["","Bradycardia.","Not it.","Hypertension."],"ismpAbbr");
+Q("o41-227","4.1",1,"recall","\"Prophylaxis\" means:",
+ ["Prevention","Treatment of an active disease","Diagnosis","Side effect"],0,
+ "Prophylactic drugs prevent disease (e.g., antibiotics before dental work for some patients).",
+ ["","Not prevention.","Not it.","Not it."],"ismpAbbr");
+Q("o41-228","4.1",2,"calc","Prednisone 10 mg: \"3 tabs daily x 2 days, 2 tabs daily x 2 days, then 1 tab daily x 2 days.\" How many tablets?",
+ ["12","6","18","10"],0,
+ "(3 × 2) + (2 × 2) + (1 × 2) = 6 + 4 + 2 = 12.",
+ ["","Counts each step once.","Wrong math.","Wrong math."],"calc");
+Q("o41-229","4.1",2,"calc","Methotrexate 2.5 mg: \"6 tabs PO once weekly.\" How many tablets for 28 days?",
+ ["24","168","6","12"],0,
+ "28 days = 4 weeks. 6 × 4 = 24.",
+ ["","That's daily dosing: dangerous.","One week.","Two weeks."],"calc");
+Q("o41-230","4.1",1,"calc","A buprenorphine patch is changed every 7 days. How many patches for 28 days?",
+ ["4","7","28","2"],0,
+ "28 ÷ 7 = 4.",
+ ["","Wrong.","Daily.","Two weeks."],"calc");
+Q("o41-231","4.1",2,"calc","How many grams of NaCl are in 500 mL of 0.45% sodium chloride?",
+ ["2.25 g","4.5 g","0.45 g","22.5 g"],0,
+ "0.45 g/100 mL × 500 mL = 2.25 g.",
+ ["","That's 0.9%.","Per 100 mL.","Off by 10×."],"calc");
+Q("o41-232","4.1",2,"calc","How many grams of dextrose are in 250 mL of D10W?",
+ ["25 g","10 g","2.5 g","50 g"],0,
+ "10 g/100 mL × 250 mL = 25 g.",
+ ["","Per 100 mL.","Off by 10×.","Double."],"calc");
+Q("o41-233","4.1",2,"calc","Potassium chloride oral solution is 20 mEq/15 mL. How many mL for a 40 mEq dose?",
+ ["30 mL","15 mL","20 mL","40 mL"],0,
+ "40 ÷ 20 = 2 × 15 mL = 30 mL.",
+ ["","Only 20 mEq.","Wrong.","Wrong."],"calc");
+Q("o41-234","4.1",2,"calc","A 150 mL bottle. Sig: \"7.5 mL PO BID.\" What's the days' supply?",
+ ["10 days","20 days","5 days","15 days"],0,
+ "7.5 × 2 = 15 mL a day. 150 ÷ 15 = 10 days.",
+ ["","Counts once a day.","Wrong.","Wrong."],"calc");
+Q("o41-235","4.1",1,"calc","A digoxin Rx is written for 250 mcg. How many mg is that?",
+ ["0.25 mg","2.5 mg","25 mg","0.025 mg"],0,
+ "250 ÷ 1,000 = 0.25 mg.",
+ ["","Off by 10×.","Off by 100×.","Off by 10×."],"calc");
+Q("o41-236","4.1",1,"application","In hospital orders, what time is \"1400\"?",
+ ["2:00 PM","4:00 PM","2:00 AM","12:00 PM"],0,
+ "Subtract 1200 from hours after noon: 1400 − 1200 = 2 PM.",
+ ["","That's 1600.","That's 0200.","That's 1200."],"calc");
+Q("o41-237","4.1",3,"calc","Heparin 25,000 units in 500 mL runs at 20 mL/hr. How many units per hour?",
+ ["1,000 units/hr","500 units/hr","2,000 units/hr","50 units/hr"],0,
+ "25,000 ÷ 500 = 50 units/mL × 20 = 1,000 units/hr.",
+ ["","Wrong math.","Wrong math.","That's per mL."],"calc");
+Q("o41-238","4.1",2,"calc","750 mL runs at 125 mL/hr. How long will it take?",
+ ["6 hours","8 hours","5 hours","4 hours"],0,
+ "750 ÷ 125 = 6 hours.",
+ ["","That's 1,000 mL.","Wrong math.","Wrong math."],"calc");
+Q("o41-239","4.1",1,"calc","How many mg are in 0.5 g?",
+ ["500 mg","50 mg","5 mg","5,000 mg"],0,
+ "1 g = 1,000 mg.",
+ ["","Off by 10×.","Off by 100×.","Off by 10×."],"calc");
+Q("o41-240","4.1",2,"calc","How many mg of epinephrine are in 2 mL of 1:1,000 solution?",
+ ["2 mg","0.2 mg","20 mg","1 mg"],0,
+ "1:1,000 = 1 mg/mL. 2 mL = 2 mg.",
+ ["","That's 1:10,000.","Off by 10×.","That's 1 mL."],"calc");
+Q("o41-241","4.1",1,"application","Translate: \"ii gtts AD tid x 7d.\" (AD is error-prone.)",
+ ["2 drops in the right ear three times a day for 7 days","2 drops in the right eye three times daily","2 drops in the left ear three times a day","2 drops in both ears daily"],0,
+ "AD = right ear (auris dextra). The label should spell it out.",
+ ["","OD is the right eye.","AS is the left ear.","AU is both ears."],"ismpAbbr");
+Q("o41-242","4.1",2,"calc","Sig: \"1 tab PO BID.\" How many tablets for a 90-day supply?",
+ ["180","90","270","60"],0,
+ "2 × 90 = 180.",
+ ["","Once daily.","TID.","30 days."],"calc");
+})();
+
+/* ---- order-4.js ---- */
+/* Domain 4 · Order Entry — equipment, NDC/lot/expiration, returns (4.2–4.4). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 4.2 Administration equipment & supplies */
+Q("o42-201","4.2",2,"application","Which needle gauge has the LARGEST inside diameter?",
+ ["18 gauge","22 gauge","25 gauge","30 gauge"],0,
+ "Higher gauge = thinner needle. 18 G is the widest here.",
+ ["","Thinner.","Thinner.","Thinnest."],"usp");
+Q("o42-202","4.2",2,"calc","A dose of 0.3 mL must be drawn up. Which syringe gives the most accurate measurement?",
+ ["1 mL syringe","3 mL syringe","5 mL syringe","10 mL syringe"],0,
+ "Choose the smallest syringe that holds the volume.",
+ ["","Less accurate.","Less accurate.","Least accurate."],"calc");
+Q("o42-203","4.2",2,"calc","A patient injects 25 units of U-100 insulin from a vial. Which insulin syringe is best?",
+ ["0.3 mL (30-unit)","0.5 mL (50-unit)","1 mL (100-unit)","3 mL hypodermic"],0,
+ "25 units fits in a 30-unit syringe, which has finer markings.",
+ ["","Works but less precise.","Least precise.","Not an insulin syringe."],"calc");
+Q("o42-204","4.2",2,"calc","A 7.5 mL dose is drawn up. Which syringe should be chosen?",
+ ["10 mL","5 mL","3 mL","1 mL"],0,
+ "The smallest syringe that holds the full volume is 10 mL.",
+ ["","Too small.","Too small.","Too small."],"calc");
+Q("o42-205","4.2",2,"application","A peak flow meter is used by patients with asthma to:",
+ ["Measure how fast air can be blown out of the lungs","Deliver medicine","Measure blood oxygen","Measure blood pressure"],0,
+ "Peak expiratory flow helps track asthma control.",
+ ["","Inhalers deliver medicine.","Pulse oximeter.","BP monitor."],"dailymed");
+Q("o42-206","4.2",1,"application","How often should a lancet be used?",
+ ["Once: single use","Up to 10 times","Weekly","Until it's dull"],0,
+ "Reuse increases infection risk and pain.",
+ ["","Not recommended.","Not recommended.","Not recommended."],"cdcHands");
+Q("o42-207","4.2",2,"application","A patient asks for a pill splitter. Which tablet is generally appropriate to split?",
+ ["A scored immediate-release tablet like lisinopril 20 mg","An enteric-coated aspirin","OxyContin","A capsule"],0,
+ "Scored IR tablets can often be split. Coated, ER and capsules usually can't.",
+ ["","Damages the coating.","Dangerous.","Capsules can't be split."],"dailymed");
+Q("o42-208","4.2",2,"application","How should a glass ampule be opened and its contents drawn up?",
+ ["Snap the neck away from you using a guard or gauze, then draw up with a filter needle","Use a regular needle without a filter","Pour it into a cup","Use a vented spike"],0,
+ "Glass particles can fall into the solution. A filter needle removes them.",
+ ["","Risk of glass particles.","Not sterile.","Not for ampules."],"usp");
+Q("o42-209","4.2",1,"recall","What does a Luer-lock syringe do?",
+ ["Screws the needle onto the tip for a secure connection","Prevents IV use","Makes the syringe oral-only","Measures in units"],0,
+ "Luer-lock tips twist on; slip tips push on.",
+ ["","Not its function.","Not its function.","Not its function."],"usp");
+Q("o42-210","4.2",1,"recall","The slanted tip of a needle is called the:",
+ ["Bevel","Hub","Shaft","Plunger"],0,
+ "The hub attaches to the syringe; the shaft is the length.",
+ ["","Attaches to syringe.","The length.","Part of the syringe."],"usp");
+Q("o42-211","4.2",1,"application","When should a sharps container be replaced?",
+ ["When about three-quarters full","When overflowing","Monthly regardless","Never; empty it"],0,
+ "Overfilling causes needlesticks.",
+ ["","Unsafe.","Fill level matters.","Never empty sharps containers."],"cdcHands");
+Q("o42-212","4.2",2,"application","Before each injection with most insulin pens, patients should:",
+ ["Attach a new needle and do a 2-unit \"air shot\" (prime)","Reuse the needle","Shake the pen hard","Remove the cartridge"],0,
+ "Priming removes air and confirms flow. Use a new needle each time.",
+ ["","Infection and dosing risk.","Not for clear insulins.","Not how pens work."],"dailymed");
+Q("o42-213","4.2",2,"application","A bottle of vitamin D drops comes with its own calibrated dropper. What should the parent use?",
+ ["Only the dropper supplied with that product","Any household dropper","A teaspoon","A medicine cup"],0,
+ "Droppers are calibrated to the specific product. Switching devices causes dosing errors.",
+ ["","Different calibration.","Inaccurate.","Inaccurate for small volumes."],"ismpHigh");
+Q("o42-214","4.2",2,"application","A patient uses a home blood pressure monitor and gets high readings. Which supply issue is common?",
+ ["A cuff that is the wrong size for the arm","Using it seated","Using it twice daily","Wearing a short sleeve"],0,
+ "A cuff that's too small reads falsely high.",
+ ["","Proper position.","Fine.","Fine."],"dailymed");
+Q("o42-215","4.2",2,"application","For a thick (viscous) injection, which needle choice is better?",
+ ["A lower gauge (wider) needle","A higher gauge (thinner) needle","An insulin needle","A filter straw"],0,
+ "Viscous liquids flow more easily through a wider bore.",
+ ["","Harder to push.","Too thin.","Not for injection."],"usp");
+Q("o42-216","4.2",2,"calc","A 2.4 mL dose is ordered. Which syringe is best?",
+ ["3 mL","1 mL","10 mL","20 mL"],0,
+ "3 mL is the smallest that holds 2.4 mL.",
+ ["","Too small.","Less precise.","Less precise."],"calc");
+Q("o42-217","4.2",2,"application","Why is a dosing cup a poor choice for a 2.5 mL pediatric dose?",
+ ["Cups are inaccurate for small volumes; an oral syringe is more precise","Cups are too small","Cups can't be cleaned","Cups are only for adults"],0,
+ "Oral syringes marked in mL give the most accurate small doses.",
+ ["","Size isn't the issue.","Not the issue.","Not the issue."],"ismpHigh");
+Q("o42-218","4.2",2,"application","What's the main difference between a vial and an ampule?",
+ ["A vial has a rubber stopper; an ampule is sealed glass that is broken open","Ampules have rubber stoppers","Vials are always single-dose","No difference"],0,
+ "Vials can be single- or multi-dose. Ampules are single-use.",
+ ["","Reversed.","Some are multi-dose.","They differ."],"usp");
+Q("o42-219","4.2",1,"application","Which supply helps a patient remember daily doses?",
+ ["A weekly pill organizer or blister compliance pack","A pill crusher","A lancet","A spacer"],0,
+ "Adherence packaging helps patients track doses.",
+ ["","Not for reminders.","Not related.","For inhalers."],"ismpHigh");
+Q("o42-220","4.2",2,"application","An inhaler without a dose counter is used daily. What's the best way to know when it's empty?",
+ ["Track puffs used against the labeled number","Float it in water","Shake it and guess","Use until it stops"],0,
+ "Floating canisters isn't reliable. Counting or a dose counter is.",
+ ["","Not recommended.","Unreliable.","May spray propellant only."],"dailymed");
+Q("o42-221","4.2",2,"calc","A 0.75 mL IM dose is ordered. Which syringe gives the most accurate measurement?",
+ ["1 mL","3 mL","5 mL","10 mL"],0,
+ "1 mL is the smallest syringe that holds 0.75 mL.",
+ ["","Less precise.","Less precise.","Less precise."],"calc");
+Q("o42-222","4.2",2,"application","A patient using an insulin pen asks where to throw used pen needles at home. What's correct?",
+ ["In a sharps container (or sturdy plastic container), per FDA guidance","In the recycling","Loose in the trash","Down the toilet"],0,
+ "Pen needles are sharps.",
+ ["","Never.","Risk of injury.","Never."],"cdcHands");
+Q("o42-223","4.2",2,"application","Why are oral syringes often amber or purple with \"oral use only\" printed on them?",
+ ["To set them apart from IV syringes and prevent wrong-route errors","For light protection only","To show they're sterile","For decoration"],0,
+ "Distinct color and labeling, plus non-Luer tips, prevent oral liquids from going IV.",
+ ["","Not the main reason.","Not the meaning.","Not the reason."],"ismpHigh");
+Q("o42-224","4.2",1,"recall","What does a glucometer measure?",
+ ["Blood glucose","Blood pressure","Cholesterol","Peak airflow"],0,
+ "Used with matching test strips and lancets.",
+ ["","BP monitor.","Lipid panel.","Peak flow meter."],"dailymed");
+Q("o42-225","4.2",2,"application","Which device turns liquid medicine into a mist breathed in through a mask or mouthpiece over several minutes?",
+ ["Nebulizer","Metered-dose inhaler","Dry powder inhaler","Spacer"],0,
+ "Nebulizers are useful for young children and patients who can't use inhalers.",
+ ["","Quick puffs.","Powder.","Attaches to an MDI."],"dailymed");
+
+/* 4.3 Lot numbers, expiration dates, NDCs */
+Q("o43-201","4.3",2,"recall","Which three configurations can a 10-digit NDC have?",
+ ["4-4-2, 5-3-2 and 5-4-1","3-3-4, 4-3-3 and 5-5-0","2-4-4 only","6-2-2 and 3-5-2"],0,
+ "Labeler-product-package. HIPAA billing pads them to 11 digits (5-4-2).",
+ ["","Not valid.","Not valid.","Not valid."],"ndc");
+Q("o43-202","4.3",2,"calc","Convert NDC 1234-5678-90 (4-4-2) to the 11-digit format.",
+ ["01234-5678-90","12340-5678-90","1234-05678-90","1234-5678-090"],0,
+ "Add a leading zero to the 4-digit labeler segment.",
+ ["","Zero in the wrong place.","Pads the wrong segment.","Pads the wrong segment."],"ndc");
+Q("o43-203","4.3",2,"calc","Convert NDC 12345-6789-1 (5-4-1) to the 11-digit format.",
+ ["12345-6789-01","012345-6789-1","12345-06789-1","12345-6789-10"],0,
+ "Add a leading zero to the 1-digit package segment.",
+ ["","Pads the wrong segment.","Pads the wrong segment.","Zero in the wrong place."],"ndc");
+Q("o43-204","4.3",3,"calc","The 11-digit NDC 00093-0058-01 started as a 10-digit 4-4-2 code. What was the original?",
+ ["0093-0058-01","00093-058-01","00093-0058-1","093-0058-01"],0,
+ "The padded zero was the first digit of the labeler segment.",
+ ["","Wrong segment.","Wrong segment.","Removes too much."],"ndc");
+Q("o43-205","4.3",2,"application","A stock bottle has an exact expiration of \"2028-05-15.\" Through what date can it be used?",
+ ["May 15, 2028","May 31, 2028","May 1, 2028","April 30, 2028"],0,
+ "When a day is given, it expires on that date. Month/year only means the last day of the month.",
+ ["","Only for month/year.","Too early.","Too early."],"ndc");
+Q("o43-206","4.3",2,"application","A stock bottle expires in 4 months. A 90-day supply is dispensed. What's the latest beyond-use date on the label?",
+ ["No later than the manufacturer's expiration date","One year from today","Two years from today","No date needed"],0,
+ "A BUD can't be later than the stock's expiration date. Many states default to 1 year or the expiration date, whichever is earlier.",
+ ["","Exceeds expiration.","Exceeds expiration.","Required."],"ndc");
+Q("o43-207","4.3",2,"recall","Federal law (NCVIA) requires a vaccine provider to record:",
+ ["Vaccine manufacturer and lot number, date given, administrator, and VIS edition date","Only the patient's name","Only the vaccine name","Only the NDC"],0,
+ "This allows tracing if there is a safety issue or recall.",
+ ["","Not enough.","Not enough.","Not enough."],"cdcAdmin");
+Q("o43-208","4.3",2,"application","A pharmacy switches from one manufacturer's generic atorvastatin to another. Which NDC segment changes?",
+ ["The labeler code (and usually the others too)","Only the package code","Nothing","Only the expiration date"],0,
+ "A different company has its own labeler code. Patients may notice a new tablet appearance.",
+ ["","Different company.","It changes.","Not part of the NDC."],"ndc");
+Q("o43-209","4.3",2,"application","Why must the NDC billed to insurance match the product actually dispensed?",
+ ["Billing a different NDC is inaccurate and can be treated as fraud in an audit","It doesn't matter","Only for C-II drugs","Only for brand drugs"],0,
+ "Audits compare purchase records with claims.",
+ ["","It matters.","Applies to all.","Applies to all."],"ndc");
+Q("o43-210","4.3",1,"application","What's encoded in the linear (UPC) barcode on most prescription stock bottles?",
+ ["The NDC","The patient's name","The pharmacy's DEA number","The price"],0,
+ "Scanning this barcode confirms the right product during filling.",
+ ["","Not on stock bottles.","Not on stock bottles.","Not encoded."],"ndc");
+Q("o43-211","4.3",2,"scenario","A patient says the refill tablets look different. The NDC on the vial differs from last time. What's the likely explanation?",
+ ["A different manufacturer's generic; the pharmacist confirms and counsels","A dispensing error for sure","The drug was recalled","The patient is confused"],0,
+ "Generic suppliers change, but the pharmacist must confirm before reassuring the patient.",
+ ["","Possible, but must verify.","Not necessarily.","Take it seriously."],"ndc");
+Q("o43-212","4.3",2,"calc","Pharmacy policy pulls items within 90 days of expiration. On February 10, 2027, which item should be pulled?",
+ ["EXP 03/2027","EXP 12/2027","EXP 08/2027","EXP 06/2028"],0,
+ "03/2027 expires March 31, 2027, within 90 days of February 10.",
+ ["","Not within 90 days.","Not within 90 days.","Not within 90 days."],"calc");
+Q("o43-213","4.3",2,"application","An opened insulin vial has a manufacturer's expiration of 10/2027 and was opened 30 days ago (28-day in-use limit). Can it be used?",
+ ["No: the in-use limit is reached, even though the printed expiration is later","Yes, until 10/2027","Yes, if refrigerated","Only for one more week"],0,
+ "Use the earlier of the in-use date or the expiration date.",
+ ["","Ignores in-use limit.","Not after the in-use limit.","Not allowed."],"dailymed");
+Q("o43-214","4.3",2,"recall","A repackager puts medication into unit-dose packaging. Whose labeler code is on the new package's NDC?",
+ ["The repackager's","The original manufacturer's","The pharmacy's","No NDC is used"],0,
+ "Repackagers list products under their own labeler code.",
+ ["","Changes to repackager.","Pharmacies don't have labeler codes for dispensing.","An NDC is assigned."],"ndc");
+Q("o43-215","4.3",2,"recall","Do compounded prescriptions made in a pharmacy have an NDC?",
+ ["Generally no: patient-specific compounds aren't listed in the NDC directory","Always","Only if sterile","Only if refrigerated"],0,
+ "Billing compounds usually lists the NDCs of the ingredients.",
+ ["","Not listed.","Not listed.","Not listed."],"ndc");
+Q("o43-216","4.3",3,"recall","Does having an NDC mean a drug is FDA-approved?",
+ ["No: being listed in the NDC Directory doesn't mean FDA approval","Yes, always","Only for generics","Only for OTC drugs"],0,
+ "FDA states that an NDC number doesn't denote approval.",
+ ["","Not always.","Not the rule.","Not the rule."],"ndc");
+Q("o43-217","4.3",2,"application","During a recall, how is the lot number used?",
+ ["To identify the exact batch affected so only those units are pulled","To identify the patient","To set the price","To calculate days' supply"],0,
+ "Lot numbers trace a specific manufacturing batch.",
+ ["","Not the use.","Not the use.","Not the use."],"recalls");
+Q("o43-218","4.3",2,"calc","Which NDC is properly written in the 11-digit HIPAA format?",
+ ["00378-0123-01","378-0123-01","0378-123-01","00378-123-001"],0,
+ "11-digit format is 5-4-2.",
+ ["","Too short.","10-digit.","Wrong segments."],"ndc");
+Q("o43-219","4.3",1,"application","Where is the official FDA listing of NDCs found?",
+ ["The FDA NDC Directory","The Orange Book","The DEA website","The CMS website"],0,
+ "The Orange Book lists therapeutic equivalence, not all NDCs.",
+ ["","For equivalence.","Not for NDCs.","Not the official list."],"ndc");
+Q("o43-220","4.3",2,"application","Two products have different lot numbers but the same NDC. What's different?",
+ ["The manufacturing batch","The drug","The strength","The package size"],0,
+ "Same NDC = same product and package. The lot identifies the batch.",
+ ["","Same NDC = same drug.","Same strength.","Same package."],"ndc");
+Q("o43-221","4.3",1,"recall","The middle (product) segment of an NDC identifies:",
+ ["Strength, dosage form and formulation","The manufacturer","The package size","The lot"],0,
+ "Labeler – product – package.",
+ ["","First segment.","Third segment.","Not part of the NDC."],"ndc");
+Q("o43-222","4.3",2,"application","A technician finds a bottle with no lot number or expiration date visible. What should happen?",
+ ["Don't use it; quarantine it and ask the pharmacist","Use it if the tablets look fine","Write in a date","Throw it away without telling anyone"],0,
+ "Without lot and expiration, the product can't be traced or confirmed in date.",
+ ["","Can't confirm.","Falsifying.","Should be reported."],"dscsa");
+Q("o43-223","4.3",2,"application","When filling from a stock bottle, why does the technician record or scan the NDC?",
+ ["To confirm the right product and support billing and tracing","To check the patient's age","To check the DEA number","To find the price only"],0,
+ "Scanning the NDC is a key accuracy check.",
+ ["","Not related.","Not related.","Not the main purpose."],"ndc");
+Q("o43-224","4.3",2,"calc","An item says \"EXP 11/2027.\" A technician finds it on December 1, 2027. What should happen?",
+ ["Remove it: it expired November 30, 2027","Keep it until 11/2028","Use it until end of December","Sell at discount"],0,
+ "Month/year means the last day of that month.",
+ ["","Not how dates work.","Already expired.","Expired drugs can't be sold."],"calc");
+
+/* 4.4 Returns */
+Q("o44-201","4.4",2,"application","Why must the insurance claim be reversed when an unclaimed Rx is returned to stock?",
+ ["Billing for medication the patient never received is improper and can be fraud","To change the price","Only for C-II drugs","It's optional"],0,
+ "Payer contracts usually require reversal within a set time.",
+ ["","Not the reason.","Applies to all.","Required."],"ndc");
+Q("o44-202","4.4",2,"application","When returning an unclaimed Rx to stock, what should be done with the tablets?",
+ ["Keep them in the labeled vial with lot and expiration info; don't pour them back into the stock bottle","Pour them back into the stock bottle","Mix with a different lot","Throw them away"],0,
+ "Mixing lots or expiration dates in a stock bottle breaks traceability.",
+ ["","Mixes lots.","Mixes lots.","Wasteful if still usable."],"recalls");
+Q("o44-203","4.4",2,"application","How should patient labels on returned-to-stock vials be handled when the vials are later disposed of?",
+ ["Remove or destroy patient information to protect PHI","Toss them in regular trash with the label","Give them to the next patient","Recycle them as is"],0,
+ "HIPAA requires protecting PHI, including on vial labels.",
+ ["","PHI exposure.","Not appropriate.","PHI exposure."],"hipaa");
+Q("o44-204","4.4",2,"application","Can opened, partial bottles be sent to a reverse distributor?",
+ ["Often yes, for partial credit depending on the manufacturer's return policy","Never","Only if full","Only C-II"],0,
+ "Return policies vary by manufacturer.",
+ ["","Often allowed.","Partials often accepted.","Not limited."],"recalls");
+Q("o44-205","4.4",2,"application","Refrigerated products are often not returnable for credit. Why?",
+ ["The pharmacy usually can't prove the cold chain was kept","They never expire","They're always controlled","Reverse distributors don't take any returns"],0,
+ "Many manufacturers won't credit temperature-sensitive returns.",
+ ["","They expire.","Not controlled.","They do take returns."],"recalls");
+Q("o44-206","4.4",2,"calc","A reverse distributor reports $400 in credit and charges an 8% service fee. What's the net credit?",
+ ["$368","$392","$432","$320"],0,
+ "8% of $400 = $32. $400 − $32 = $368.",
+ ["","Used 2%.","Added the fee.","Used 20%."],"calc");
+Q("o44-207","4.4",2,"application","In a hospital, unused unit-dose meds come back from a nursing unit. When may they be restocked?",
+ ["When packaging is intact, properly labeled and storage conditions were maintained","Always","Never","Only if the patient died"],0,
+ "Sealed unit doses can be reused if integrity and storage are verified.",
+ ["","Not always.","Often allowed.","Not relevant."],"usp");
+Q("o44-208","4.4",2,"application","A pharmacy has slow-moving stock that will expire before use. What's a good step?",
+ ["Return it for credit while still eligible, or transfer it per policy","Leave it to expire","Dispense it to anyone","Throw it away now"],0,
+ "Managing dead stock saves money.",
+ ["","Wasteful.","Inappropriate.","Wasteful."],"recalls");
+Q("o44-209","4.4",3,"application","An unclaimed alprazolam Rx is returned to stock. What else must happen?",
+ ["Reverse the claim and update the controlled-substance records so inventory matches","Nothing","Mail it to DEA","File a Form 106"],0,
+ "CS records must reflect the return to inventory.",
+ ["","Records must match.","Not needed.","Not a loss."],"cfr1304");
+Q("o44-210","4.4",2,"application","A returned C-II prescription is returned to stock. What's correct?",
+ ["Reverse the claim and update C-II records so the perpetual count and dispensing records match","Destroy it","Give it to another patient","Leave it in the will-call bin"],0,
+ "C-II returns must be documented accurately.",
+ ["","Not needed if returned properly.","Not allowed.","Must be addressed."],"cfr1304");
+Q("o44-211","4.4",1,"application","Which product is a candidate for return to the wholesaler for credit?",
+ ["An unopened, in-date bottle shipped in error","A bottle returned by a patient","An opened insulin vial","An expired C-II"],0,
+ "Mis-shipments are returned to the wholesaler within its window.",
+ ["","Patient returns aren't resold.","Not returnable.","Goes to a reverse distributor."],"recalls");
+Q("o44-212","4.4",2,"application","Expired product that can't be returned for credit should be:",
+ ["Segregated and disposed of through proper waste channels (Subpart P if hazardous)","Dispensed","Sold at discount","Flushed"],0,
+ "Expired, non-creditable products are waste.",
+ ["","Illegal.","Illegal.","Usually not allowed."],"epa");
+Q("o44-213","4.4",2,"application","How are expired C-III–V drugs transferred to a reverse distributor?",
+ ["With a record such as an invoice listing the drug, strength, quantity and date","With DEA Form 222","With Form 106","No record needed"],0,
+ "C-III–V transfers are documented with invoice-type records.",
+ ["","For C-II.","For theft/loss.","Records are required."],"cfr1304");
+Q("o44-214","4.4",2,"recall","Which form is used when a reverse distributor receives C-II drugs from a pharmacy?",
+ ["DEA Form 222 (or CSOS) issued by the reverse distributor","DEA Form 41","DEA Form 106","No form"],0,
+ "The receiving registrant issues the 222.",
+ ["","For destruction.","For loss.","Required."],"cfr1305");
+Q("o44-215","4.4",2,"application","A patient returns an unopened box of an OTC cold medicine from their home. Can it be put back on the pharmacy shelf?",
+ ["Depends on store policy; prescription drugs that left the pharmacy generally can't go back to stock","Always","Never for any reason","Only if refrigerated"],0,
+ "Integrity can't be verified once a drug leaves the pharmacy. Rx returns are generally not restocked.",
+ ["","Not always.","Policy varies for OTC.","Not related."],"recalls");
+Q("o44-216","4.4",2,"application","Why does a pharmacy keep a record of all reverse distributor shipments?",
+ ["To track credits owed and support inventory and controlled-substance records","For marketing","Only to satisfy HIPAA","It isn't necessary"],0,
+ "Records reconcile credits and CS inventory.",
+ ["","Not marketing.","Not HIPAA.","Necessary."],"recalls");
+Q("o44-217","4.4",2,"application","Will-call bins are checked weekly. Rxs older than the pharmacy's limit (e.g., 10–14 days) should be:",
+ ["Reversed and returned to stock per policy","Left indefinitely","Thrown away","Mailed to the patient"],0,
+ "Return-to-stock policies and payer rules set the timeframe.",
+ ["","Billing problem.","Wasteful.","Not policy."],"recalls");
+Q("o44-218","4.4",2,"application","A tote from the wholesaler has a broken bottle. What should be done?",
+ ["Document it and request a credit from the wholesaler within its claim window","Put it on the shelf","Throw it away without notice","Dispense the intact tablets"],0,
+ "Damaged shipments are reported promptly.",
+ ["","Unsafe.","Loses credit.","Unsafe."],"recalls");
+Q("o44-219","4.4",2,"application","Under DSCSA, returning saleable product to a wholesaler:",
+ ["Goes back to the trading partner it was bought from, with proper documentation","Can be sold to any buyer","Needs DEA approval","Isn't allowed"],0,
+ "DSCSA governs saleable returns between trading partners.",
+ ["","Not allowed.","Not DEA.","It's allowed."],"dscsa");
+Q("o44-220","4.4",2,"application","A patient picks up only part of a partially filled Rx (an \"owe\"). Days later the patient says they don't want the rest. What's correct?",
+ ["Reverse or adjust the claim for the quantity not dispensed","Bill the full amount anyway","Give the rest to another patient","Nothing"],0,
+ "Only bill for what was dispensed.",
+ ["","Improper.","Improper.","Billing must be fixed."],"ndc");
+Q("o44-221","4.4",2,"application","Expired products in a hospital are moved to a separate \"Do not use\" area. Why?",
+ ["To keep them from being dispensed while awaiting return or disposal","To save shelf space only","Because they're controlled","To sell later"],0,
+ "Segregation prevents accidental use.",
+ ["","Safety is the reason.","Not always.","Not allowed."],"recalls");
+Q("o44-222","4.4",2,"calc","A pharmacy returns 12 expired bottles. Each costs $25, and the manufacturer credits 50% of cost. What's the credit?",
+ ["$150","$300","$600","$75"],0,
+ "12 × $25 = $300 × 50% = $150.",
+ ["","Full cost.","Double.","25%."],"calc");
+Q("o44-223","4.4",2,"application","Which item belongs in the reverse distributor box?",
+ ["Expired, unopened manufacturer bottles eligible for credit","A patient's returned medicine from home","A used syringe","A broken HD bottle"],0,
+ "Reverse distributors handle creditable pharmacy stock.",
+ ["","Not pharmacy inventory.","Sharps container.","HD spill waste."],"recalls");
+Q("o44-224","4.4",2,"application","A will-call Rx for an antibiotic suspension was reconstituted but never picked up. Can it return to stock?",
+ ["No: once reconstituted it has a short BUD and can't be returned","Yes, always","Yes, if refrigerated","Yes, after 1 week"],0,
+ "Reconstituted products can't go back into inventory.",
+ ["","Not reusable.","Still not reusable.","Not reusable."],"recalls");
 })();
 
 /* ---- safety-1.js ---- */
@@ -2318,4 +3771,500 @@ Q("s36-106","3.6",2,"scenario","A patient coughs repeatedly onto the counter at 
  ["Clean and disinfect the counter per pharmacy procedure and perform hand hygiene","Ignore it","Spray air freshener","Only wipe with a dry cloth"],0,
  "Cleaning shared surfaces reduces the spread of infection.",
  ["","Infection risk.","Doesn't disinfect.","Insufficient."],"cdcHands");
+})();
+
+/* ---- safety-4.js ---- */
+/* Domain 3 · Patient Safety & QA — application/scenario set A (3.1–3.3). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 3.1 High-alert & LASA */
+Q("s31-201","3.1",3,"scenario","An Rx for busPIRone 15 mg BID is filled with buPROPion 150 mg. Which risk is MOST concerning for this patient?",
+ ["Seizures and insomnia from an unintended drug","Hypoglycemia","Hyperkalemia","Bleeding"],0,
+ "Bupropion lowers the seizure threshold. buPROPion/busPIRone is on ISMP's Tall Man list.",
+ ["","Not a bupropion effect.","Not a bupropion effect.","Not a bupropion effect."],"tallman");
+Q("s31-202","3.1",3,"scenario","A patient with epilepsy receives lamiVUDine instead of lamoTRIgine. What is the main danger?",
+ ["Loss of seizure control, because she got an HIV/hepatitis B antiviral instead","Hypertension","Sedation only","No danger; they are equivalent"],0,
+ "lamoTRIgine/lamiVUDine is a Tall Man pair. Missing anticonvulsant doses can cause breakthrough seizures.",
+ ["","Not the main issue.","Not the main issue.","Very different drugs."],"tallman");
+Q("s31-203","3.1",2,"application","Why are HumaLOG and HumuLIN a dangerous mix-up?",
+ ["HumaLOG is rapid-acting insulin lispro; HumuLIN is human insulin (regular or NPH) with different timing","They are the same insulin","One is oral","One is a GLP-1 agonist"],0,
+ "Different onset and duration can cause hypoglycemia or hyperglycemia.",
+ ["","Different products.","Both are injectable.","Both are insulins."],"tallman");
+Q("s31-204","3.1",2,"recall","Which is the correct Tall Man lettering for this pair?",
+ ["ALPRAZolam / LORazepam","alprazolam / lorazepam","ALPrazolam / LORAZepam","alPRAZOLAM / loRAZEPAM"],0,
+ "ISMP's list uses ALPRAZolam and LORazepam to highlight the different parts.",
+ ["","No emphasis.","Not ISMP's format.","Not ISMP's format."],"tallman");
+Q("s31-205","3.1",2,"recall","Which Tall Man pair from ISMP's list involves two diabetes drugs?",
+ ["sAXagliptin / SITagliptin","traMADol / traZODone","buPROPion / busPIRone","tiZANidine / tiaGABine"],0,
+ "Both are DPP-4 inhibitors with different doses (saxagliptin 2.5–5 mg; sitagliptin 25–100 mg).",
+ ["","Analgesic / antidepressant.","Antidepressant / anxiolytic.","Muscle relaxant / anticonvulsant."],"tallman");
+Q("s31-206","3.1",3,"scenario","An Rx for tiZANidine 4 mg is filled with tiaGABine 4 mg. What does the patient get?",
+ ["An anticonvulsant instead of a muscle relaxant","A stronger muscle relaxant","An opioid","The same drug"],0,
+ "Tiagabine (Gabitril) is an anticonvulsant. Wrong-drug errors from LASA names are why Tall Man letters exist.",
+ ["","Not a muscle relaxant.","Not an opioid.","Different drugs."],"tallman");
+Q("s31-207","3.1",2,"recall","Which classic LASA trio has long been on ISMP's confused names list?",
+ ["Zantac / Xanax / Zyrtec","Lipitor / Plavix / Synthroid","Norvasc / Coreg / Lasix","Keflex / Cipro / Bactrim"],0,
+ "These brand names look and sound similar, especially handwritten or by phone.",
+ ["","Not similar names.","Not similar names.","Not similar names."],"ismpLasa");
+Q("s31-208","3.1",3,"recall","The antidepressant Brintellix was renamed Trintellix in 2016. Why?",
+ ["Its name was confused with the antiplatelet Brilinta","It changed ingredients","It became generic","A trademark dispute only"],0,
+ "FDA approved the name change after reports of mix-ups between Brintellix (vortioxetine) and Brilinta (ticagrelor).",
+ ["","Same drug.","Not the reason.","The reason was LASA errors."],"ismpLasa");
+Q("s31-209","3.1",3,"recall","Kapidex (dexlansoprazole) was renamed Dexilant because it was confused with:",
+ ["Casodex (bicalutamide), a prostate cancer drug","Kapvay","Keppra","Kenalog"],0,
+ "Brand name changes after market launch are one way FDA handles LASA errors.",
+ ["","Not the cited pair.","Not the cited pair.","Not the cited pair."],"ismpLasa");
+Q("s31-210","3.1",2,"recall","Which drug group is on ISMP's high-alert list for community/ambulatory settings?",
+ ["Oral chemotherapy agents","Oral antihistamines","Vitamins","Topical antifungals"],0,
+ "ISMP's community list includes oral chemotherapy, insulin, opioids, anticoagulants, and more.",
+ ["","Low risk.","Low risk.","Low risk."],"ismpHigh");
+Q("s31-211","3.1",3,"application","Why does ISMP recommend a \"Warning: Paralyzing agent\" label on neuromuscular blockers like vecuronium?",
+ ["They stop breathing; giving one by mistake to a patient who isn't ventilated is fatal","They cause rash","They're controlled","They're light-sensitive"],0,
+ "Neuromuscular blockers are high-alert. Labels and segregated storage are key safeguards.",
+ ["","Not the reason.","They aren't controlled.","Not the reason."],"ismpHigh");
+Q("s31-212","3.1",2,"application","Which safety practice helps most for concentrated potassium chloride injection?",
+ ["Remove it from patient-care unit stock and use premixed bags","Store it next to sodium chloride","Allow nurses to dilute at the bedside","Stock larger vials"],0,
+ "Removing concentrated electrolytes from floor stock is a classic high-alert safeguard.",
+ ["","Increases mix-up risk.","Increases risk.","Increases risk."],"ismpHigh");
+Q("s31-213","3.1",3,"scenario","A methotrexate Rx reads \"2.5 mg, take 4 tabs daily\" for rheumatoid arthritis. What's the safest step?",
+ ["Have the pharmacist confirm with the prescriber; RA dosing is almost always WEEKLY","Fill as written","Change it to weekly yourself","Give half the quantity"],0,
+ "Daily instead of weekly methotrexate dosing has caused deaths. ISMP recommends weekly default and verifying indication.",
+ ["","Likely a fatal error.","Technicians can't change sigs.","Doesn't fix it."],"ismpHigh");
+Q("s31-214","3.1",3,"scenario","A fentanyl patch Rx arrives for a patient whose profile shows no opioid use. Why is this a red flag?",
+ ["Fentanyl patches are only for opioid-tolerant patients; opioid-naive use can cause fatal breathing problems","Patches only come in one strength","Fentanyl isn't an opioid","No concern"],0,
+ "The boxed warning limits transdermal fentanyl to opioid-tolerant patients.",
+ ["","Several strengths exist.","It is an opioid.","A major concern."],"ismpHigh");
+Q("s31-215","3.1",2,"application","Why do ISMP's Tall Man letters capitalize part of a drug name (predniSONE / prednisoLONE)?",
+ ["To draw attention to the letters that differ","To show the brand name","To show the generic","To show the strength"],0,
+ "Tall Man letters help the eye catch the difference in look-alike names.",
+ ["","Not the purpose.","Not the purpose.","Not the purpose."],"tallman");
+Q("s31-216","3.1",3,"scenario","Morphine 2 mg is ordered, but hydromorphone 2 mg is pulled. Why is this mix-up especially dangerous?",
+ ["Hydromorphone is several times more potent than morphine, so it can cause overdose","Morphine is more potent","They're equal","Neither is an opioid"],0,
+ "HYDROmorphone vs. morphine mix-ups have caused fatal overdoses.",
+ ["","Hydromorphone is more potent.","Not equal.","Both are opioids."],"tallman");
+Q("s31-217","3.1",3,"scenario","An Rx reads \"oxyCODONE 10 mg q12h.\" The technician pulls OxyCONTIN 10 mg. What's the issue?",
+ ["IR vs. ER: the formulation differs, so the dose and timing may be wrong","None; same drug, same strength","OxyContin is weaker","OxyContin isn't controlled"],0,
+ "oxyCODONE/OxyCONTIN is on ISMP's Tall Man list. The pharmacist must clarify whether ER was meant.",
+ ["","Different release.","Not the issue.","It is C-II."],"tallman");
+Q("s31-218","3.1",2,"recall","What is the BEST reason for \"name alert\" shelf labels?",
+ ["To warn staff about LASA products stored nearby","To mark sale items","To mark refrigerated drugs","To mark C-II drugs"],0,
+ "Shelf alerts are a low-tech LASA safeguard, paired with separation and barcode scanning.",
+ ["","Not the use.","Not the use.","Not the use."],"ismpLasa");
+Q("s31-219","3.1",2,"recall","Which shows the insulin pair NovoLog/NovoLin in correct ISMP Tall Man lettering?",
+ ["NovoLOG / NovoLIN","Novolog / Novolin","NOVOlog / NOVOlin","novoLog / novoLin"],0,
+ "ISMP uses NovoLOG and NovoLIN, emphasizing the parts that differ.",
+ ["","No emphasis.","Emphasizes the identical part.","Not ISMP's format."],"tallman");
+Q("s31-220","3.1",3,"application","Insulin products are high-alert in a pharmacy. Which practice adds the MOST safety?",
+ ["Scanning the barcode of every insulin product and storing different types apart","Storing all insulins together alphabetically","Picking by box color","Relying on memory"],0,
+ "Insulin boxes look alike. Barcode checks and segregation catch selection errors.",
+ ["","Increases mix-ups.","Colors vary and mislead.","Unreliable."],"ismpHigh");
+
+/* 3.2 Error prevention */
+Q("s32-201","3.2",2,"application","How should liquid medicine doses be shown on prescription labels, per ISMP and NCPDP?",
+ ["In mL only, using leading zeros and no trailing zeros","In teaspoons","In both teaspoons and tablespoons","In drams"],0,
+ "Metric-only dosing (mL) avoids teaspoon/tablespoon mix-ups. Pair it with an oral syringe or cup marked in mL.",
+ ["","Leads to errors.","Leads to errors.","Obsolete."],"ismpAbbr");
+Q("s32-202","3.2",2,"application","Which is the safest way to write a large dose?",
+ ["100,000 units","100000 units","100000U","1 lakh units"],0,
+ "ISMP recommends commas for numbers of 1,000 and above so zeros are easy to count.",
+ ["","Hard to count zeros.","\"U\" is on the Do Not Use list.","Not a standard form."],"ismpAbbr");
+Q("s32-203","3.2",2,"recall","What should replace the abbreviation \"cc\"?",
+ ["mL","cm","ml/kg","cu"],0,
+ "\"cc\" can be mistaken for \"U\" (units) when handwritten. ISMP recommends mL.",
+ ["","Not a volume.","Not equivalent.","Not standard."],"ismpAbbr");
+Q("s32-204","3.2",2,"recall","ISMP recommends writing out \"left ear,\" \"right ear\" and \"both ears\" instead of:",
+ ["AS, AD, AU","OS, OD, OU only","PO, PR","IM, IV"],0,
+ "AS/AD/AU can be mistaken for OS/OD/OU (eyes) and each other.",
+ ["","Eye abbreviations are also error-prone, but the question is about ears.","Routes, not ears.","Routes, not ears."],"ismpAbbr");
+Q("s32-205","3.2",3,"application","Why does ISMP discourage drug-name abbreviations such as \"MTX\" or \"HCT\"?",
+ ["They can stand for more than one drug (methotrexate or mitoxantrone; hydrocortisone or hydrochlorothiazide)","They are always used for controlled drugs","They are too long","They violate HIPAA"],0,
+ "Abbreviated drug names are on ISMP's error-prone list.",
+ ["","Not related.","Not related.","Not related."],"ismpAbbr");
+Q("s32-206","3.2",2,"application","Which written dose follows ISMP spacing guidance?",
+ ["10 mg","10mg","10 MG.","10m.g."],0,
+ "Put a space between the number and the unit so they don't run together.",
+ ["","Number and unit can blur (\"10mg\" can look like \"100 g\").","Periods and caps add confusion.","Not standard."],"ismpAbbr");
+Q("s32-207","3.2",2,"application","Which pickup practice catches errors before the patient leaves?",
+ ["Opening the bag and showing the medication while confirming the name and use","Handing the bag over quickly","Skipping the counseling offer","Only scanning the bag tag"],0,
+ "Show-and-tell at pickup lets the patient spot a wrong drug, especially on refills that \"look different.\"",
+ ["","Misses errors.","Misses errors.","Doesn't check contents."],"ismpHigh");
+Q("s32-208","3.2",2,"recall","For pediatric patients, how should weight be recorded?",
+ ["In kilograms only","In pounds","In pounds and ounces","Estimated by age"],0,
+ "Weight-based doses use mg/kg. Recording in kg removes a conversion step that causes double-dosing.",
+ ["","Conversion errors.","Conversion errors.","Inaccurate."],"ismpHigh");
+Q("s32-209","3.2",2,"application","What's the main safety value of a \"no-interruption zone\" around the filling station?",
+ ["It reduces distractions, a major cause of dispensing errors","It speeds up phone answering","It's a legal requirement in every state","It improves sales"],0,
+ "Interruptions are strongly linked to errors.",
+ ["","Not the goal.","Not universal law.","Not the goal."],"ismpHigh");
+Q("s32-210","3.2",2,"application","Why are pill images shown on screen at verification?",
+ ["The pharmacist can compare the dispensed tablets to the expected appearance","To decorate the label","For marketing","To replace barcode scanning"],0,
+ "Visual checks add another layer, especially for look-alike tablets.",
+ ["","Not the purpose.","Not the purpose.","An addition, not a replacement."],"ismpHigh");
+Q("s32-211","3.2",1,"application","An auxiliary label \"For external use only\" belongs on which product?",
+ ["Clotrimazole cream","Amoxicillin capsules","Ondansetron ODT","Metformin tablets"],0,
+ "Topical products get this label to prevent swallowing.",
+ ["","Oral.","Oral.","Oral."],"ismpAbbr");
+Q("s32-212","3.2",2,"application","What is the \"teach-back\" method?",
+ ["Asking patients to explain in their own words how to take the medicine","Reading the label aloud to them","Giving a printout only","Having the technician repeat the sig"],0,
+ "Teach-back confirms the patient understands. The pharmacist uses it during counseling.",
+ ["","Doesn't confirm understanding.","Doesn't confirm understanding.","The patient should explain it."],"ismpHigh");
+Q("s32-213","3.2",2,"recall","What are the classic \"five rights\" of medication use?",
+ ["Right patient, drug, dose, route and time","Right price, pharmacy, insurer, label, bag","Right bottle, cap, label, bag, receipt","Right doctor, nurse, pharmacist, tech, patient"],0,
+ "These are the basic checks behind most error-prevention steps.",
+ ["","Not safety checks.","Not safety checks.","Not the rights."],"ismpHigh");
+Q("s32-214","3.2",2,"application","Why do hospitals use standardized drug concentrations (e.g., one heparin drip concentration)?",
+ ["They reduce calculation and selection errors","They lower drug costs only","They're required by DEA","They avoid labeling"],0,
+ "Fewer concentrations mean fewer chances to pick or calculate wrong.",
+ ["","Safety is the main purpose.","Not a DEA rule.","Labels are still required."],"ismpHigh");
+Q("s32-215","3.2",2,"application","Two patients named Maria Lopez use the same pharmacy. What's the best way to prevent mix-ups?",
+ ["Always confirm two identifiers, such as date of birth and address, and add a profile alert","Only ask the first name","Use the phone number they give","Look at their face"],0,
+ "Name alerts and two identifiers prevent wrong-patient errors.",
+ ["","Not enough.","Not enough alone.","Not reliable."],"tjc");
+Q("s32-216","3.2",3,"application","At final verification, the pharmacist compares the filled product to the original Rx image rather than only the typed label. Why?",
+ ["Typing (data-entry) errors on the label would otherwise be copied into the check","It's faster","It's required for C-V only","It isn't necessary"],0,
+ "Checking against the source catches transcription errors.",
+ ["","Safety, not speed.","Applies to all Rxs.","It is necessary."],"ismpHigh");
+Q("s32-217","3.2",2,"application","In a hospital, why should overrides on automated dispensing cabinets be limited?",
+ ["Overrides skip pharmacist review of the order","Overrides cost money","Overrides break the cabinet","Overrides are illegal"],0,
+ "Overrides are for emergencies. Frequent use bypasses order verification.",
+ ["","Safety is the issue.","Not the issue.","Not illegal."],"ismpHigh");
+Q("s32-218","3.2",2,"application","Which is an example of a checklist used to prevent errors?",
+ ["A step-by-step verification list for compounded preparations","A staff schedule","A price list","A delivery route"],0,
+ "Checklists standardize critical steps.",
+ ["","Not a safety tool.","Not a safety tool.","Not a safety tool."],"ismpHigh");
+Q("s32-219","3.2",2,"application","Why should pharmacies limit the number of strengths of a high-alert drug they stock?",
+ ["Fewer strengths means fewer chances to pick the wrong one","To increase sales","Because DEA requires it","To avoid recalls"],0,
+ "Limiting choices is a simple error-reduction strategy.",
+ ["","Not the reason.","Not a DEA rule.","Not the reason."],"ismpHigh");
+Q("s32-220","3.2",3,"application","Which strategy is ranked MOST effective in the error-prevention hierarchy?",
+ ["Forcing functions and constraints (e.g., oral syringes that can't fit IV tubing)","Education and training","Policies and rules","Reminders and warnings"],0,
+ "Design-based fixes work regardless of human memory; education is weakest.",
+ ["","Weak on its own.","Weak on its own.","Moderate."],"ismpHigh");
+
+/* 3.3 Issues requiring pharmacist intervention */
+Q("s33-201","3.3",3,"calc","A 10 kg child has an Rx for amoxicillin 500 mg PO TID. High-dose amoxicillin is about 90 mg/kg/day. What should the technician do?",
+ ["Flag it: 1,500 mg/day is 150 mg/kg/day, well above the usual maximum","Fill it; it's a normal dose","Halve the dose","Change it to BID"],0,
+ "500 × 3 = 1,500 mg ÷ 10 kg = 150 mg/kg/day. The pharmacist verifies with the prescriber.",
+ ["","It exceeds usual dosing.","Technicians can't change doses.","Technicians can't change sigs."],"calc");
+Q("s33-202","3.3",3,"calc","A 12 kg child's Rx: acetaminophen 160 mg/5 mL, 7.5 mL q6h. Usual dose is up to 15 mg/kg/dose. What's the issue?",
+ ["7.5 mL = 240 mg = 20 mg/kg/dose: above the usual dose. Refer to the pharmacist.","No issue","It's too low","The concentration is wrong"],0,
+ "160 mg/5 mL = 32 mg/mL × 7.5 = 240 mg. 240 ÷ 12 = 20 mg/kg.",
+ ["","Exceeds 15 mg/kg.","It's high.","That's the standard concentration."],"calc");
+Q("s33-203","3.3",3,"calc","Sig: \"Acetaminophen 500 mg, 2 tabs PO q4h.\" Taken around the clock, how much is that per day, and is it a problem?",
+ ["6,000 mg/day: above the 4,000 mg adult maximum, so flag it","3,000 mg/day: fine","4,000 mg/day: exactly the maximum","1,000 mg/day: too low"],0,
+ "24 ÷ 4 = 6 doses × 1,000 mg = 6,000 mg.",
+ ["","Wrong math.","Wrong math.","That's one dose."],"calc");
+Q("s33-204","3.3",3,"scenario","While picking up lisinopril, a patient mentions she just found out she's pregnant. What should the technician do?",
+ ["Get the pharmacist: ACE inhibitors carry a boxed warning for fetal toxicity","Congratulate her and complete the sale","Tell her to stop taking it","Swap it for losartan"],0,
+ "ACE inhibitors and ARBs should be stopped when pregnancy is detected. The pharmacist contacts the prescriber.",
+ ["","Misses a major safety issue.","Not a technician's advice.","ARBs have the same warning."],"dailymed");
+Q("s33-205","3.3",3,"scenario","A patient on lamotrigine for 3 weeks mentions a new rash. What's correct?",
+ ["Get the pharmacist now: rash on lamotrigine may be serious (SJS)","Recommend hydrocortisone cream","Tell them it's normal","Wait for the next refill"],0,
+ "Lamotrigine's boxed warning covers serious rashes, often within the first 2–8 weeks.",
+ ["","Not a tech recommendation.","Not to be assumed.","Delays care."],"dailymed");
+Q("s33-206","3.3",3,"scenario","A patient pays cash for oxycodone from a prescriber 150 miles away and has filled at 4 pharmacies this month (per PDMP). What should happen?",
+ ["Pharmacist evaluates the red flags before deciding whether to fill","Fill quickly","Refuse and call police yourself","Fill half"],0,
+ "Distance, cash payment and pharmacy shopping are diversion red flags. The pharmacist uses corresponding responsibility.",
+ ["","Ignores red flags.","Not the technician's decision.","Doesn't address it."],"cfr1306");
+Q("s33-207","3.3",2,"scenario","A patient asks if they can stop their blood pressure medicine because they feel fine. What should the technician say?",
+ ["\"Let me get the pharmacist to talk with you about that.\"","\"Yes, if you feel fine.\"","\"No, never stop.\"","\"Ask your insurance.\""],0,
+ "Questions about stopping or changing therapy need pharmacist counseling.",
+ ["","Clinical advice.","Clinical advice.","Not appropriate."],"dailymed");
+Q("s33-208","3.3",1,"application","Which request can a technician handle WITHOUT the pharmacist?",
+ ["Telling a patient their copay","Recommending a cold medicine","Explaining a side effect","Advising whether to take with food"],0,
+ "Non-clinical information is within the technician's role. Clinical advice is not.",
+ ["","Clinical.","Clinical.","Clinical."],"dailymed");
+Q("s33-209","3.3",2,"scenario","A patient taking sertraline wants to buy St. John's wort. What should the technician do?",
+ ["Refer to the pharmacist: risk of serotonin syndrome","Ring it up","Suggest double the dose","Tell them herbals are always safe"],0,
+ "St. John's wort is serotonergic and interacts with many drugs.",
+ ["","Misses an interaction.","Unsafe.","Not true."],"dailymed");
+Q("s33-210","3.3",2,"scenario","A patient asks the technician how to use a newly prescribed inhaler. What's correct?",
+ ["The pharmacist does the counseling on device technique","The technician explains it","Give the box and leave it","Tell them to watch a video"],0,
+ "Counseling is a pharmacist duty.",
+ ["","Outside scope.","Missing counseling.","Not a substitute."],"dailymed");
+Q("s33-211","3.3",2,"scenario","A patient with kidney disease mentions her new nitrofurantoin Rx. What should the technician do?",
+ ["Alert the pharmacist: nitrofurantoin is contraindicated with significant kidney impairment","Fill without comment","Change it to amoxicillin","Halve the dose"],0,
+ "Labeling contraindicates nitrofurantoin when CrCl is under 60 mL/min. The pharmacist checks renal function.",
+ ["","Misses a concern.","Not allowed.","Not allowed."],"dailymed");
+Q("s33-212","3.3",2,"scenario","A patient wants to split a Toprol XL tablet. What should happen?",
+ ["Refer to the pharmacist; some ER tablets may be split on the score, but this needs professional advice","Crush it","Tell them never","Chew it"],0,
+ "Toprol XL is scored and may be divided but not crushed or chewed. The pharmacist confirms.",
+ ["","Never crush ER.","Not always true.","Never chew ER."],"dailymed");
+Q("s33-213","3.3",2,"scenario","A patient mentions an egg allergy before her flu shot. Who decides how to proceed?",
+ ["The pharmacist (immunizer) using current CDC/ACIP guidance","The technician","The cashier","The patient alone"],0,
+ "Screening answers are reviewed by the immunizing pharmacist. CDC no longer requires extra precautions for egg allergy, but that judgment is the pharmacist's.",
+ ["","Outside scope.","Outside scope.","Screening is required."],"cdcAdmin");
+Q("s33-214","3.3",2,"scenario","A patient says the glipizide makes her shaky and sweaty before lunch. What should happen?",
+ ["Get the pharmacist: these may be hypoglycemia symptoms","Tell her to skip lunch","Tell her it's normal","Suggest a different brand"],0,
+ "Sulfonylureas can cause hypoglycemia; the pharmacist counsels and may contact the prescriber.",
+ ["","Worsens hypoglycemia.","Not normal.","Not the issue."],"dailymed");
+Q("s33-215","3.3",2,"scenario","During data entry, the screen shows a \"drug–allergy\" alert: new Rx for Augmentin; profile allergy: amoxicillin. What's correct?",
+ ["Stop and give it to the pharmacist; Augmentin contains amoxicillin","Override it","Delete the allergy","Fill it with a note"],0,
+ "Allergy alerts are never overridden by technicians.",
+ ["","Not allowed.","Not allowed.","Not adequate."],"dailymed");
+Q("s33-216","3.3",3,"calc","A patient on levothyroxine got 90 tablets (1 daily) 45 days ago and asks for a refill because she \"lost the bottle.\" What should the technician do?",
+ ["Inform the pharmacist; an early refill needs professional review and possibly an insurance override","Refill immediately","Refuse","Fill only 30 tablets without telling anyone"],0,
+ "45 of 90 days used, so it's about 45 days early. The pharmacist decides on lost-medication overrides.",
+ ["","Needs review.","Not the tech's decision.","Not appropriate."],"calc");
+Q("s33-217","3.3",2,"scenario","A parent asks whether to give a 4-year-old an adult cough-and-cold medicine at half dose. What should the technician do?",
+ ["Refer to the pharmacist","Agree; half is fine","Recommend another product","Say \"never\" and walk away"],0,
+ "Pediatric OTC dosing and product choice need the pharmacist.",
+ ["","Unsafe guessing.","Clinical recommendation.","Not helpful."],"dailymed");
+Q("s33-218","3.3",2,"scenario","A new Rx for warfarin arrives and the patient mentions starting turmeric and fish-oil supplements. What should the technician do?",
+ ["Tell the pharmacist; some supplements may increase bleeding risk with warfarin","Nothing","Tell her to stop warfarin","Recommend more supplements"],0,
+ "The pharmacist assesses supplement interactions.",
+ ["","Misses a concern.","Clinical advice.","Unsafe."],"dailymed");
+Q("s33-219","3.3",3,"calc","A 70 kg adult has an Rx for gentamicin 7 mg/kg IV once daily. The order says 4,900 mg. What's wrong?",
+ ["It should be 490 mg (7 × 70); the order is 10-fold too high","Nothing","It should be 49 mg","It should be 4.9 mg"],0,
+ "7 mg × 70 kg = 490 mg. A 10-fold error needs pharmacist intervention.",
+ ["","10-fold error.","Too low.","Too low."],"calc");
+Q("s33-220","3.3",2,"scenario","A patient asks the technician if their new antibiotic will make birth control less effective. What should happen?",
+ ["The pharmacist answers the drug-interaction question","The technician guesses","Tell them to read the leaflet","Tell them \"no\""],0,
+ "Drug-interaction counseling requires the pharmacist.",
+ ["","Outside scope.","Not adequate.","Could be wrong (e.g., rifampin)."],"dailymed");
+})();
+
+/* ---- safety-5.js ---- */
+/* Domain 3 · Patient Safety & QA — application/scenario set B (3.4–3.6). Original items. */
+(function () {
+var Q = window.Q;
+
+/* 3.4 Event reporting */
+Q("s34-201","3.4",2,"recall","FDA MedWatch has two voluntary reporting forms. Which is designed for consumers?",
+ ["Form 3500B","Form 3500","Form 3500A","Form 222"],0,
+ "3500 is for health professionals, 3500A for mandatory (manufacturer) reports and 3500B is the consumer-friendly version.",
+ ["","For health professionals.","Mandatory reporting by manufacturers and others.","DEA order form."],"medwatch");
+Q("s34-202","3.4",2,"recall","For health professionals, reporting adverse events to MedWatch is generally:",
+ ["Voluntary (manufacturers have mandatory reporting duties)","Mandatory within 24 hours","Required only for C-II drugs","Not allowed"],0,
+ "Pharmacies are encouraged to report. Manufacturers must report what they receive.",
+ ["","Not for most health professionals.","Not limited to CS.","It's encouraged."],"medwatch");
+Q("s34-203","3.4",3,"recall","Which VAERS reports are REQUIRED of healthcare providers?",
+ ["Events listed in the VAERS Table of Reportable Events, and events required by an EUA or ACIP-related program","All side effects, however minor","None; VAERS is always voluntary","Only deaths"],0,
+ "Providers must report table events. Anyone may report any other event.",
+ ["","Minor events are optional.","Some reports are required.","More than deaths."],"vaers");
+Q("s34-204","3.4",2,"recall","CQI programs often use the PDSA cycle. What does it stand for?",
+ ["Plan–Do–Study–Act","Prepare–Dispense–Store–Audit","Pharmacy–Doctor–Safety–Action","Prevent–Detect–Stop–Analyze"],0,
+ "PDSA tests a change, measures it, and adopts or adjusts.",
+ ["","Not the term.","Not the term.","Not the term."],"ismpHigh");
+Q("s34-205","3.4",2,"application","A root cause analysis team keeps asking \"why?\" about each cause. What is this technique called?",
+ ["The \"5 Whys\"","FMEA","PDSA","Teach-back"],0,
+ "Asking why repeatedly moves past the surface error to system causes.",
+ ["","Proactive analysis.","Improvement cycle.","Counseling technique."],"ismpHigh");
+Q("s34-206","3.4",3,"recall","In the NCC MERP error index, an error that occurred but did NOT reach the patient is category:",
+ ["B","A","C","E"],0,
+ "A: circumstances that could cause error. B: error didn't reach patient. C: reached patient, no harm. E: temporary harm requiring intervention.",
+ ["","A is circumstances only.","C reached the patient.","E involves harm."],"ismpHigh");
+Q("s34-207","3.4",2,"application","A patient's glucose meter gives wildly wrong readings. Where should the problem be reported?",
+ ["FDA MedWatch (devices are included)","VAERS","DEA","ISMP VERP"],0,
+ "MedWatch covers drugs, biologics, devices and more.",
+ ["","Vaccines only.","Not a DEA matter.","Vaccine errors."],"medwatch");
+Q("s34-208","3.4",2,"application","A patient has heart palpitations after starting a weight-loss dietary supplement. Where can it be reported?",
+ ["FDA MedWatch / Safety Reporting Portal","VAERS","DEA Form 106","The supplement store only"],0,
+ "FDA accepts adverse event reports for dietary supplements.",
+ ["","Vaccines only.","Theft/loss.","FDA should know."],"medwatch");
+Q("s34-209","3.4",2,"application","A pharmacy gave a patient the wrong vaccine, without harm. Which program is designed for vaccine error reporting?",
+ ["ISMP's Vaccine Errors Reporting Program (VERP)","DEA","MedWatch Form 3500A","Orange Book"],0,
+ "VERP collects vaccine errors. VAERS is used if an adverse event occurs.",
+ ["","Not DEA.","For mandatory reporters.","Not related."],"ismpHigh");
+Q("s34-210","3.4",3,"recall","Patient Safety Organizations (PSOs) under the 2005 Patient Safety Act offer:",
+ ["Legal privilege and confidentiality for safety reports, to encourage reporting","Fines for errors","DEA registration","Insurance coverage"],0,
+ "Privilege protections reduce fear of liability when reporting.",
+ ["","Not their role.","Not related.","Not related."],"ismpHigh");
+Q("s34-211","3.4",2,"application","Under a just culture, how is a technician who took a known shortcut (at-risk behavior) usually handled?",
+ ["Coached to understand the risk, while the system is reviewed","Fired immediately","Ignored","Fined"],0,
+ "Just culture consoles human error, coaches at-risk behavior and disciplines reckless behavior.",
+ ["","For reckless behavior.","Misses learning.","Not typical."],"ismpHigh");
+Q("s34-212","3.4",2,"application","How should an incident report about a dispensing error be written?",
+ ["Objectively: what happened, when and how, without blame","With opinions about who is careless","Only verbally","After a month"],0,
+ "Factual reports help find system fixes.",
+ ["","Blame discourages reporting.","Should be documented.","Should be prompt."],"ismpHigh");
+Q("s34-213","3.4",2,"application","After a dispensing error reaches a patient, what is the recommended approach to the patient?",
+ ["Honest, prompt disclosure by the pharmacist, with steps to make it right","Deny it","Say nothing unless asked","Blame the prescriber"],0,
+ "Transparency is a standard part of quality and safety culture.",
+ ["","Unethical.","Not recommended.","Not appropriate."],"ismpHigh");
+Q("s34-214","3.4",2,"scenario","A patient develops Guillain-Barré syndrome a few weeks after a flu shot. Where is it reported?",
+ ["VAERS","MedWatch only","DEA","ISMP MERP only"],0,
+ "Adverse events after vaccines go to VAERS.",
+ ["","VAERS is the vaccine system.","Not DEA.","For errors, not adverse events."],"vaers");
+Q("s34-215","3.4",2,"application","A pharmacy tracks its monthly dispensing-error rate and reviews trends at staff meetings. This is part of:",
+ ["Continuous quality improvement (CQI)","DSCSA","CMEA","HIPAA"],0,
+ "CQI measures, analyzes and improves processes over time.",
+ ["","Supply chain.","Pseudoephedrine.","Privacy."],"ismpHigh");
+Q("s34-216","3.4",2,"recall","What's the difference between an adverse drug reaction (ADR) and a medication error?",
+ ["An ADR is harm from a correctly used drug; a medication error is a preventable mistake in the process","They're the same","An ADR is always preventable","A medication error always causes harm"],0,
+ "ADRs can happen with correct use. Errors may or may not cause harm.",
+ ["","Different concepts.","ADRs often aren't.","Many errors cause no harm."],"medwatch");
+Q("s34-217","3.4",2,"application","A technician catches a wrong-strength fill at the counting station. What should happen?",
+ ["Correct it and report it as a near miss so the cause can be studied","Correct it quietly","Dispense anyway","Blame the wholesaler"],0,
+ "Near misses show weak spots before harm happens.",
+ ["","Misses learning.","Unsafe.","Not helpful."],"ismpHigh");
+Q("s34-218","3.4",2,"recall","Who may report to ISMP's National Medication Errors Reporting Program (MERP)?",
+ ["Healthcare professionals (and consumers have a separate ISMP portal)","Only physicians","Only DEA","Only manufacturers"],0,
+ "MERP is voluntary and confidential.",
+ ["","Broader.","Not DEA.","Not only manufacturers."],"ismpHigh");
+
+/* 3.5 Types of prescription errors */
+Q("s35-201","3.5",2,"scenario","An Rx says \"simvastatin 20 mg at bedtime,\" but the label reads \"take every morning.\" What type of error is this?",
+ ["Wrong time","Wrong drug","Wrong patient","Wrong route"],0,
+ "The drug and dose are right, but the timing is wrong.",
+ ["","Right drug.","Right patient.","Right route."],"ismpHigh");
+Q("s35-202","3.5",2,"calc","Rx: \"cephalexin 500 mg, 1 cap PO BID x 14 days.\" The technician dispenses 14 capsules. What's the error?",
+ ["Wrong quantity: 28 needed","Wrong drug","Wrong dose","None"],0,
+ "1 × 2 × 14 = 28 capsules.",
+ ["","Right drug.","Dose is right.","Half the course."],"calc");
+Q("s35-203","3.5",2,"scenario","Rx: losartan 25 mg. The vial contains losartan 50 mg tablets with a 25 mg label. What type of error is this?",
+ ["Wrong strength (wrong dose)","Wrong patient","Wrong route","Omission"],0,
+ "The selected product doesn't match the strength prescribed.",
+ ["","Right patient.","Right route.","Drug was given."],"ismpHigh");
+Q("s35-204","3.5",3,"scenario","Rx: Depakote DR 250 mg BID. The pharmacy dispenses Depakote ER 250 mg. What type of error is this?",
+ ["Wrong dosage form: DR and ER aren't interchangeable","No error","Wrong patient","Wrong time"],0,
+ "Divalproex DR and ER have different release profiles and dosing.",
+ ["","They aren't interchangeable.","Right patient.","Timing is the same."],"dailymed");
+Q("s35-205","3.5",2,"scenario","A technician enters \"1 tab BID\" when the Rx says \"1 tab TID.\" This is a:",
+ ["Data-entry (transcription) error","Prescribing error","Monitoring error","Compliance error"],0,
+ "The mistake happened during order entry.",
+ ["","The prescriber wrote it correctly.","Not monitoring.","Not patient behavior."],"ismpHigh");
+Q("s35-206","3.5",2,"scenario","A prescriber writes a dose above the labeled maximum, and the pharmacist catches it. Where did the error start?",
+ ["Prescribing","Dispensing","Administration","Monitoring"],0,
+ "The mistake was made by the prescriber and intercepted by the pharmacist.",
+ ["","Caught before dispensing.","Not given.","Not monitoring."],"ismpHigh");
+Q("s35-207","3.5",2,"scenario","A bottle that expired last month is used to fill a prescription. What type of error is this?",
+ ["Deteriorated drug error (expired product)","Wrong patient","Wrong time","Omission"],0,
+ "Dispensing expired or improperly stored product is a recognized error type.",
+ ["","Right patient.","Not timing.","Drug was given."],"ismpHigh");
+Q("s35-208","3.5",2,"scenario","A patient on warfarin never had an INR checked for 6 months despite orders. What type of error is this?",
+ ["Monitoring error","Wrong drug","Prescribing error","Wrong route"],0,
+ "Failing to monitor a drug that requires it is a monitoring error.",
+ ["","Right drug.","Prescribed correctly.","Route is fine."],"ismpHigh");
+Q("s35-209","3.5",2,"scenario","A patient takes his antibiotic only when he \"remembers.\" What type of error is this?",
+ ["Patient compliance (adherence) error","Dispensing error","Prescribing error","Wrong strength"],0,
+ "Not taking a medication as directed is a compliance error.",
+ ["","Dispensed correctly.","Prescribed correctly.","Strength is right."],"ismpHigh");
+Q("s35-210","3.5",3,"calc","Rx: \"0.5 mL PO BID.\" The label says \"Give 5 mL by mouth twice daily.\" What's the error?",
+ ["A 10-fold overdose from a misread decimal","No error","A 10-fold underdose","Wrong route"],0,
+ "0.5 × 10 = 5. Leading zeros and careful reading prevent this.",
+ ["","It's an error.","It's an overdose.","Route is right."],"calc");
+Q("s35-211","3.5",3,"calc","Rx: levothyroxine 50 mcg. The label reads levothyroxine 50 mg. If dispensed this way, how big is the error?",
+ ["1,000-fold","10-fold","100-fold","None"],0,
+ "1 mg = 1,000 mcg. mg vs. mcg confusion is a classic error.",
+ ["","Too small.","Too small.","It's an error."],"calc");
+Q("s35-212","3.5",2,"calc","90 tablets with sig \"1 tab TID\" are entered as a 90-day supply. What's the correct days' supply?",
+ ["30 days","90 days","45 days","60 days"],0,
+ "90 ÷ 3 per day = 30 days. Wrong days' supply causes billing and refill-timing errors.",
+ ["","That's 1 a day.","That's 2 a day.","Wrong math."],"calc");
+Q("s35-213","3.5",2,"calc","Rx: \"1 tsp PO BID.\" The label says \"Take 15 mL by mouth twice daily.\" What's the error?",
+ ["Tablespoon confusion: 1 tsp = 5 mL, so the label triples the dose","No error","It's an underdose","Wrong route"],0,
+ "15 mL is a tablespoon. Writing doses in mL only prevents this.",
+ ["","It's an error.","It's an overdose.","Route is right."],"calc");
+Q("s35-214","3.5",2,"scenario","A patient had two prescriptions, but only one was placed in the bag. What type of error is this?",
+ ["Omission","Wrong drug","Wrong patient","Wrong time"],0,
+ "A prescribed medication never reached the patient.",
+ ["","Not a substitution.","Right patient.","Not timing."],"ismpHigh");
+Q("s35-215","3.5",3,"scenario","Rx: Keppra 500 mg BID. The pharmacy dispenses Keflex 500 mg. What type of error is this?",
+ ["Wrong drug from look-alike names","Wrong strength","Wrong time","Wrong patient"],0,
+ "Keppra (levetiracetam) and Keflex (cephalexin) look alike. The patient would miss seizure therapy.",
+ ["","Strength matches.","Not timing.","Right patient."],"ismpLasa");
+Q("s35-216","3.5",3,"scenario","A refill is dispensed after the prescription had no refills left, with no new authorization. What type of error is this?",
+ ["Unauthorized drug error","Wrong strength","Wrong time","Monitoring error"],0,
+ "Dispensing without a valid order is an unauthorized drug error.",
+ ["","Strength isn't the issue.","Not timing.","Not monitoring."],"ismpHigh");
+Q("s35-217","3.5",2,"calc","Rx: \"insulin glargine 20 units at bedtime\"; dispensed: 1 vial (1,000 units). The entered days' supply is 25. Is it correct, ignoring the 28-day in-use limit?",
+ ["No: 1,000 ÷ 20 = 50 days","Yes","No: it should be 20","No: it should be 100"],0,
+ "The days' supply should be 50 by math, then capped by the 28-day in-use limit (per payer rules).",
+ ["","Wrong math.","Wrong math.","Wrong math."],"calc");
+Q("s35-218","3.5",2,"scenario","A patient's Rx for eye drops is labeled \"instill 2 drops in left ear.\" What type of error is this?",
+ ["Wrong route","Wrong drug","Wrong patient","Omission"],0,
+ "The intended site was the eye.",
+ ["","Right drug.","Right patient.","Not omitted."],"ismpHigh");
+Q("s35-219","3.5",2,"scenario","Rx: amoxicillin 500 mg caps. Amoxicillin 250 mg caps are dispensed with the label \"take 1 capsule.\" What's the error?",
+ ["Wrong strength: the patient gets half the dose","Wrong drug","Wrong route","None"],0,
+ "The patient would take 250 mg, not 500 mg.",
+ ["","Same drug.","Same route.","It's an error."],"ismpHigh");
+Q("s35-220","3.5",2,"scenario","An insulin order is written as \"6U.\" It is read as \"60.\" What type of error is this, and what is the root cause?",
+ ["A 10-fold dosing error caused by the error-prone \"U\" abbreviation","A wrong-patient error","A wrong-time error","A wrong-route error"],0,
+ "\"U\" can look like a zero. Write \"units.\"",
+ ["","Right patient.","Not timing.","Not the route."],"tjc");
+
+/* 3.6 Infection prevention */
+Q("s36-201","3.6",3,"recall","Under USP <797> (2023), a Category 1 CSP stored at controlled room temperature has a maximum BUD of:",
+ ["12 hours","4 days","45 days","30 days"],0,
+ "Category 1: ≤12 hours at room temperature or ≤24 hours refrigerated. Category 2 and 3 allow longer dating under stricter conditions.",
+ ["","Too long.","Category 3 territory.","Too long."],"usp");
+Q("s36-202","3.6",2,"application","When cleaning a horizontal laminar airflow workbench, which direction should you wipe?",
+ ["Back to front, top to bottom","Front to back","Bottom to top","Random"],0,
+ "Cleaning moves contaminants away from the HEPA filter and out toward the front.",
+ ["","Pushes contaminants toward the filter.","Moves dirt upward.","Not controlled."],"usp");
+Q("s36-203","3.6",2,"application","In a laminar airflow hood, what does \"first air\" mean?",
+ ["Air coming straight from the HEPA filter, before it hits any object","The first air of the day","Room air","Air after passing the critical site"],0,
+ "Nothing should block first air between the filter and critical sites.",
+ ["","Not a time term.","Unfiltered.","That's contaminated air."],"usp");
+Q("s36-204","3.6",2,"recall","Which ISO class is required inside the primary engineering control (hood) for sterile compounding?",
+ ["ISO Class 5","ISO Class 7","ISO Class 8","ISO Class 9"],0,
+ "The PEC is ISO 5. The buffer room is ISO 7. The anteroom is ISO 7 or 8.",
+ ["","Buffer room.","Anteroom.","Room air."],"usp");
+Q("s36-205","3.6",2,"application","Which device is used for compounding sterile hazardous drugs?",
+ ["A biological safety cabinet (BSC) or compounding aseptic containment isolator (CACI)","A horizontal laminar airflow workbench","A regular counter","A fume hood for chemicals"],0,
+ "HDs require containment PECs that protect the worker. Horizontal flow blows toward the operator.",
+ ["","Blows HD toward the worker.","Not sterile.","Not sterile."],"usp");
+Q("s36-206","3.6",1,"recall","What does \"standard precautions\" mean?",
+ ["Treat all blood and body fluids as potentially infectious","Only use gloves for known infections","Wear gowns all day","Disinfect only at night"],0,
+ "Standard precautions apply to every patient.",
+ ["","Applies to all.","Not required.","Not adequate."],"cdcHands");
+Q("s36-207","3.6",2,"scenario","A technician helping with immunizations gets a needlestick from a used needle. What should they do first?",
+ ["Wash the area with soap and water and report it immediately","Ignore it","Squeeze bleach into the wound","Wait until end of shift"],0,
+ "CDC: wash with soap and water, then report promptly for evaluation and post-exposure care.",
+ ["","Risky.","Bleach is not recommended.","Delays care."],"cdcHands");
+Q("s36-208","3.6",2,"application","After giving an injection, what should be done with the needle?",
+ ["Put it directly into a sharps container without recapping","Recap with two hands","Bend it","Put it on the counter"],0,
+ "Two-handed recapping causes needlesticks. Use safety devices and sharps containers.",
+ ["","Unsafe.","Unsafe.","Unsafe."],"cdcHands");
+Q("s36-209","3.6",2,"application","A single-dose vial has medicine left after one patient's dose. What should be done?",
+ ["Discard it; single-dose vials are for one patient, one time","Save it for the next patient","Combine leftovers","Refrigerate for a week"],0,
+ "CDC injection safety: never pool or reuse single-dose vials.",
+ ["","Infection risk.","Infection risk.","Not allowed."],"cdcHands");
+Q("s36-210","3.6",2,"recall","Unless the manufacturer says otherwise, an opened multiple-dose vial should be discarded after:",
+ ["28 days","7 days","6 months","1 year"],0,
+ "The 28-day default is from USP and CDC guidance. Write the discard date on the vial.",
+ ["","Too short.","Too long.","Too long."],"usp");
+Q("s36-211","3.6",1,"application","Before puncturing a vial's rubber stopper, what should be done?",
+ ["Disinfect it with sterile 70% isopropyl alcohol and let it dry","Blow on it","Rinse with water","Nothing"],0,
+ "Alcohol disinfection of the septum prevents contamination.",
+ ["","Contaminates.","Not sterile.","Required."],"cdcHands");
+Q("s36-212","3.6",2,"application","Do gloves replace hand hygiene?",
+ ["No: clean hands before putting on gloves and after removing them","Yes, always","Yes, if the gloves are sterile","Only during flu season"],0,
+ "Gloves can have tiny holes, and hands can be contaminated during removal.",
+ ["","Not true.","Still needed.","Always needed."],"cdcHands");
+Q("s36-213","3.6",1,"application","How long should hands be rubbed with alcohol-based hand rub?",
+ ["Until dry, about 20 seconds","2 seconds","5 minutes","Rinse off immediately"],0,
+ "Rubbing until dry covers all surfaces.",
+ ["","Too short.","Too long.","Don't rinse."],"cdcHands");
+Q("s36-214","3.6",2,"application","Which practice protects patients and staff in a busy pharmacy during flu season?",
+ ["Staff flu vaccination, hand hygiene and respiratory etiquette signage","Turning off ventilation","Sharing pens with all patients without cleaning","Working while febrile"],0,
+ "Layers of protection reduce spread.",
+ ["","Unsafe.","Unsafe.","Unsafe."],"cdcHands");
+Q("s36-215","3.6",2,"application","In sterile compounding, which surfaces are \"critical sites\"?",
+ ["Needle tips, syringe tips and vial septa after cleaning","The floor","The ceiling","The outside of the gown"],0,
+ "Critical sites must never be touched or blocked from first air.",
+ ["","Not critical.","Not critical.","Not critical."],"usp");
+Q("s36-216","3.6",2,"application","An immunizer must wash hands between patients. When is alcohol hand rub NOT enough?",
+ ["When hands are visibly soiled","Never","After touching a clean pen","After using a keyboard"],0,
+ "Visible dirt requires soap and water.",
+ ["","Sometimes it isn't.","Hand rub is fine.","Hand rub is fine."],"cdcHands");
+Q("s36-217","3.6",2,"application","What should be cleaned between patients at a pharmacy immunization station?",
+ ["High-touch surfaces like the chair arms and the work surface","Only the floor","Nothing","Only the window"],0,
+ "Cleaning high-touch surfaces reduces transmission.",
+ ["","Not enough.","Required.","Not relevant."],"cdcHands");
+Q("s36-218","3.6",3,"application","Under USP <797>, what should a compounder do after sneezing inside the cleanroom?",
+ ["Step away from the PEC, then re-don the face mask and re-sanitize gloves per policy","Continue","Wipe the nose with a sterile glove","Leave the hood running and walk off"],0,
+ "Garb and gloves can become contaminated. Compounding resumes after replacing compromised garb.",
+ ["","Contamination risk.","Contaminates gloves.","Not proper."],"usp");
+Q("s36-219","3.6",2,"application","Why shouldn't jewelry or artificial nails be worn when compounding sterile preparations?",
+ ["They can harbor microorganisms and tear gloves","They slow the technician","They're against fashion rules","They interfere with HIPAA"],0,
+ "USP <797> prohibits hand, wrist and other visible jewelry and artificial nails.",
+ ["","Not the reason.","Not the reason.","Not related."],"usp");
+Q("s36-220","3.6",2,"recall","Which statement about sterile 70% isopropyl alcohol (IPA) is correct?",
+ ["It's used to disinfect gloves and surfaces in sterile compounding, after cleaning","It sterilizes products","It replaces handwashing in garbing","It kills spores reliably"],0,
+ "IPA is a disinfectant, not a sporicidal or sterilant.",
+ ["","Not a sterilant.","Hand washing is still required.","Not sporicidal."],"usp");
 })();
