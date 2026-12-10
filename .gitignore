@@ -13,3 +13,4 @@ _extract_tables.py
 _tables_extract.json
 # local test helpers
 _seed.html
+__pycache__/
