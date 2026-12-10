@@ -191,26 +191,10 @@
       })),
       h("button", { class: "profile-chip", id: "profileChip", onclick: profilePicker, "aria-label": "Switch profile" }, [
         h("span", { class: "avatar", text: p ? p.name[0].toUpperCase() : "?" }),
-        h("span", { class: "pname", text: p ? p.name : "Who's studying?" })
-      ]),
-      h("button", { class: "burger", id: "burger", "aria-label": "Open menu", "aria-expanded": "false", "aria-controls": "drawer",
-        html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg>' })
+        h("span", { text: p ? p.name : "Who's studying?" })
+      ])
     ]));
     document.body.insertBefore(top, document.body.firstChild);
-    var drawer = h("nav", { class: "drawer", id: "drawer", "aria-label": "Menu", "aria-hidden": "true" }, PAGES.map(function (pg) {
-      return h("a", { href: pg.href, class: pg.id === active ? "active" : "", html: icon(pg.id) + "<span>" + pg.label + "</span>" });
-    }).concat([h("button", { class: "drawer-profile", onclick: function () { toggleMenu(false); profilePicker(); }, text: "Switch profile" })]));
-    var scrim = h("div", { class: "scrim", "aria-hidden": "true" });
-    document.body.appendChild(scrim); document.body.appendChild(drawer);
-    function toggleMenu(open) {
-      document.body.classList.toggle("menu-open", open);
-      var b = document.getElementById("burger"); b.setAttribute("aria-expanded", open ? "true" : "false"); b.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      drawer.setAttribute("aria-hidden", open ? "false" : "true");
-      if (open) { var f = drawer.querySelector("a"); if (f) f.focus(); }
-    }
-    document.getElementById("burger").addEventListener("click", function () { toggleMenu(!document.body.classList.contains("menu-open")); });
-    scrim.addEventListener("click", function () { toggleMenu(false); });
-    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && document.body.classList.contains("menu-open")) toggleMenu(false); });
     var tabs = h("nav", { class: "tabbar", "aria-label": "Tabs" }, TABS.map(function (id) {
       var pg = PAGES.filter(function (x) { return x.id === id; })[0];
       return h("a", { href: pg.href, class: id === active ? "active" : "", html: icon(id) + "<span>" + pg.label + "</span>" });
