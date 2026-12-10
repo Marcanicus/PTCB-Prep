@@ -193,7 +193,7 @@ label.field { display: block; font-size: .8rem; color: var(--muted); font-weight
 .timer.low { color: var(--bad); border-color: rgba(239,91,91,.5); }
 
 /* ---------- Flashcards ---------- */
-.flip { perspective: 1400px; height: 300px; cursor: pointer; user-select: none; touch-action: pan-y; }
+.flip { perspective: 1400px; height: 460px; cursor: pointer; user-select: none; touch-action: pan-y; }
 .flip .inner { position: relative; width: 100%; height: 100%; transition: transform .5s cubic-bezier(.2,.8,.2,1); transform-style: preserve-3d; }
 .flip.on .inner { transform: rotateY(180deg); }
 .flip .face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 22px; padding: 26px;
@@ -263,3 +263,11 @@ details.acc > .body { padding: 0 18px 18px; }
 .rush-pop.ok { color: var(--gold); } .rush-pop.bad { color: var(--bad); }
 @keyframes rfloat { from { opacity: 1; transform: translateY(0); } to { opacity: 0; transform: translateY(-36px); } }
 @media (prefers-reduced-motion: reduce) { .rcell.new, .rush-pop { animation: none; } }
+
+/* Drug card: indications + adverse effects */
+.clin { margin-top: 10px; display: grid; gap: 6px; text-align: left; }
+.clin-row { display: grid; grid-template-columns: 96px 1fr; gap: 10px; align-items: baseline; padding: 8px 10px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); }
+.clin-lbl { font-size: .7rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.clin-lbl.use { color: var(--ok); } .clin-lbl.ae { color: var(--gold); } .clin-lbl.bad { color: var(--bad); }
+@media (max-width: 480px) { .clin-row { grid-template-columns: 1fr; gap: 2px; } }
+@media (max-width: 480px) { .flip { height: 540px; } }

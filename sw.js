@@ -1,5 +1,5 @@
 /* Offline support: cache-first for the app shell and data; network fallback. */
-const VERSION = "v2-202612101950";
+const VERSION = "v2-202612102008";
 const ASSETS = [
   "./", "index.html", "learn.html", "practice.html", "exam.html", "drugs.html", "math.html", "progress.html",
   "assets/css/theme.css", "assets/js/core.js", "assets/js/drugs.js", "assets/js/mathgen.js", "assets/js/practice.js",

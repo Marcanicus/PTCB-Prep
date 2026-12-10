@@ -46,6 +46,11 @@
       h("div", {}, [h("span", { class: "faint", text: "Generic: " }), d.generic]),
       h("div", {}, [h("span", { class: "faint", text: "Class: " }), d.cls]),
       h("div", {}, [h("span", { class: "faint", text: "Professor's category: " }), d.prof]),
+      d.ind ? h("div", { class: "clin" }, [
+        h("div", { class: "clin-row" }, [h("span", { class: "clin-lbl use", text: "Used for" }), h("span", { text: d.ind })]),
+        h("div", { class: "clin-row" }, [h("span", { class: "clin-lbl ae", text: "Side effects" }), h("span", { text: d.ae })]),
+        h("div", { class: "clin-row" }, [h("span", { class: "clin-lbl bad", text: /^Boxed/.test(d.aeSerious) ? "⚠ Serious" : "Watch for" }), h("span", { text: d.aeSerious })])
+      ]) : null,
       d.sched ? h("div", {}, h("span", { class: "chip red", text: "DEA " + d.sched })) : null,
       d.lasa ? h("div", { class: "muted" }, "⚠ Look-alike/sound-alike: " + d.lasa.map(function (n) { var x = D[n - 1]; return x.generic + " (" + firstBrand(x) + ")"; }).join(", ")) : null,
       d.note ? h("div", { class: "callout gold", style: "text-align:left;margin-top:10px" }, d.note) : null
@@ -377,6 +382,7 @@
         stage.appendChild(h("div", { class: "callout", style: "margin-top:12px;text-align:left" }, [
           h("b", { text: pr.q + " → " + pr.a }),
           h("div", { class: "tiny muted", style: "margin-top:4px", text: d.generic + " · " + d.brand + " · " + d.cls + (d.sched ? " · " + d.sched : "") }),
+          d.ind ? h("div", { class: "tiny", style: "margin-top:4px" }, [h("span", { style: "color:var(--ok);font-weight:700", text: "Used for: " }), d.ind]) : null,
           h("div", { class: "tiny faint", style: "margin-top:6px", text: "Comes back in a few questions. Tap or press any key to continue." })]));
         var go = function () { if (!running) return; keyHandler = null; stage.onclick = null; last = performance.now(); next(); };
         setTimeout(function () { stage.onclick = go; keyHandler = function (e) { e.preventDefault(); go(); }; }, 350);
@@ -418,13 +424,13 @@
   /* ---------- Browse ---------- */
   function list() {
     view.innerHTML = "";
-    var q = h("input", { class: "input", placeholder: "Search brand, generic or class…", "aria-label": "Search" });
+    var q = h("input", { class: "input", placeholder: "Search brand, generic, class or use (e.g. gout)…", "aria-label": "Search" });
     var tb = h("tbody");
     var c = h("div", { class: "card" }, [q, h("div", { class: "tablewrap mt" }, h("table", { class: "t" }, [h("thead", {}, h("tr", {}, ["#", "Generic", "Brand", "Class", "Notes"].map(function (t) { return h("th", { text: t }); }))), tb]))]);
     view.appendChild(c);
     function draw() {
       var s = q.value.toLowerCase().trim(); tb.innerHTML = "";
-      deck().filter(function (d) { return !s || (d.generic + " " + d.brand + " " + d.cls + " " + d.prof).toLowerCase().indexOf(s) >= 0; }).forEach(function (d) {
+      deck().filter(function (d) { return !s || (d.generic + " " + d.brand + " " + d.cls + " " + d.prof + " " + (d.ind || "")).toLowerCase().indexOf(s) >= 0; }).forEach(function (d) {
         tb.appendChild(h("tr", {}, [h("td", { class: "faint", text: d.n }), h("td", { text: d.generic }), h("td", { text: d.brand }),
           h("td", {}, [d.cls, h("div", { class: "tiny faint", text: "Prof: " + d.prof })]),
           h("td", {}, [d.sched ? h("span", { class: "chip red", text: d.sched }) : null, d.note ? h("div", { class: "tiny", style: "color:var(--gold);margin-top:4px", text: d.note }) : null])]));
